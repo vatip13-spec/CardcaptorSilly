@@ -23,3 +23,7 @@ dialog{border:1px solid var(--line);border-radius:14px;padding:14px;max-width:94
 .num-badge{display:inline-flex;align-items:center;justify-content:center;width:21px;height:21px;border-radius:50%;background:var(--teal);color:#fff;font-size:12px;font-weight:800;vertical-align:middle;margin:0 2px}
 .num-badge.red{background:#b42318}
 @media(max-width:760px){.guide-grid{grid-template-columns:1fr}}
+.final-box{margin:22px 0 0;padding:24px 26px;border-radius:16px;background:linear-gradient(135deg,#fff6f8,#fdf1f4);border:2px solid var(--accent);box-shadow:0 8px 24px #93465d18}
+.final-box p{margin:0;font-size:16px;line-height:1.75;color:var(--ink)}
+.final-box .final-main{font-weight:700}
+.final-box .final-sub{margin-top:14px;padding-top:14px;border-top:1px dashed #d8b5c1;font-weight:800;color:var(--accent-dark);font-size:15.5px}
