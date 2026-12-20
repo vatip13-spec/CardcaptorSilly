@@ -1,8 +1,1329 @@
-<!doctype html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f9f1f4"><title>카드캡쳐 실리 · 사용설명서</title><meta name="description" content="카드캡쳐 실리 Windows, Android, 실리태번 확장 설치 및 사용설명서"><link rel="stylesheet" href="style.css"><script src="manual.js" defer></script></head><body><a href="#main" class="skip">본문 바로가기</a><header><div class="top"><a class="brand" href="#welcome"><img src="emblem.svg" alt="" width="64" height="32"><span>카드캡쳐 실리<small>사용설명서</small></span></a><div class="top-actions"><a href="https://github.com/vatip13-spec/CardcaptorSilly" class="github">GitHub ↗</a><button type="button" id="search-open" aria-label="설명서 검색">⌕ <span>검색</span></button></div></div><nav class="tabs" aria-label="플랫폼"><a data-tab="home" href="#welcome">시작하기</a><a data-tab="windows" href="#p01">Windows</a><a data-tab="android" href="#m01">Android</a><a data-tab="extension" href="#d01">확장·플러그인</a><a data-tab="faq" href="#faq">FAQ</a></nav></header><div class="layout"><aside><button id="toc-toggle" aria-expanded="false">목차 보기 <span>▾</span></button><div id="toc"><div class="side-group" data-side="home"><h2>시작하기 목차</h2><a href="#welcome" data-chapter="welcome">카드캡쳐 실리 사용설명서</a><a href="#quick" data-chapter="quick">어떻게 사용하면 되나요?</a><a href="#terms" data-chapter="terms">용어 알아두기</a></div><div class="side-group" data-side="windows"><h2>Windows 목차</h2><a href="#p01" data-chapter="p01">설치 및 업데이트</a><a href="#p02" data-chapter="p02">카드 도감과 즐겨찾기</a><a href="#p03" data-chapter="p03">가져오기·새 카드·내보내기</a><a href="#p04" data-chapter="p04">캐릭터 카드 상세</a><a href="#p05" data-chapter="p05">사진·디스크립션·첫 메시지</a><a href="#p06" data-chapter="p06">캐릭터와 페르소나 연결</a><a href="#p07" data-chapter="p07">로어북 보관함</a><a href="#p08" data-chapter="p08">페르소나 보관함</a><a href="#p09" data-chapter="p09">재니터AI 카드캡쳐</a><a href="#p10" data-chapter="p10">일반 설정·데이터·테마</a><a href="#p11" data-chapter="p11">실리태번 및 모바일 연결</a><a href="#p12" data-chapter="p12">번역 설정과 실행</a><a href="#p13" data-chapter="p13">실리태번 보내기 및 채팅백업</a></div><div class="side-group" data-side="android"><h2>Android 목차</h2><a href="#m01" data-chapter="m01">설치 및 업데이트</a><a href="#m02" data-chapter="m02">메인 화면·검색·선택</a><a href="#m03" data-chapter="m03">카드 가져오기와 편집</a><a href="#m04" data-chapter="m04">사진·디스크립션·첫 메시지·페르소나</a><a href="#m05" data-chapter="m05">로어북·페르소나 보관함</a><a href="#m06" data-chapter="m06">재니터AI 카드캡쳐</a><a href="#m07" data-chapter="m07">일반 설정과 테마</a><a href="#m08" data-chapter="m08">데이터 연결 방식</a><a href="#m09" data-chapter="m09">수동 동기화·저장소 이동·삭제</a><a href="#m10" data-chapter="m10">번역 설정</a><a href="#m11" data-chapter="m11">채팅백업과 복원</a></div><div class="side-group" data-side="extension"><h2>확장·플러그인 목차</h2><a href="#d01" data-chapter="d01">설치 전 준비</a><a href="#d02" data-chapter="d02">화면 확장 설치 (공통)</a><a href="#d03" data-chapter="d03">서버 플러그인 설치·업데이트</a><a href="#d04" data-chapter="d04">서버 플러그인 활성화와 연결</a><a href="#d05" data-chapter="d05">캐릭터·채팅 백업</a><a href="#d06" data-chapter="d06">앱에 보내기 또는 파일로 저장</a><a href="#d07" data-chapter="d07">복원</a><a href="#d08" data-chapter="d08">복원 결과 확인</a></div><div class="side-group" data-side="faq"><h2>FAQ 목차</h2><a href="#faq" data-chapter="faq">자주 묻는 질문</a><a href="#update" data-chapter="update">업데이트와 문제 제보</a></div></div></aside><main id="main"><div class="panel" data-panel="home"><div class="section-label">시작하기</div><section id="welcome" class="chapter" data-title="카드캡쳐 실리 사용설명서"><h2>카드캡쳐 실리 사용설명서</h2><p class="lead">캐릭터 카드, 로어북, 페르소나를 실리태번 밖에서도 편하게 보관하고 수정·번역할 수 있는 프로그램입니다.</p><div class="download-grid"><a class="download pc" href="https://github.com/vatip13-spec/CardcaptorSilly/releases/tag/pc-v0.3.141"><strong>Windows 다운로드</strong><small>PC v0.3.141 · GitHub Releases ↗</small></a><a class="download android" href="https://github.com/vatip13-spec/CardcaptorSilly/releases#release-mobile-v0.1.88"><strong>Android 다운로드</strong><small>모바일 v0.1.88 · APK ↗</small></a><a class="download extension" href="https://github.com/vatip13-spec/card-chat-backup"><strong>백업·복원 확장</strong><small>v0.2.17 · 설치 저장소 ↗</small></a></div><p>개인 무료 프로젝트이며 SillyTavern 공식 앱은 아닙니다. 사용 환경에 맞는 탭을 선택해 주세요. 사진을 누르면 확대해 볼 수 있습니다.</p></section><section id="quick" class="chapter" data-title="어떻게 사용하면 되나요?"><h2>어떻게 사용하면 되나요?</h2><div class="choice-grid"><a href="#p01"><b>PC에서 카드 관리</b><span>Windows 설치부터 가져오기·편집까지</span></a><a href="#m01"><b>휴대폰에서 카드 관리</b><span>Android 단독 보관함으로 시작하기</span></a><a href="#m08"><b>PC·모바일 연동</b><span>같은 저장소 연동 및 수동 동기화</span></a><a href="#d01"><b>실리태번 채팅 백업</b><span>확장과 서버 플러그인 설치</span></a></div><ol><li>사용하는 기기에 프로그램을 설치합니다.</li><li>카드 도감에서 PNG 또는 JSON 카드 하나를 가져옵니다.</li><li>카드를 열어 내용, 사진, 번역, 즐겨찾기를 확인합니다.</li><li>실리태번 연결이나 채팅백업이 필요한 경우에만 확장·플러그인을 설치합니다.</li></ol></section><section id="terms" class="chapter" data-title="용어 알아두기"><h2>용어 알아두기</h2><dl class="terms"><dt>캐릭터 카드</dt><dd>캐릭터 설정, 첫 메시지, 지침 등을 담는 PNG 또는 JSON 파일.</dd><dt>로어북</dt><dd>키워드나 조건에 따라 참조하는 세계관 설정 모음.</dd><dt>페르소나</dt><dd>사용자 역할의 프로필과 설정. 여러 캐릭터에 연결할 수 있습니다.</dd><dt>그리팅</dt><dd>채팅을 시작할 때 나오는 첫 메시지.</dd><dt>내 보관함</dt><dd>카드캡쳐 실리에서 관리하는 저장소. 실리태번의 데이터 및 채팅백업과 구분합니다.</dd><dt>API 키 / CLI</dt><dd>API 키는 번역 서비스에 접속하는 인증 정보이며, CLI는 명령줄에서 실행되는 번역 도구입니다.</dd></dl></section></div><div class="panel" data-panel="windows"><div class="section-label">Windows</div><section id="p01" class="chapter" data-title="설치 및 업데이트"><h2>설치 및 업데이트</h2><p><a class="btn" href="https://github.com/vatip13-spec/CardcaptorSilly/releases/tag/pc-v0.3.141">PC 릴리즈 열기 ↗</a></p><ol><li>릴리즈의 Assets에서 설치용 파일 또는 기존 설치에 맞는 자동 패치를 내려받습니다. ZIP은 먼저 압축을 풉니다.</li><li>처음 사용하는 경우 배포된 프로그램 폴더에서 실행 파일을 실행합니다. 자동 패치는 기존 설치를 업데이트할 때 사용합니다.</li><li>업데이트 전 프로그램을 완전히 종료하고 중요한 데이터를 백업합니다.</li><li><code>CardcaptorSilly-v0.3.141-auto-patch.zip</code>을 압축 해제한 뒤 <code>Apply-Update.cmd</code>를 실행하고 기존 프로그램 위치를 지정합니다. 완료 후 다시 실행하여 버전을 확인합니다.</li></ol><div class="note">업데이트 패치는 새 설치본이 아닙니다. 기존 보관함 데이터가 있는 폴더를 임의로 지우지 마세요.</div></section><section id="p02" class="chapter" data-title="카드 도감과 즐겨찾기"><h2>카드 도감과 즐겨찾기</h2><p>왼쪽 메뉴에서 카드 도감, 즐겨찾기, 로어북, 페르소나, 채팅백업을 오갈 수 있습니다.</p><ol><li><b>카드 도감</b>에서 폴더와 태그로 카드를 분류합니다.</li><li>검색창에 검색어를 입력하고 검색 범위, 번역 상태, 정렬, 보기 방식을 조정합니다. 여러 필터를 조합해 원하는 카드만 표시할 수 있습니다.</li><li>선택 관리로 여러 카드를 한꺼번에 관리합니다. 별표를 눌러 즐겨찾기에 추가하고 즐겨찾기 화면에서 다시 확인합니다.</li></ol><div class="gallery "><figure class="desktop"><a class="zoom" href="images/p18.webp" aria-label="탐색·카드 목록·가져오기·검색·보기 확대"><img src="images/p18.webp" width="1200" height="788" alt="탐색·카드 목록·가져오기·검색·보기" loading="lazy" decoding="async"></a><figcaption>탐색·카드 목록·가져오기·검색·보기 <span>P18</span></figcaption></figure><figure class="desktop"><a class="zoom" href="images/p11.webp" aria-label="즐겨찾기 보관함 확대"><img src="images/p11.webp" width="1200" height="788" alt="즐겨찾기 보관함" loading="lazy" decoding="async"></a><figcaption>즐겨찾기 보관함 <span>P11</span></figcaption></figure></div></section><section id="p03" class="chapter" data-title="가져오기·새 카드·내보내기"><h2>가져오기·새 카드·내보내기</h2><ol><li>카드 도감의 <b>카드 가져오기</b>에서 PNG 또는 JSON 파일을 선택합니다. 여러 파일이나 폴더를 가져올 수도 있습니다.</li><li>직접 작성하려면 <b>새 카드</b>를 선택하여 이름과 내용을 입력합니다.</li><li>저장한 카드를 열고 복제하거나 내보내기 기능으로 PNG/JSON 형식을 선택합니다. 호환 대상에 따라 카드 V2 또는 V3를 선택합니다.</li><li>파일을 저장한 위치에서 정상적으로 생성되었는지 확인합니다.</li></ol><p>가져오기 버튼의 위치는 <a href="#p02">카드 도감 화면</a>을 참고해 주세요.</p></section><section id="p04" class="chapter" data-title="캐릭터 카드 상세"><h2>캐릭터 카드 상세</h2><p>카드 목록에서 카드를 열면 왼쪽은 프로필과 관리, 오른쪽은 카드 필드와 번역 영역입니다.</p><ol><li>사진, 이름, 제작자 정보, 관리용 태그와 메모를 확인합니다. 카드 자체의 태그와 관리용 태그는 역할이 다릅니다.</li><li>내용의 원문·한국어·함께 보기와 토큰 표시를 이용해 내용을 확인합니다.</li><li>수정할 항목을 편집하고 저장합니다. 번역 기능은 <a href="#p12">번역 설정</a>을 먼저 확인해 주세요.</li><li>즐겨찾기, 복제, 삭제, 내보내기는 관리 영역에서 실행합니다. 보관 해제와 실제 파일 삭제를 구분해 확인창을 읽어 주세요.</li></ol><div class="gallery "><figure class="narrow"><a class="zoom" href="images/p22.webp" aria-label="왼쪽 프로필·카드 관리 및 내보내기 확대"><img src="images/p22.webp" width="231" height="1290" alt="왼쪽 프로필·카드 관리 및 내보내기" loading="lazy" decoding="async"></a><figcaption>왼쪽 프로필·카드 관리 및 내보내기 <span>P22</span></figcaption></figure><figure class="desktop"><a class="zoom" href="images/p21-a.webp" aria-label="오른쪽 상세/번역/필드 및 그리팅 · 1/2 확대"><img src="images/p21-a.webp" width="1137" height="933" alt="오른쪽 상세/번역/필드 및 그리팅 · 1/2" loading="lazy" decoding="async"></a><figcaption>오른쪽 상세/번역/필드 및 그리팅 · 1/2 <span>P21-a</span></figcaption></figure><figure class="desktop"><a class="zoom" href="images/p21-b.webp" aria-label="오른쪽 상세/번역/필드 및 그리팅 · 2/2 확대"><img src="images/p21-b.webp" width="1137" height="877" alt="오른쪽 상세/번역/필드 및 그리팅 · 2/2" loading="lazy" decoding="async"></a><figcaption>오른쪽 상세/번역/필드 및 그리팅 · 2/2 <span>P21-b</span></figcaption></figure></div></section><section id="p05" class="chapter" data-title="사진·디스크립션·첫 메시지"><h2>사진·디스크립션·첫 메시지</h2><h3>사진 관리</h3><p>카드 사진 관리 창을 열고 이미지를 추가하거나 대표 사진을 선택합니다. 카드 목록에도 선택한 대표 사진이 반영됩니다.</p><div class="gallery "><figure class="desktop"><a class="zoom" href="images/p20.webp" aria-label="사진 추가 및 대표 사진 선택 확대"><img src="images/p20.webp" width="753" height="447" alt="사진 추가 및 대표 사진 선택" loading="lazy" decoding="async"></a><figcaption>사진 추가 및 대표 사진 선택 <span>P20</span></figcaption></figure></div><h3>디스크립션 보관함</h3><p>디스크립션의 여러 버전을 탭으로 보관할 수 있습니다. 새 탭에 설정을 작성하고 저장한 뒤 사용할 시트를 선택하여 적용합니다.</p><div class="gallery "><figure class="desktop"><a class="zoom" href="images/p19.webp" aria-label="디스크립션 탭·저장 및 적용 확대"><img src="images/p19.webp" width="1200" height="788" alt="디스크립션 탭·저장 및 적용" loading="lazy" decoding="async"></a><figcaption>디스크립션 탭·저장 및 적용 <span>P19</span></figcaption></figure></div><h3>첫 메시지 임시보관함</h3><p>그리팅 영역의 임시보관함에서 기존 메시지를 보관하거나 복사·이동하고, 다시 사용할 메시지를 선택해 적용합니다. 적용하기 전 현재 메시지도 따로 보관해 두면 좋습니다.</p><div class="gallery "><figure class="desktop"><a class="zoom" href="images/p23.webp" aria-label="첫 메시지 임시보관함·보관/적용 확대"><img src="images/p23.webp" width="1089" height="917" alt="첫 메시지 임시보관함·보관/적용" loading="lazy" decoding="async"></a><figcaption>첫 메시지 임시보관함·보관/적용 <span>P23</span></figcaption></figure></div></section><section id="p06" class="chapter" data-title="캐릭터와 페르소나 연결"><h2>캐릭터와 페르소나 연결</h2><ol><li>카드 상세에서 <b>페르소나 관리</b>를 엽니다.</li><li><b>＋</b>로 페르소나를 생성하거나 기존 항목을 연결합니다.</li><li>연결 탭의 <b>⚙</b>에서 탭 관리로 전환해 순서를 드래그하고 이름을 수정할 수 있습니다.</li><li>탭의 ×는 현재 카드와의 연결 해제입니다. 페르소나 보관함에서 항목 자체를 삭제하는 것과 다릅니다. 이름을 바꾸면 페르소나 자체의 이름도 반영됩니다.</li></ol><div class="gallery "><figure class="desktop"><a class="zoom" href="images/p24.webp" aria-label="페르소나 연결·내용 탭; 최신 톱니 확인 확대"><img src="images/p24.webp" width="1200" height="788" alt="페르소나 연결·내용 탭; 최신 톱니 확인" loading="lazy" decoding="async"></a><figcaption>페르소나 연결·내용 탭; 최신 톱니 확인 <span>P24</span></figcaption></figure></div></section><section id="p07" class="chapter" data-title="로어북 보관함"><h2>로어북 보관함</h2><ol><li><b>로어북 보관함</b>에서 JSON을 가져오거나 새 로어북을 만듭니다.</li><li>로어북을 열고 왼쪽 목록에서 항목을 고릅니다. 오른쪽에서 키워드, 조건, 활성화 여부, 내용을 편집합니다.</li><li>항목 순서를 조정하고 필요한 내용을 번역한 뒤 저장합니다. 캐릭터와 연결하거나 JSON으로 내보낼 수 있습니다.</li></ol><div class="gallery "><figure class="desktop"><a class="zoom" href="images/p01.webp" aria-label="로어북 보관함·가져오기/새 로어북 확대"><img src="images/p01.webp" width="1200" height="788" alt="로어북 보관함·가져오기/새 로어북" loading="lazy" decoding="async"></a><figcaption>로어북 보관함·가져오기/새 로어북 <span>P01</span></figcaption></figure><figure class="desktop"><a class="zoom" href="images/p02.webp" aria-label="로어북 상세의 전체 구조 및 항목 목록 확대"><img src="images/p02.webp" width="1200" height="788" alt="로어북 상세의 전체 구조 및 항목 목록" loading="lazy" decoding="async"></a><figcaption>로어북 상세의 전체 구조 및 항목 목록 <span>P02</span></figcaption></figure><figure class="desktop"><a class="zoom" href="images/p03.webp" aria-label="오른쪽 키워드·조건·내용·편집 확대"><img src="images/p03.webp" width="971" height="1089" alt="오른쪽 키워드·조건·내용·편집" loading="lazy" decoding="async"></a><figcaption>오른쪽 키워드·조건·내용·편집 <span>P03</span></figcaption></figure></div></section><section id="p08" class="chapter" data-title="페르소나 보관함"><h2>페르소나 보관함</h2><ol><li><b>페르소나 보관함</b>에서 새 항목을 만들거나 검색과 폴더로 찾습니다.</li><li>사진·이름·메모·태그를 편집하고 내용 시트를 추가합니다.</li><li>시트 이름과 순서를 정리한 후 저장하고, 연결된 캐릭터 목록에서 관계를 확인합니다.</li></ol><div class="gallery "><figure class="desktop"><a class="zoom" href="images/p34.webp" aria-label="페르소나 목록·연결 표시 확대"><img src="images/p34.webp" width="1200" height="788" alt="페르소나 목록·연결 표시" loading="lazy" decoding="async"></a><figcaption>페르소나 목록·연결 표시 <span>P34</span></figcaption></figure><figure class="desktop"><a class="zoom" href="images/p35.webp" aria-label="페르소나 상세·내용 시트·연결 확대"><img src="images/p35.webp" width="1200" height="833" alt="페르소나 상세·내용 시트·연결" loading="lazy" decoding="async"></a><figcaption>페르소나 상세·내용 시트·연결 <span>P35</span></figcaption></figure></div></section><section id="p09" class="chapter" data-title="재니터AI 카드캡쳐"><h2>재니터AI 카드캡쳐</h2><p>공개된 캐릭터 설정을 카드캡쳐 실리로 가져오는 기능입니다. PC 프로그램을 실행한 상태에서 Tampermonkey가 설치된 브라우저를 준비합니다.</p><ol><li>카드 도감에서 <b>카드캡쳐</b>를 클릭합니다.</li><li>창 아래의 <b>전체복사</b> (①)를 클릭합니다.</li></ol><div class="gallery "><figure class="desktop"><a class="zoom" href="images/p36.webp" aria-label="PC 스크립트 복사 창 — ① 전체복사 확대"><img src="images/p36.webp" width="668" height="404" alt="PC 스크립트 복사 창 — ① 전체복사" loading="lazy" decoding="async"></a><figcaption>PC 스크립트 복사 창 — ① 전체복사 <span>P36</span></figcaption></figure></div><ol start="3"><li>Tampermonkey에서 새 스크립트를 만들고 복사한 내용을 모두 붙여넣어 저장합니다.</li><li>재니터AI 공개 캐릭터 상세 페이지를 열고 Tampermonkey 메뉴의 <b>카드캡쳐 실리로 보내기</b>를 선택합니다.</li><li>앱 카드 도감에서 등록 결과를 확인합니다. 중복 안내가 뜨면 기존 카드와 비교 후 선택합니다.</li></ol><div class="note">공개 여부와 로그인 상태를 확인해 주세요. 모바일용 스크립트와 PC용 스크립트는 서로 바꿔 쓰지 않습니다.</div></section><section id="p10" class="chapter" data-title="일반 설정·데이터·테마"><h2>일반 설정·데이터·테마</h2><p><b>설정 → 일반</b>에서 테마, 페르소나 표시, 카드 도감 표시 범위를 선택하고 저장합니다. <b>데이터</b> 탭에서는 내 보관함 위치를 확인하고 전체 데이터 백업·복원을 실행할 수 있습니다. 백업 파일은 별도 안전한 위치에 보관하세요.</p><div class="gallery "><figure class="desktop"><a class="zoom" href="images/p08.webp" aria-label="일반 설정·테마·페르소나·표시 범위 확대"><img src="images/p08.webp" width="871" height="721" alt="일반 설정·테마·페르소나·표시 범위" loading="lazy" decoding="async"></a><figcaption>일반 설정·테마·페르소나·표시 범위 <span>P08</span></figcaption></figure><figure class="desktop"><a class="zoom" href="images/p04.webp" aria-label="내 보관함 경로와 데이터 백업/복원 확대"><img src="images/p04.webp" width="871" height="720" alt="내 보관함 경로와 데이터 백업/복원" loading="lazy" decoding="async"></a><figcaption>내 보관함 경로와 데이터 백업/복원 <span>P04</span></figcaption></figure></div><h3>테마 9종</h3><div class="gallery themes"><figure class="desktop"><a class="zoom" href="images/p29.webp" aria-label="테마: 마법소녀 핑크 확대"><img src="images/p29.webp" width="1200" height="788" alt="테마: 마법소녀 핑크" loading="lazy" decoding="async"></a><figcaption>테마: 마법소녀 핑크 <span>P29</span></figcaption></figure><figure class="desktop"><a class="zoom" href="images/p27.webp" aria-label="테마: 마법소녀 민트 확대"><img src="images/p27.webp" width="1200" height="788" alt="테마: 마법소녀 민트" loading="lazy" decoding="async"></a><figcaption>테마: 마법소녀 민트 <span>P27</span></figcaption></figure><figure class="desktop"><a class="zoom" href="images/p25.webp" aria-label="테마: 마법소녀 네이비 확대"><img src="images/p25.webp" width="1200" height="788" alt="테마: 마법소녀 네이비" loading="lazy" decoding="async"></a><figcaption>테마: 마법소녀 네이비 <span>P25</span></figcaption></figure><figure class="desktop"><a class="zoom" href="images/p28.webp" aria-label="테마: 마법소녀 피치 확대"><img src="images/p28.webp" width="1200" height="788" alt="테마: 마법소녀 피치" loading="lazy" decoding="async"></a><figcaption>테마: 마법소녀 피치 <span>P28</span></figcaption></figure><figure class="desktop"><a class="zoom" href="images/p26.webp" aria-label="테마: 마법소녀 라벤더 확대"><img src="images/p26.webp" width="1200" height="788" alt="테마: 마법소녀 라벤더" loading="lazy" decoding="async"></a><figcaption>테마: 마법소녀 라벤더 <span>P26</span></figcaption></figure><figure class="desktop"><a class="zoom" href="images/p30.webp" aria-label="테마: 클래식 세이지 확대"><img src="images/p30.webp" width="1200" height="788" alt="테마: 클래식 세이지" loading="lazy" decoding="async"></a><figcaption>테마: 클래식 세이지 <span>P30</span></figcaption></figure><figure class="desktop"><a class="zoom" href="images/p33.webp" aria-label="테마: 클래식 화이트 확대"><img src="images/p33.webp" width="1200" height="788" alt="테마: 클래식 화이트" loading="lazy" decoding="async"></a><figcaption>테마: 클래식 화이트 <span>P33</span></figcaption></figure><figure class="desktop"><a class="zoom" href="images/p31.webp" aria-label="테마: 클래식 오트밀 확대"><img src="images/p31.webp" width="1200" height="788" alt="테마: 클래식 오트밀" loading="lazy" decoding="async"></a><figcaption>테마: 클래식 오트밀 <span>P31</span></figcaption></figure><figure class="desktop"><a class="zoom" href="images/p32.webp" aria-label="테마: 클래식 차콜 확대"><img src="images/p32.webp" width="1200" height="788" alt="테마: 클래식 차콜" loading="lazy" decoding="async"></a><figcaption>테마: 클래식 차콜 <span>P32</span></figcaption></figure></div></section><section id="p11" class="chapter" data-title="실리태번 및 모바일 연결"><h2>실리태번 및 모바일 연결</h2><ol><li><b>설정 → 연결</b>을 열고 실리태번 데이터 폴더를 찾아보기 또는 자동 찾기로 지정합니다.</li><li>채팅백업이 필요하면 <a href="#d01">실리태번 확장과 서버 플러그인</a>을 설치하고 확장 inbox 연결을 설정·확인합니다.</li><li>PC와 모바일을 연동할 때 모바일 연결을 켜고 서버 주소와 연결 토큰을 모바일 앱에 입력합니다.</li><li>PC와 모바일 사이의 수정·삭제 확인 정책을 선택하고 설정을 저장합니다. 모바일 앱에서 연결 테스트 후 필요한 동기화를 직접 실행합니다.</li></ol><div class="gallery "><figure class="desktop"><a class="zoom" href="images/p07.webp" aria-label="실리태번 폴더·확장·모바일 연결 및 토큰/정책 확대"><img src="images/p07.webp" width="858" height="1015" alt="실리태번 폴더·확장·모바일 연결 및 토큰/정책" loading="lazy" decoding="async"></a><figcaption>실리태번 폴더·확장·모바일 연결 및 토큰/정책 <span>P07</span></figcaption></figure></div><div class="note">연결 토큰은 비밀번호처럼 관리해 주세요. PC 원본을 변경하거나 삭제하는 작업은 확인창에서 대상과 저장소를 먼저 확인합니다.</div></section><section id="p12" class="chapter" data-title="번역 설정과 실행"><h2>번역 설정과 실행</h2><p><b>설정 → 번역</b>에서 기본 번역기와 설정할 엔진을 선택합니다. 엔진별 조건은 아래와 같습니다.</p><div class="tablewrap"><table><thead><tr><th>번역 엔진</th><th>준비 사항</th></tr></thead><tbody><tr><th>Google</th><td>Google 번역을 선택합니다.</td></tr><tr><th>NanoGPT</th><td>발급받은 API 키와 모델, 필요한 경우 추론 옵션</td></tr><tr><th>Vertex AI</th><td>Vertex AI Express Mode API 키와 모델 ID</td></tr><tr><th>Custom API</th><td>OpenAI 호환 API Base URL, API 키, 모델 ID</td></tr><tr><th>Codex CLI</th><td>Codex CLI 설치·로그인 확인, 모델 및 추론 설정</td></tr><tr><th>Antigravity CLI (AGY)</th><td>AGY CLI 설치·로그인 확인, 모델 선택</td></tr></tbody></table></div><div class="gallery "><figure class="desktop"><a class="zoom" href="images/p06.webp" aria-label="번역 설정 탭·기본 엔진·설정할 엔진 확대"><img src="images/p06.webp" width="1200" height="788" alt="번역 설정 탭·기본 엔진·설정할 엔진" loading="lazy" decoding="async"></a><figcaption>번역 설정 탭·기본 엔진·설정할 엔진 <span>P06</span></figcaption></figure></div><p>공통 번역 옵션에서 번역할 필드와 프롬프트를 선택합니다. 엔진 연결 테스트 후 설정을 저장합니다. 카드 상세에서 개별 필드나 미번역 항목, 전체 번역을 실행하고 필요하면 중지합니다. 원문은 유지하며 번역문을 확인·편집할 수 있습니다.</p><div class="gallery "><figure class="desktop"><a class="zoom" href="images/p05-a.webp" aria-label="번역 항목과 공통 프롬프트 · 1/2 확대"><img src="images/p05-a.webp" width="814" height="455" alt="번역 항목과 공통 프롬프트 · 1/2" loading="lazy" decoding="async"></a><figcaption>번역 항목과 공통 프롬프트 · 1/2 <span>P05-a</span></figcaption></figure><figure class="desktop"><a class="zoom" href="images/p05-b.webp" aria-label="번역 항목과 공통 프롬프트 · 2/2 확대"><img src="images/p05-b.webp" width="814" height="660" alt="번역 항목과 공통 프롬프트 · 2/2" loading="lazy" decoding="async"></a><figcaption>번역 항목과 공통 프롬프트 · 2/2 <span>P05-b</span></figcaption></figure></div></section><section id="p13" class="chapter" data-title="실리태번 보내기 및 채팅백업"><h2>실리태번 보내기 및 채팅백업</h2><p>채팅백업은 <a href="#d01">확장 설치</a> 후 실리태번에서 카드를 채팅과 함께 보관할 때 사용합니다.</p><ol><li>채팅백업 목록에서 캐릭터를 선택하고 상세 내용을 확인합니다.</li><li>카드 필드, 채팅 메타데이터 및 채팅 파일을 열어 백업된 내용을 확인합니다. 필요한 경우 복원용 파일을 내보냅니다.</li></ol><div class="gallery "><figure class="desktop"><a class="zoom" href="images/p12.webp" aria-label="채팅백업 목록·검색/필터·전송 확대"><img src="images/p12.webp" width="1200" height="788" alt="채팅백업 목록·검색/필터·전송" loading="lazy" decoding="async"></a><figcaption>채팅백업 목록·검색/필터·전송 <span>P12</span></figcaption></figure><figure class="desktop"><a class="zoom" href="images/p17.webp" aria-label="채팅백업 상세 전체 구조 확대"><img src="images/p17.webp" width="1200" height="788" alt="채팅백업 상세 전체 구조" loading="lazy" decoding="async"></a><figcaption>채팅백업 상세 전체 구조 <span>P17</span></figcaption></figure><figure class="narrow"><a class="zoom" href="images/p15.webp" aria-label="채팅백업 좌측 프로필 및 관리 버튼 확대"><img src="images/p15.webp" width="232" height="1005" alt="채팅백업 좌측 프로필 및 관리 버튼" loading="lazy" decoding="async"></a><figcaption>채팅백업 좌측 프로필 및 관리 버튼 <span>P15</span></figcaption></figure><figure class="desktop"><a class="zoom" href="images/p14-a.webp" aria-label="채팅백업 오른쪽 본문·번역·카드 필드 · 1/2 확대"><img src="images/p14-a.webp" width="1144" height="899" alt="채팅백업 오른쪽 본문·번역·카드 필드 · 1/2" loading="lazy" decoding="async"></a><figcaption>채팅백업 오른쪽 본문·번역·카드 필드 · 1/2 <span>P14-a</span></figcaption></figure><figure class="desktop"><a class="zoom" href="images/p14-b.webp" aria-label="채팅백업 오른쪽 본문·번역·카드 필드 · 2/2 확대"><img src="images/p14-b.webp" width="1144" height="843" alt="채팅백업 오른쪽 본문·번역·카드 필드 · 2/2" loading="lazy" decoding="async"></a><figcaption>채팅백업 오른쪽 본문·번역·카드 필드 · 2/2 <span>P14-b</span></figcaption></figure><figure class="desktop"><a class="zoom" href="images/p13.webp" aria-label="채팅 메타데이터 보기 확대"><img src="images/p13.webp" width="1086" height="572" alt="채팅 메타데이터 보기" loading="lazy" decoding="async"></a><figcaption>채팅 메타데이터 보기 <span>P13</span></figcaption></figure><figure class="desktop"><a class="zoom" href="images/p16.webp" aria-label="채팅 파일 선택 및 대화 내용 확대"><img src="images/p16.webp" width="1102" height="763" alt="채팅 파일 선택 및 대화 내용" loading="lazy" decoding="async"></a><figcaption>채팅 파일 선택 및 대화 내용 <span>P16</span></figcaption></figure></div><ol start="3"><li><b>실리태번으로 보내기</b>에서 함께 보낼 로어북·페르소나 등 첨부 범위를 선택합니다.</li><li>복원 결과를 확인합니다. 복원 후 백업을 삭제할지 선택하는 확인창이 나오면 보관할 경우 삭제하지 않는 옵션을 선택합니다.</li></ol><div class="gallery "><figure class="desktop"><a class="zoom" href="images/p10.webp" aria-label="함께 내보낼 로어북·페르소나 선택 확대"><img src="images/p10.webp" width="657" height="555" alt="함께 내보낼 로어북·페르소나 선택" loading="lazy" decoding="async"></a><figcaption>함께 내보낼 로어북·페르소나 선택 <span>P10</span></figcaption></figure><figure class="desktop"><a class="zoom" href="images/p09.webp" aria-label="복원 후 백업 삭제 여부 선택/취소 확대"><img src="images/p09.webp" width="458" height="224" alt="복원 후 백업 삭제 여부 선택/취소" loading="lazy" decoding="async"></a><figcaption>복원 후 백업 삭제 여부 선택/취소 <span>P09</span></figcaption></figure></div></section></div><div class="panel" data-panel="android"><div class="section-label">Android</div><section id="m01" class="chapter" data-title="설치 및 업데이트"><h2>설치 및 업데이트</h2><p><a class="btn" href="https://github.com/vatip13-spec/CardcaptorSilly/releases#release-mobile-v0.1.88">모바일 릴리즈 열기 ↗</a></p><ol><li>릴리즈에서 <code>CardcaptorSillyMobile-v0.1.88.apk</code>를 다운로드합니다.</li><li>내 파일 또는 다운로드 알림에서 APK를 열어 설치합니다. Android가 설치 권한을 묻는다면 해당 앱에 출처를 알 수 없는 앱 설치 허용을 설정합니다.</li><li>업데이트는 새 APK를 기존 앱 위에 설치합니다. 앱 ID와 서명이 동일해야 기존 데이터를 유지하며 업데이트할 수 있습니다.</li><li>버전을 확인합니다. 설치 오류로 기존 앱 삭제가 필요하다면 먼저 <a href="#m09">전체 데이터 백업</a>을 수행하세요.</li></ol></section><section id="m02" class="chapter" data-title="메인 화면·검색·선택"><h2>메인 화면·검색·선택</h2><p>서랍과 하단 내비게이션을 이용해 카드 도감, 즐겨찾기, 로어북, 페르소나 등으로 이동합니다.</p><ol><li>카드 도감에서 검색 필터를 펼쳐 검색 범위·정렬·번역 상태·보기 방식을 선택합니다.</li><li>폴더 및 태그로 카드를 분류하고 선택 관리에서 여러 카드를 선택합니다.</li><li>별표를 눌러 즐겨찾기에 추가합니다. 즐겨찾기 화면에서 등록된 카드를 모아 봅니다.</li></ol><div class="gallery "><figure class="phone"><a class="zoom" href="images/m04.webp" aria-label="서랍과 보관함 이동·설정 확대"><img src="images/m04.webp" width="1080" height="2109" alt="서랍과 보관함 이동·설정" loading="lazy" decoding="async"></a><figcaption>서랍과 보관함 이동·설정 <span>M04</span></figcaption></figure><figure class="phone"><a class="zoom" href="images/m22.webp" aria-label="카드 도감·가져오기·카드캡쳐·새 카드 확대"><img src="images/m22.webp" width="1080" height="2109" alt="카드 도감·가져오기·카드캡쳐·새 카드" loading="lazy" decoding="async"></a><figcaption>카드 도감·가져오기·카드캡쳐·새 카드 <span>M22</span></figcaption></figure><figure class="phone"><a class="zoom" href="images/m01.webp" aria-label="필터 펼침·검색 범위·선택 관리·보기 방식 확대"><img src="images/m01.webp" width="1080" height="2109" alt="필터 펼침·검색 범위·선택 관리·보기 방식" loading="lazy" decoding="async"></a><figcaption>필터 펼침·검색 범위·선택 관리·보기 방식 <span>M01</span></figcaption></figure><figure class="phone"><a class="zoom" href="images/m17.webp" aria-label="즐겨찾기 메뉴와 카드 목록 확대"><img src="images/m17.webp" width="1080" height="2109" alt="즐겨찾기 메뉴와 카드 목록" loading="lazy" decoding="async"></a><figcaption>즐겨찾기 메뉴와 카드 목록 <span>M17</span></figcaption></figure></div></section><section id="m03" class="chapter" data-title="카드 가져오기와 편집"><h2>카드 가져오기와 편집</h2><ol><li>카드 도감의 <b>가져오기</b>를 누르고 PNG/JSON 파일이나 폴더를 선택합니다.</li><li><b>새 카드</b>로 직접 작성하거나 등록한 카드에서 복제합니다.</li><li>카드를 열어 프로필, 원문·한국어·함께 보기, 번역, 상세 필드를 확인하고 수정 내용을 저장합니다.</li><li>내보내기 형식과 저장 위치를 선택하고 파일이 생성되었는지 확인합니다.</li></ol><div class="gallery "><figure class="phone"><a class="zoom" href="images/m27-a.webp" aria-label="프로필/관리, 번역/본문, 첫 메시지·추가 필드·연결 영역 · 1/3 확대"><img src="images/m27-a.webp" width="1080" height="2183" alt="프로필/관리, 번역/본문, 첫 메시지·추가 필드·연결 영역 · 1/3" loading="lazy" decoding="async"></a><figcaption>프로필/관리, 번역/본문, 첫 메시지·추가 필드·연결 영역 · 1/3 <span>M27-a</span></figcaption></figure><figure class="phone"><a class="zoom" href="images/m27-b.webp" aria-label="프로필/관리, 번역/본문, 첫 메시지·추가 필드·연결 영역 · 2/3 확대"><img src="images/m27-b.webp" width="1080" height="2183" alt="프로필/관리, 번역/본문, 첫 메시지·추가 필드·연결 영역 · 2/3" loading="lazy" decoding="async"></a><figcaption>프로필/관리, 번역/본문, 첫 메시지·추가 필드·연결 영역 · 2/3 <span>M27-b</span></figcaption></figure><figure class="phone"><a class="zoom" href="images/m27-c.webp" aria-label="프로필/관리, 번역/본문, 첫 메시지·추가 필드·연결 영역 · 3/3 확대"><img src="images/m27-c.webp" width="1080" height="2156" alt="프로필/관리, 번역/본문, 첫 메시지·추가 필드·연결 영역 · 3/3" loading="lazy" decoding="async"></a><figcaption>프로필/관리, 번역/본문, 첫 메시지·추가 필드·연결 영역 · 3/3 <span>M27-c</span></figcaption></figure></div></section><section id="m04" class="chapter" data-title="사진·디스크립션·첫 메시지·페르소나"><h2>사진·디스크립션·첫 메시지·페르소나</h2><h3>사진 관리</h3><p>카드 상세의 사진 관리에서 새 이미지를 추가하고 대표 사진을 선택합니다.</p><div class="gallery "><figure class="phone"><a class="zoom" href="images/m24.webp" aria-label="사진 추가·선택/관리 확대"><img src="images/m24.webp" width="1080" height="2109" alt="사진 추가·선택/관리" loading="lazy" decoding="async"></a><figcaption>사진 추가·선택/관리 <span>M24</span></figcaption></figure></div><h3>디스크립션 보관함</h3><p>내용 탭에서 여러 설정 버전을 보관합니다. 새 시트를 만들고 내용을 작성한 후 저장·적용합니다.</p><div class="gallery "><figure class="phone"><a class="zoom" href="images/m23.webp" aria-label="디스크립션 탭·추가·설정·저장/적용 확대"><img src="images/m23.webp" width="1080" height="2109" alt="디스크립션 탭·추가·설정·저장/적용" loading="lazy" decoding="async"></a><figcaption>디스크립션 탭·추가·설정·저장/적용 <span>M23</span></figcaption></figure></div><h3>첫 메시지 임시보관함</h3><p>그리팅의 임시보관함을 열어 메시지를 보관하거나 복사·이동하고 다시 적용합니다.</p><div class="gallery "><figure class="phone"><a class="zoom" href="images/m25.webp" aria-label="첫 메시지 임시보관함·탭·보관/적용 확대"><img src="images/m25.webp" width="1080" height="2109" alt="첫 메시지 임시보관함·탭·보관/적용" loading="lazy" decoding="async"></a><figcaption>첫 메시지 임시보관함·탭·보관/적용 <span>M25</span></figcaption></figure></div><h3>페르소나 관리</h3><p>캐릭터 카드에서 페르소나 관리를 열고 ＋로 생성 또는 연결합니다. ⚙에서 순서와 이름을 조정할 수 있습니다. 이름 변경은 페르소나 자체에 반영되며 ×는 해당 카드와의 연결 해제입니다.</p><div class="gallery "><figure class="phone"><a class="zoom" href="images/m26.webp" aria-label="연결된 페르소나와 내용 보기; 최신 톱니 확인 확대"><img src="images/m26.webp" width="1080" height="2109" alt="연결된 페르소나와 내용 보기; 최신 톱니 확인" loading="lazy" decoding="async"></a><figcaption>연결된 페르소나와 내용 보기; 최신 톱니 확인 <span>M26</span></figcaption></figure></div></section><section id="m05" class="chapter" data-title="로어북·페르소나 보관함"><h2>로어북·페르소나 보관함</h2><h3>로어북</h3><ol><li>로어북 보관함에서 JSON을 가져오거나 새 로어북을 만듭니다.</li><li>상세 화면을 스크롤하여 항목을 선택하고 키워드·조건·내용과 활성화 상태를 수정합니다.</li><li>항목을 정렬하고 번역·저장한 뒤 필요한 카드에 연결하거나 내보냅니다.</li></ol><div class="gallery "><figure class="phone"><a class="zoom" href="images/m02.webp" aria-label="로어북 찾기·생성·연결 표시 확대"><img src="images/m02.webp" width="1080" height="2109" alt="로어북 찾기·생성·연결 표시" loading="lazy" decoding="async"></a><figcaption>로어북 찾기·생성·연결 표시 <span>M02</span></figcaption></figure><figure class="phone"><a class="zoom" href="images/m03-a.webp" aria-label="상단 이름/연결, 항목 목록과 편집, 키워드/조건/저장 · 1/3 확대"><img src="images/m03-a.webp" width="1080" height="1841" alt="상단 이름/연결, 항목 목록과 편집, 키워드/조건/저장 · 1/3" loading="lazy" decoding="async"></a><figcaption>상단 이름/연결, 항목 목록과 편집, 키워드/조건/저장 · 1/3 <span>M03-a</span></figcaption></figure><figure class="phone"><a class="zoom" href="images/m03-b.webp" aria-label="상단 이름/연결, 항목 목록과 편집, 키워드/조건/저장 · 2/3 확대"><img src="images/m03-b.webp" width="1080" height="1750" alt="상단 이름/연결, 항목 목록과 편집, 키워드/조건/저장 · 2/3" loading="lazy" decoding="async"></a><figcaption>상단 이름/연결, 항목 목록과 편집, 키워드/조건/저장 · 2/3 <span>M03-b</span></figcaption></figure><figure class="phone"><a class="zoom" href="images/m03-c.webp" aria-label="상단 이름/연결, 항목 목록과 편집, 키워드/조건/저장 · 3/3 확대"><img src="images/m03-c.webp" width="1080" height="1977" alt="상단 이름/연결, 항목 목록과 편집, 키워드/조건/저장 · 3/3" loading="lazy" decoding="async"></a><figcaption>상단 이름/연결, 항목 목록과 편집, 키워드/조건/저장 · 3/3 <span>M03-c</span></figcaption></figure></div><h3>페르소나</h3><p>페르소나 보관함에서 새 항목을 만들고 사진·이름·관리용 메모를 수정합니다. 내용 시트를 추가하고 순서나 이름을 정리합니다. 연결된 캐릭터를 확인하고 저장합니다.</p><div class="gallery "><figure class="phone"><a class="zoom" href="images/m37.webp" aria-label="페르소나 보관함·연결 캐릭터 확대"><img src="images/m37.webp" width="1080" height="2109" alt="페르소나 보관함·연결 캐릭터" loading="lazy" decoding="async"></a><figcaption>페르소나 보관함·연결 캐릭터 <span>M37</span></figcaption></figure><figure class="phone"><a class="zoom" href="images/m38-a.webp" aria-label="이름·사진·연결 및 내용 탭·본문/번역 · 1/2 확대"><img src="images/m38-a.webp" width="1079" height="2131" alt="이름·사진·연결 및 내용 탭·본문/번역 · 1/2" loading="lazy" decoding="async"></a><figcaption>이름·사진·연결 및 내용 탭·본문/번역 · 1/2 <span>M38-a</span></figcaption></figure><figure class="phone"><a class="zoom" href="images/m38-b.webp" aria-label="이름·사진·연결 및 내용 탭·본문/번역 · 2/2 확대"><img src="images/m38-b.webp" width="1079" height="2232" alt="이름·사진·연결 및 내용 탭·본문/번역 · 2/2" loading="lazy" decoding="async"></a><figcaption>이름·사진·연결 및 내용 탭·본문/번역 · 2/2 <span>M38-b</span></figcaption></figure></div></section><section id="m06" class="chapter" data-title="재니터AI 카드캡쳐"><h2>재니터AI 카드캡쳐</h2><ol><li>Tampermonkey 사용자 스크립트가 동작하는 모바일 브라우저를 준비합니다.</li><li>앱의 <b>설정 → 캡처</b>에서 수신기를 시작합니다. 로컬 주소는 <code>127.0.0.1:47315</code>이며 자체 점검을 실행하고 필요하면 캡처 토큰을 복사합니다.</li></ol><div class="gallery "><figure class="phone"><a class="zoom" href="images/m16.webp" aria-label="수신기 시작/상태·자체 점검·토큰·알림 설정 확대"><img src="images/m16.webp" width="1080" height="2109" alt="수신기 시작/상태·자체 점검·토큰·알림 설정" loading="lazy" decoding="async"></a><figcaption>수신기 시작/상태·자체 점검·토큰·알림 설정 <span>M16</span></figcaption></figure></div><ol start="3"><li>카드 도감의 <b>카드캡쳐</b>에서 <b>전체복사</b>를 눌러 모바일용 스크립트를 Tampermonkey에 새로 설치합니다.</li><li>공개 재니터AI 캐릭터 페이지에서 스크립트 메뉴의 <b>현재 캐릭터 카드캡쳐</b>를 누릅니다. 필요한 경우 토큰을 설정하고 연결 테스트를 진행합니다.</li><li>앱에 들어와 카드가 등록되었는지 확인합니다. 수신기 연결이 실패하면 스크립트에서 제공하는 앱 바로 보내기 또는 파일 저장 후 가져오기를 이용합니다.</li></ol><div class="gallery "><figure class="phone"><a class="zoom" href="images/m21.webp" aria-label="전체복사·캡처 수신기 설정 확대"><img src="images/m21.webp" width="1080" height="2109" alt="전체복사·캡처 수신기 설정" loading="lazy" decoding="async"></a><figcaption>전체복사·캡처 수신기 설정 <span>M21</span></figcaption></figure></div></section><section id="m07" class="chapter" data-title="일반 설정과 테마"><h2>일반 설정과 테마</h2><p><b>설정 → 일반</b>에서 테마, 페르소나 표시와 카드 도감 폴더 표시를 고르고 설정을 저장합니다.</p><div class="gallery "><figure class="phone"><a class="zoom" href="images/m15.webp" aria-label="테마·페르소나 표시·카드 도감 폴더 표시 확대"><img src="images/m15.webp" width="1080" height="2109" alt="테마·페르소나 표시·카드 도감 폴더 표시" loading="lazy" decoding="async"></a><figcaption>테마·페르소나 표시·카드 도감 폴더 표시 <span>M15</span></figcaption></figure></div><h3>테마 9종</h3><div class="gallery themes"><figure class="phone"><a class="zoom" href="images/m32.webp" aria-label="테마: 마법소녀 핑크 확대"><img src="images/m32.webp" width="1080" height="2109" alt="테마: 마법소녀 핑크" loading="lazy" decoding="async"></a><figcaption>테마: 마법소녀 핑크 <span>M32</span></figcaption></figure><figure class="phone"><a class="zoom" href="images/m30.webp" aria-label="테마: 마법소녀 민트 확대"><img src="images/m30.webp" width="1080" height="2109" alt="테마: 마법소녀 민트" loading="lazy" decoding="async"></a><figcaption>테마: 마법소녀 민트 <span>M30</span></figcaption></figure><figure class="phone"><a class="zoom" href="images/m28.webp" aria-label="테마: 마법소녀 네이비 확대"><img src="images/m28.webp" width="1080" height="2109" alt="테마: 마법소녀 네이비" loading="lazy" decoding="async"></a><figcaption>테마: 마법소녀 네이비 <span>M28</span></figcaption></figure><figure class="phone"><a class="zoom" href="images/m31.webp" aria-label="테마: 마법소녀 피치 확대"><img src="images/m31.webp" width="1080" height="2109" alt="테마: 마법소녀 피치" loading="lazy" decoding="async"></a><figcaption>테마: 마법소녀 피치 <span>M31</span></figcaption></figure><figure class="phone"><a class="zoom" href="images/m29.webp" aria-label="테마: 마법소녀 라벤더 확대"><img src="images/m29.webp" width="1080" height="2109" alt="테마: 마법소녀 라벤더" loading="lazy" decoding="async"></a><figcaption>테마: 마법소녀 라벤더 <span>M29</span></figcaption></figure><figure class="phone"><a class="zoom" href="images/m35.webp" aria-label="테마: 클래식 세이지 확대"><img src="images/m35.webp" width="1080" height="2109" alt="테마: 클래식 세이지" loading="lazy" decoding="async"></a><figcaption>테마: 클래식 세이지 <span>M35</span></figcaption></figure><figure class="phone"><a class="zoom" href="images/m34.webp" aria-label="테마: 클래식 화이트 확대"><img src="images/m34.webp" width="1080" height="2109" alt="테마: 클래식 화이트" loading="lazy" decoding="async"></a><figcaption>테마: 클래식 화이트 <span>M34</span></figcaption></figure><figure class="phone"><a class="zoom" href="images/m33.webp" aria-label="테마: 클래식 오트밀 확대"><img src="images/m33.webp" width="1080" height="2109" alt="테마: 클래식 오트밀" loading="lazy" decoding="async"></a><figcaption>테마: 클래식 오트밀 <span>M33</span></figcaption></figure><figure class="phone"><a class="zoom" href="images/m36.webp" aria-label="테마: 클래식 차콜 확대"><img src="images/m36.webp" width="1080" height="2109" alt="테마: 클래식 차콜" loading="lazy" decoding="async"></a><figcaption>테마: 클래식 차콜 <span>M36</span></figcaption></figure></div></section><section id="m08" class="chapter" data-title="데이터 연결 방식"><h2>데이터 연결 방식</h2><p><b>설정 → 데이터</b>의 연결 방식에서 현재 목적에 맞는 저장소를 선택합니다. 각각 보관함의 위치와 연결 대상이 다릅니다.</p><h3>1. 모바일 단독</h3><p>휴대폰 자체에 보관합니다. PC나 실리태번 서버 없이 카드 가져오기·편집과 카드캡쳐를 사용할 수 있습니다.</p><div class="gallery "><figure class="phone"><a class="zoom" href="images/m08-a.webp" aria-label="단독 모드, 보관함/데이터 관리, 백업/복원 · 1/2 확대"><img src="images/m08-a.webp" width="1079" height="1667" alt="단독 모드, 보관함/데이터 관리, 백업/복원 · 1/2" loading="lazy" decoding="async"></a><figcaption>단독 모드, 보관함/데이터 관리, 백업/복원 · 1/2 <span>M08-a</span></figcaption></figure><figure class="phone"><a class="zoom" href="images/m08-b.webp" aria-label="단독 모드, 보관함/데이터 관리, 백업/복원 · 2/2 확대"><img src="images/m08-b.webp" width="1079" height="1275" alt="단독 모드, 보관함/데이터 관리, 백업/복원 · 2/2" loading="lazy" decoding="async"></a><figcaption>단독 모드, 보관함/데이터 관리, 백업/복원 · 2/2 <span>M08-b</span></figcaption></figure></div><h3>2. Windows PC 카드캡쳐 실리</h3><p>PC 프로그램의 모바일 연결 기능을 켜고 PC 주소(포트 47316)와 PC 모바일 연결 토큰을 입력합니다. 수정·삭제 확인 정책을 선택하고 <b>연결 방식 저장</b>과 <b>연결 테스트</b>를 진행합니다. 동기화는 직접 실행합니다.</p><div class="gallery "><figure class="phone"><a class="zoom" href="images/m07-a.webp" aria-label="Windows PC 연결·주소/토큰·저장, 확인 정책 · 1/2 확대"><img src="images/m07-a.webp" width="1079" height="1299" alt="Windows PC 연결·주소/토큰·저장, 확인 정책 · 1/2" loading="lazy" decoding="async"></a><figcaption>Windows PC 연결·주소/토큰·저장, 확인 정책 · 1/2 <span>M07-a</span></figcaption></figure><figure class="phone"><a class="zoom" href="images/m07-b.webp" aria-label="Windows PC 연결·주소/토큰·저장, 확인 정책 · 2/2 확대"><img src="images/m07-b.webp" width="1079" height="1341" alt="Windows PC 연결·주소/토큰·저장, 확인 정책 · 2/2" loading="lazy" decoding="async"></a><figcaption>Windows PC 연결·주소/토큰·저장, 확인 정책 · 2/2 <span>M07-b</span></figcaption></figure></div><h3>3. 같은 기기 Termux 실리태번</h3><p>같은 휴대폰에 실리태번을 실행하고 <a href="#d03">서버 플러그인</a>을 설치합니다. 서버 주소 <code>http://127.0.0.1:47316</code> 및 확장의 모바일 연결 토큰을 입력하고 저장·테스트합니다.</p><div class="gallery "><figure class="phone"><a class="zoom" href="images/m05-a.webp" aria-label="같은 기기 Termux 선택·주소/토큰·연결 테스트와 저장 · 1/2 확대"><img src="images/m05-a.webp" width="1079" height="1425" alt="같은 기기 Termux 선택·주소/토큰·연결 테스트와 저장 · 1/2" loading="lazy" decoding="async"></a><figcaption>같은 기기 Termux 선택·주소/토큰·연결 테스트와 저장 · 1/2 <span>M05-a</span></figcaption></figure><figure class="phone"><a class="zoom" href="images/m05-b.webp" aria-label="같은 기기 Termux 선택·주소/토큰·연결 테스트와 저장 · 2/2 확대"><img src="images/m05-b.webp" width="1079" height="1027" alt="같은 기기 Termux 선택·주소/토큰·연결 테스트와 저장 · 2/2" loading="lazy" decoding="async"></a><figcaption>같은 기기 Termux 선택·주소/토큰·연결 테스트와 저장 · 2/2 <span>M05-b</span></figcaption></figure></div><h3>4. 다른 기기 Termux 실리태번 (Tailscale)</h3><p>두 기기가 Tailscale을 통해 통신할 수 있도록 연결하고, 서버 쪽의 Tailscale 주소를 <code>http://100.x.x.x:47316</code> 형태로 입력합니다. 확장 토큰 입력 후 저장·테스트합니다. 위 주소는 예시입니다.</p><div class="gallery "><figure class="phone"><a class="zoom" href="images/m06-a.webp" aria-label="다른 기기 Termux 선택·주소/토큰·연결 테스트 · 1/2 확대"><img src="images/m06-a.webp" width="1080" height="1303" alt="다른 기기 Termux 선택·주소/토큰·연결 테스트 · 1/2" loading="lazy" decoding="async"></a><figcaption>다른 기기 Termux 선택·주소/토큰·연결 테스트 · 1/2 <span>M06-a</span></figcaption></figure><figure class="phone"><a class="zoom" href="images/m06-b.webp" aria-label="다른 기기 Termux 선택·주소/토큰·연결 테스트 · 2/2 확대"><img src="images/m06-b.webp" width="1080" height="1141" alt="다른 기기 Termux 선택·주소/토큰·연결 테스트 · 2/2" loading="lazy" decoding="async"></a><figcaption>다른 기기 Termux 선택·주소/토큰·연결 테스트 · 2/2 <span>M06-b</span></figcaption></figure></div></section><section id="m09" class="chapter" data-title="수동 동기화·저장소 이동·삭제"><h2>수동 동기화·저장소 이동·삭제</h2><ol><li>PC와 연결된 상태에서 PC 동기화 메뉴를 열고 직접 동기화를 실행합니다. 연결했다는 이유만으로 자동 동기화되지 않습니다.</li><li>동기화 진행과 결과를 확인합니다. 중지가 필요하면 중지 기능을 사용하고 작업 완료 후 다른 저장소를 선택합니다.</li><li><b>저장소 관리</b>에서 현재 저장소를 확인하고 다른 저장소로 복사 또는 이동합니다. 이동 전 원본과 목적지를 확인하세요.</li><li><b>전체 데이터 백업·복원</b>으로 카드·로어북·페르소나 등 앱 데이터를 백업합니다. 인증값 등 일부 설정은 별도 보관이 필요할 수 있습니다.</li><li><b>이 기기에서만 삭제</b>에서 대상 종류를 선택하여 삭제합니다. PC 원본을 지우지 않으며 기기에서 제외한 자료는 일반 수동 동기화에서 제외될 수 있으므로 저장소 관리의 제외 목록도 확인하세요.</li></ol><div class="note danger">이동·삭제·복원은 원본이 있는 저장소를 먼저 확인하세요. 백업이 필요한 경우 반드시 삭제보다 먼저 진행합니다.</div><p>전체 데이터 백업과 기기 삭제 화면은 <a href="#m08">모바일 단독 모드의 데이터 설정 이미지</a>에서 확인할 수 있습니다.</p></section><section id="m10" class="chapter" data-title="번역 설정"><h2>번역 설정</h2><p><b>설정 → 번역</b>에서 기본 번역기와 설정할 번역 엔진을 선택합니다. API 키가 필요한 서비스는 발급받은 키를 사용하고 CLI는 해당 기기에 설치·로그인해야 합니다.</p><div class="tablewrap"><table><thead><tr><th>번역 엔진</th><th>준비 사항</th></tr></thead><tbody><tr><th>Google</th><td>Google 번역을 선택합니다.</td></tr><tr><th>NanoGPT</th><td>발급받은 API 키와 모델, 필요한 경우 추론 옵션</td></tr><tr><th>Vertex AI</th><td>Vertex AI Express Mode API 키와 모델 ID</td></tr><tr><th>Custom API</th><td>OpenAI 호환 API Base URL, API 키, 모델 ID</td></tr><tr><th>Codex CLI</th><td>Codex CLI 설치·로그인 확인, 모델 및 추론 설정</td></tr><tr><th>Antigravity CLI (AGY)</th><td>AGY CLI 설치·로그인 확인, 모델 선택</td></tr></tbody></table></div><h3>NanoGPT</h3><p>API 키와 모델을 설정합니다. 모델 목록을 불러오거나 원하는 모델 ID를 선택하고 추론 옵션을 조정합니다.</p><div class="gallery "><figure class="phone"><a class="zoom" href="images/m13-a.webp" aria-label="NanoGPT 키·모델·추론 설정 · 1/2 확대"><img src="images/m13-a.webp" width="1079" height="1623" alt="NanoGPT 키·모델·추론 설정 · 1/2" loading="lazy" decoding="async"></a><figcaption>NanoGPT 키·모델·추론 설정 · 1/2 <span>M13-a</span></figcaption></figure><figure class="phone"><a class="zoom" href="images/m13-b.webp" aria-label="NanoGPT 키·모델·추론 설정 · 2/2 확대"><img src="images/m13-b.webp" width="1079" height="1874" alt="NanoGPT 키·모델·추론 설정 · 2/2" loading="lazy" decoding="async"></a><figcaption>NanoGPT 키·모델·추론 설정 · 2/2 <span>M13-b</span></figcaption></figure></div><h3>Vertex AI 및 Custom API</h3><p>Vertex AI Express Mode의 API 키와 모델을 입력합니다. Custom은 OpenAI 호환 API 주소, 키 및 모델 ID를 설정합니다.</p><div class="gallery "><figure class="phone"><a class="zoom" href="images/m14-a.webp" aria-label="Vertex 인증·모델·생각 설정·연결 테스트 · 1/2 확대"><img src="images/m14-a.webp" width="1080" height="1331" alt="Vertex 인증·모델·생각 설정·연결 테스트 · 1/2" loading="lazy" decoding="async"></a><figcaption>Vertex 인증·모델·생각 설정·연결 테스트 · 1/2 <span>M14-a</span></figcaption></figure><figure class="phone"><a class="zoom" href="images/m14-b.webp" aria-label="Vertex 인증·모델·생각 설정·연결 테스트 · 2/2 확대"><img src="images/m14-b.webp" width="1080" height="1379" alt="Vertex 인증·모델·생각 설정·연결 테스트 · 2/2" loading="lazy" decoding="async"></a><figcaption>Vertex 인증·모델·생각 설정·연결 테스트 · 2/2 <span>M14-b</span></figcaption></figure><figure class="phone"><a class="zoom" href="images/m11-a.webp" aria-label="Custom API 주소·인증·모델·연결 테스트 · 1/2 확대"><img src="images/m11-a.webp" width="1079" height="1529" alt="Custom API 주소·인증·모델·연결 테스트 · 1/2" loading="lazy" decoding="async"></a><figcaption>Custom API 주소·인증·모델·연결 테스트 · 1/2 <span>M11-a</span></figcaption></figure><figure class="phone"><a class="zoom" href="images/m11-b.webp" aria-label="Custom API 주소·인증·모델·연결 테스트 · 2/2 확대"><img src="images/m11-b.webp" width="1079" height="1599" alt="Custom API 주소·인증·모델·연결 테스트 · 2/2" loading="lazy" decoding="async"></a><figcaption>Custom API 주소·인증·모델·연결 테스트 · 2/2 <span>M11-b</span></figcaption></figure></div><h3>Codex CLI / Antigravity CLI</h3><p>CLI 실행 기기를 자동 또는 사용 가능한 연결 대상으로 선택합니다. 현재 기기 Termux, 연결된 PC, 원격 실리태번 서버 등 환경에 맞는 실행 경로에서 도구 설치 및 로그인을 확인합니다. 모델을 선택하고 번역 연결 테스트를 합니다.</p><div class="gallery "><figure class="phone"><a class="zoom" href="images/m10-a.webp" aria-label="Codex CLI 모델·추론·실행 경로·확인 · 1/2 확대"><img src="images/m10-a.webp" width="1080" height="1634" alt="Codex CLI 모델·추론·실행 경로·확인 · 1/2" loading="lazy" decoding="async"></a><figcaption>Codex CLI 모델·추론·실행 경로·확인 · 1/2 <span>M10-a</span></figcaption></figure><figure class="phone"><a class="zoom" href="images/m10-b.webp" aria-label="Codex CLI 모델·추론·실행 경로·확인 · 2/2 확대"><img src="images/m10-b.webp" width="1080" height="1725" alt="Codex CLI 모델·추론·실행 경로·확인 · 2/2" loading="lazy" decoding="async"></a><figcaption>Codex CLI 모델·추론·실행 경로·확인 · 2/2 <span>M10-b</span></figcaption></figure><figure class="phone"><a class="zoom" href="images/m09-a.webp" aria-label="AGY 설정·실행/모델·확인 및 번역 테스트 · 1/2 확대"><img src="images/m09-a.webp" width="1079" height="1635" alt="AGY 설정·실행/모델·확인 및 번역 테스트 · 1/2" loading="lazy" decoding="async"></a><figcaption>AGY 설정·실행/모델·확인 및 번역 테스트 · 1/2 <span>M09-a</span></figcaption></figure><figure class="phone"><a class="zoom" href="images/m09-b.webp" aria-label="AGY 설정·실행/모델·확인 및 번역 테스트 · 2/2 확대"><img src="images/m09-b.webp" width="1079" height="1667" alt="AGY 설정·실행/모델·확인 및 번역 테스트 · 2/2" loading="lazy" decoding="async"></a><figcaption>AGY 설정·실행/모델·확인 및 번역 테스트 · 2/2 <span>M09-b</span></figcaption></figure></div><h3>공통 번역 옵션</h3><p>번역할 필드와 공통 프롬프트를 선택합니다. 설정을 저장한 뒤 카드 상세에서 개별·전체·미번역 번역을 실행하고 번역문을 확인합니다.</p><div class="gallery "><figure class="phone"><a class="zoom" href="images/m12-a.webp" aria-label="공통 번역 항목 선택 및 프롬프트 · 1/2 확대"><img src="images/m12-a.webp" width="1078" height="1488" alt="공통 번역 항목 선택 및 프롬프트 · 1/2" loading="lazy" decoding="async"></a><figcaption>공통 번역 항목 선택 및 프롬프트 · 1/2 <span>M12-a</span></figcaption></figure><figure class="phone"><a class="zoom" href="images/m12-b.webp" aria-label="공통 번역 항목 선택 및 프롬프트 · 2/2 확대"><img src="images/m12-b.webp" width="1078" height="1600" alt="공통 번역 항목 선택 및 프롬프트 · 2/2" loading="lazy" decoding="async"></a><figcaption>공통 번역 항목 선택 및 프롬프트 · 2/2 <span>M12-b</span></figcaption></figure></div></section><section id="m11" class="chapter" data-title="채팅백업과 복원"><h2>채팅백업과 복원</h2><p>채팅백업 메뉴는 데이터 설정 및 연결 조건에 따라 표시됩니다. 실리태번 확장에서 선택한 캐릭터와 채팅을 백업하거나 내보낸 파일을 가져옵니다.</p><ol><li>채팅백업 상세에서 카드 원문, 번역, 채팅 파일을 확인합니다.</li><li>메타데이터 보기와 채팅 파일 보기로 백업 내용을 점검합니다.</li><li>실리태번으로 보내거나 복원용 파일을 내보냅니다. 복원 후 원본 및 백업 삭제 여부를 확인합니다.</li></ol><div class="gallery "><figure class="phone"><a class="zoom" href="images/m20-a.webp" aria-label="상단 캐릭터·백업 조작, 카드 본문, 추가 영역과 채팅 관련 기능 · 1/3 확대"><img src="images/m20-a.webp" width="1079" height="2033" alt="상단 캐릭터·백업 조작, 카드 본문, 추가 영역과 채팅 관련 기능 · 1/3" loading="lazy" decoding="async"></a><figcaption>상단 캐릭터·백업 조작, 카드 본문, 추가 영역과 채팅 관련 기능 · 1/3 <span>M20-a</span></figcaption></figure><figure class="phone"><a class="zoom" href="images/m20-b.webp" aria-label="상단 캐릭터·백업 조작, 카드 본문, 추가 영역과 채팅 관련 기능 · 2/3 확대"><img src="images/m20-b.webp" width="1079" height="2124" alt="상단 캐릭터·백업 조작, 카드 본문, 추가 영역과 채팅 관련 기능 · 2/3" loading="lazy" decoding="async"></a><figcaption>상단 캐릭터·백업 조작, 카드 본문, 추가 영역과 채팅 관련 기능 · 2/3 <span>M20-b</span></figcaption></figure><figure class="phone"><a class="zoom" href="images/m20-c.webp" aria-label="상단 캐릭터·백업 조작, 카드 본문, 추가 영역과 채팅 관련 기능 · 3/3 확대"><img src="images/m20-c.webp" width="1079" height="2024" alt="상단 캐릭터·백업 조작, 카드 본문, 추가 영역과 채팅 관련 기능 · 3/3" loading="lazy" decoding="async"></a><figcaption>상단 캐릭터·백업 조작, 카드 본문, 추가 영역과 채팅 관련 기능 · 3/3 <span>M20-c</span></figcaption></figure><figure class="phone"><a class="zoom" href="images/m18.webp" aria-label="채팅백업 메타데이터 및 보기 전환 확대"><img src="images/m18.webp" width="1080" height="2109" alt="채팅백업 메타데이터 및 보기 전환" loading="lazy" decoding="async"></a><figcaption>채팅백업 메타데이터 및 보기 전환 <span>M18</span></figcaption></figure><figure class="phone"><a class="zoom" href="images/m19.webp" aria-label="실제 채팅 내용·채팅 파일 선택 확대"><img src="images/m19.webp" width="1080" height="2109" alt="실제 채팅 내용·채팅 파일 선택" loading="lazy" decoding="async"></a><figcaption>실제 채팅 내용·채팅 파일 선택 <span>M19</span></figcaption></figure></div></section></div><div class="panel" data-panel="extension"><div class="section-label">확장·플러그인</div><section id="d01" class="chapter" data-title="설치 전 준비"><h2>설치 전 준비</h2><p>카드캡쳐실리 백업·복원은 실리태번의 <b>화면 확장</b>과 <b>서버 플러그인</b>을 모두 설치해야 합니다. 독립 보관함만 사용하는 분은 이 설치를 건너뛰어도 됩니다.</p><p><a class="btn" href="https://github.com/vatip13-spec/card-chat-backup">확장 저장소 열기 ↗</a></p></section><section id="d02" class="chapter" data-title="화면 확장 설치 (공통)"><h2>화면 확장 설치 (공통)</h2><ol><li>실리태번을 실행하고 브라우저에서 엽니다.</li><li><b>확장 → 확장 설치</b> 메뉴를 엽니다.</li><li>아래 주소를 붙여넣고 설치합니다.</li></ol><div class="codeblock"><div class="codehead"><span>text</span><button type="button" class="copy">복사</button></div><pre><code>https://github.com/vatip13-spec/card-chat-backup</code></pre></div><p>화면 확장 폴더는 실리태번 루트의 <code>public/scripts/extensions/third-party/card-chat-backup/</code>에 있어야 합니다. 서버 플러그인은 별도로 설치합니다.</p></section><section id="d03" class="chapter" data-title="서버 플러그인 설치·업데이트"><h2>서버 플러그인 설치·업데이트</h2><div class="note">실리태번을 종료한 상태에서 진행합니다. 화면 확장과 서버 플러그인은 각각 업데이트해야 합니다.</div><div class="os-tabs"><button type="button" data-os="termux" aria-pressed="true">Termux</button><button type="button" data-os="powershell" aria-pressed="false">Windows PowerShell</button></div><div class="os-panel" data-os-panel="termux"><h3>Termux 최초 설치</h3><p>다음 명령을 순서대로 실행합니다. 기본 경로는 <code>~/SillyTavern</code>입니다.</p><div class="codeblock"><div class="codehead"><span>bash</span><button type="button" class="copy">복사</button></div><pre><code>pkg install git -y</code></pre></div><div class="codeblock"><div class="codehead"><span>bash</span><button type="button" class="copy">복사</button></div><pre><code>git clone https://github.com/vatip13-spec/card-chat-backup.git ~/cardcaptor-backup-installer</code></pre></div><div class="codeblock"><div class="codehead"><span>bash</span><button type="button" class="copy">복사</button></div><pre><code>bash ~/cardcaptor-backup-installer/install.sh</code></pre></div><p>실리태번이 다른 위치에 있으면 실제 경로를 지정하세요.</p><div class="codeblock"><div class="codehead"><span>bash</span><button type="button" class="copy">복사</button></div><pre><code>bash ~/cardcaptor-backup-installer/install.sh &quot;$HOME/실제경로/SillyTavern&quot;</code></pre></div><h3>Termux 업데이트</h3><p>처음 설치한 다운로드 폴더가 이미 있다면 clone 대신 아래 명령을 사용합니다.</p><div class="codeblock"><div class="codehead"><span>bash</span><button type="button" class="copy">복사</button></div><pre><code>git -C ~/cardcaptor-backup-installer pull --ff-only</code></pre></div><div class="codeblock"><div class="codehead"><span>bash</span><button type="button" class="copy">복사</button></div><pre><code>bash ~/cardcaptor-backup-installer/install.sh</code></pre></div></div><div class="os-panel" data-os-panel="powershell"><h3>Windows 최초 설치</h3><p>Git이 설치된 상태에서 PowerShell을 열고 실행합니다.</p><div class="codeblock"><div class="codehead"><span>powershell</span><button type="button" class="copy">복사</button></div><pre><code>git clone https://github.com/vatip13-spec/card-chat-backup.git &quot;$env:USERPROFILE\cardcaptor-backup-installer&quot;</code></pre></div><p><code>C:\SillyTavern</code>을 실제 설치 경로로 변경하여 아래 전체 코드를 실행하세요.</p><div class="codeblock"><div class="codehead"><span>powershell</span><button type="button" class="copy">복사</button></div><pre><code>$stPath = &#x27;C:\SillyTavern&#x27;
-$sourcePath = Join-Path $env:USERPROFILE &#x27;cardcaptor-backup-installer\plugins\cardcaptor-silly-inbox&#x27;
-if (-not (Test-Path -LiteralPath (Join-Path $stPath &#x27;config.yaml&#x27;))) { throw &#x27;실리태번 폴더를 찾지 못했습니다. $stPath를 확인하세요.&#x27; }
-if (-not (Test-Path -LiteralPath (Join-Path $sourcePath &#x27;index.mjs&#x27;))) { throw &#x27;서버 플러그인 파일을 찾지 못했습니다. 저장소 다운로드를 확인하세요.&#x27; }
-$pluginPath = Join-Path $stPath &#x27;plugins\cardcaptor-silly-inbox&#x27;
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f9f1f4">
+  <title>카드캡쳐 실리 · 사용설명서</title>
+  <meta name="description" content="카드캡쳐 실리 Windows, Android, 실리태번 확장 초보자용 상세 사용설명서">
+  <link rel="stylesheet" href="style.css">
+  <script src="manual.js" defer></script>
+</head>
+<body>
+<a href="#main" class="skip">본문 바로가기</a>
+
+<header>
+  <div class="top">
+    <a class="brand" href="#welcome">
+      <img src="emblem.svg" alt="" width="64" height="32">
+      <span>카드캡쳐 실리<small>초보자용 상세 사용설명서</small></span>
+    </a>
+    <div class="top-actions">
+      <a href="https://github.com/vatip13-spec/CardcaptorSilly" class="github" target="_blank" rel="noopener">GitHub ↗</a>
+      <button type="button" id="search-open" aria-label="설명서 검색">⌕ <span>검색</span></button>
+    </div>
+  </div>
+  <nav class="tabs" aria-label="플랫폼">
+    <a data-tab="home" href="#welcome">시작하기</a>
+    <a data-tab="windows" href="#p01">Windows (PC)</a>
+    <a data-tab="android" href="#m01">Android (모바일)</a>
+    <a data-tab="extension" href="#d01">실리태번 확장·백업</a>
+    <a data-tab="faq" href="#faq">자주 묻는 질문</a>
+  </nav>
+</header>
+
+<div class="layout">
+  <aside>
+    <button id="toc-toggle" aria-expanded="false">목차 보기 <span>▾</span></button>
+    <div id="toc">
+      <div class="side-group" data-side="home">
+        <h2>시작하기</h2>
+        <a href="#welcome" data-chapter="welcome">카드캡쳐 실리란?</a>
+        <a href="#which" data-chapter="which">나는 무엇을 받아야 할까?</a>
+        <a href="#quick" data-chapter="quick">처음 시작 4단계</a>
+        <a href="#terms" data-chapter="terms">기초 용어 한눈에 보기</a>
+      </div>
+      <div class="side-group" data-side="windows">
+        <h2>Windows (PC)</h2>
+        <a href="#p01" data-chapter="p01">설치 및 업데이트</a>
+        <a href="#p02" data-chapter="p02">화면 구성과 카드 도감</a>
+        <a href="#p03" data-chapter="p03">카드 가져오기·만들기·내보내기</a>
+        <a href="#p04" data-chapter="p04">캐릭터 카드 상세 보기·편집</a>
+        <a href="#p05" data-chapter="p05">사진·디스크립션·첫 메시지 보관함</a>
+        <a href="#p06" data-chapter="p06">캐릭터에 페르소나 연결하기</a>
+        <a href="#p07" data-chapter="p07">로어북 보관함</a>
+        <a href="#p08" data-chapter="p08">페르소나 보관함</a>
+        <a href="#p09" data-chapter="p09">재니터AI 카드캡쳐</a>
+        <a href="#p10" data-chapter="p10">일반 설정 및 데이터 백업</a>
+        <a href="#p11" data-chapter="p11">실리태번 및 모바일 연결 (상세)</a>
+        <a href="#p12" data-chapter="p12">번역 설정과 실행</a>
+        <a href="#p13" data-chapter="p13">실리태번 보내기 및 채팅백업</a>
+        <a href="#p14" data-chapter="p14">테마 미리보기 (9종)</a>
+      </div>
+      <div class="side-group" data-side="android">
+        <h2>Android (모바일)</h2>
+        <a href="#m01" data-chapter="m01">설치 및 업데이트</a>
+        <a href="#m02" data-chapter="m02">메인 화면·검색·선택 관리</a>
+        <a href="#m03" data-chapter="m03">카드 가져오기와 상세 편집</a>
+        <a href="#m04" data-chapter="m04">사진·디스크립션·첫 메시지·페르소나</a>
+        <a href="#m05" data-chapter="m05">로어북·페르소나 보관함</a>
+        <a href="#m06" data-chapter="m06">재니터AI 카드캡쳐</a>
+        <a href="#m07" data-chapter="m07">일반 설정</a>
+        <a href="#m08" data-chapter="m08">데이터 연결 방식 (4가지 모드)</a>
+        <a href="#m09" data-chapter="m09">수동 동기화·저장소 이동·삭제</a>
+        <a href="#m10" data-chapter="m10">번역 설정</a>
+        <a href="#m11" data-chapter="m11">채팅백업과 복원</a>
+        <a href="#m12" data-chapter="m12">테마 미리보기 (9종)</a>
+      </div>
+      <div class="side-group" data-side="extension">
+        <h2>실리태번 확장·백업</h2>
+        <a href="#d01" data-chapter="d01">설치 전 확인사항</a>
+        <a href="#d02" data-chapter="d02">1단계: 화면 확장 설치 (공통)</a>
+        <a href="#d03" data-chapter="d03">2단계: 서버 플러그인 설치</a>
+        <a href="#d04" data-chapter="d04">3단계: 플러그인 켜기 및 토큰 연결</a>
+        <a href="#d05" data-chapter="d05">캐릭터·채팅 백업하기</a>
+        <a href="#d06" data-chapter="d06">앱으로 보내기 vs 파일로 저장</a>
+        <a href="#d07" data-chapter="d07">실리태번으로 복원하기</a>
+        <a href="#d08" data-chapter="d08">복원 후 확인사항</a>
+      </div>
+      <div class="side-group" data-side="faq">
+        <h2>자주 묻는 질문</h2>
+        <a href="#faq" data-chapter="faq">문제 해결 FAQ</a>
+        <a href="#update" data-chapter="update">버전별 업데이트 방법 모음</a>
+      </div>
+    </div>
+  </aside>
+
+  <main id="main">
+    <!-- ==================== 시작하기 ==================== -->
+    <div class="panel" data-panel="home">
+      <div class="section-label">시작하기</div>
+
+      <section id="welcome" class="chapter" data-title="카드캡쳐 실리란?">
+        <h2>카드캡쳐 실리 사용설명서</h2>
+        <p class="lead">캐릭터 카드, 로어북, 페르소나를 실리태번(SillyTavern) 밖에서도 깔끔하게 정리하고, 원문·한국어 번역을 나란히 보며 수정·백업할 수 있는 전용 보관함 프로그램입니다.</p>
+        <div class="download-grid">
+          <a class="download pc" href="https://github.com/vatip13-spec/CardcaptorSilly/releases/tag/pc-v0.3.141" target="_blank" rel="noopener">
+            <strong>Windows 다운로드</strong>
+            <small>PC v0.3.141 · GitHub Releases ↗</small>
+          </a>
+          <a class="download android" href="https://github.com/vatip13-spec/CardcaptorSilly/releases#release-mobile-v0.1.88" target="_blank" rel="noopener">
+            <strong>Android 다운로드</strong>
+            <small>모바일 v0.1.88 · APK ↗</small>
+          </a>
+          <a class="download extension" href="https://github.com/vatip13-spec/card-chat-backup" target="_blank" rel="noopener">
+            <strong>실리태번 백업·복원 확장</strong>
+            <small>v0.2.17 · 채팅 백업용 선택 설치 ↗</small>
+          </a>
+        </div>
+        <div class="note">
+          이 설명서의 모든 스크린샷은 <strong>클릭하면 큰 화면으로 확대</strong>할 수 있습니다. 작은 글씨나 버튼 위치가 잘 안 보일 때는 사진을 눌러 확인해 보세요.
+        </div>
+      </section>
+
+      <section id="which" class="chapter" data-title="나는 무엇을 받아야 할까?">
+        <h2>나는 무엇을 받아야 할까? (상황별 선택 가이드)</h2>
+        <p>처음 오셨다면 아래 4가지 중 내 상황에 가장 가까운 것을 골라 따라가세요. <strong>모든 걸 다 설치할 필요는 없습니다.</strong></p>
+
+        <div class="guide-grid">
+          <div class="guide-card">
+            <span class="tag">PC 위주 사용자</span>
+            <strong>1. 컴퓨터에서 카드를 정리·번역하고 싶어요</strong>
+            <p>실리태번을 PC에서 쓰거나, 그냥 컴퓨터에 카드·로어북을 모아두고 번역·편집만 편하게 하고 싶은 경우입니다. <strong>Windows 버전</strong>만 받으면 됩니다.</p>
+            <a href="#p01">Windows 설치·사용법 보러 가기 →</a>
+          </div>
+
+          <div class="guide-card">
+            <span class="tag">모바일 위주 사용자</span>
+            <strong>2. 휴대폰으로 카드를 보고 Termux 실리태번과 쓰고 싶어요</strong>
+            <p>PC 없이 스마트폰 안에서만 카드를 보관·번역하거나, 같은 폰(Termux)에 설치된 실리태번과 연결해 쓰고 싶은 경우입니다. <strong>Android APK</strong>만 받으면 됩니다.</p>
+            <a href="#m01">Android 설치·사용법 보러 가기 →</a>
+          </div>
+
+          <div class="guide-card">
+            <span class="tag">PC + 모바일 동시 사용</span>
+            <strong>3. PC에서 정리·번역한 카드를 폰으로도 보고 싶어요</strong>
+            <p>집에서는 PC로 편하게 카드를 받고 번역한 뒤, 밖에서는 폰으로 구경하거나 옮겨 다니고 싶은 경우입니다. <strong>Windows + Android 둘 다</strong> 설치해 연동합니다.</p>
+            <a href="#p11">PC·모바일 연동 방법 보러 가기 →</a>
+          </div>
+
+          <div class="guide-card">
+            <span class="tag">선택 기능 · 채팅 백업</span>
+            <strong>4. 실리태번에서 하던 채팅 기록까지 통째로 백업하고 싶어요</strong>
+            <p>단순 카드 보관·번역만 한다면 설치할 필요 없습니다. 실리태번에 들어있는 캐릭터와 <strong>대화 내역(채팅 파일)</strong>을 한꺼번에 빼서 보관하고 싶을 때만 추가로 설치하세요.</p>
+            <a href="#d01">실리태번 확장 설치 보러 가기 →</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="quick" class="chapter" data-title="처음 시작 4단계">
+        <h2>처음 시작 4단계</h2>
+        <p>어느 버전을 받든 처음 시작하는 흐름은 똑같습니다.</p>
+        <ol>
+          <li><strong>내 환경에 맞는 프로그램 설치:</strong> 위 가이드에서 고른 Windows 또는 Android 앱을 설치해 실행합니다.</li>
+          <li><strong>카드 하나 넣어보기:</strong> 카드 도감 오른쪽 위의 <strong>카드 가져오기</strong>를 눌러 갖고 있는 캐릭터 카드(PNG 또는 JSON)를 하나 불러옵니다.</li>
+          <li><strong>상세 화면 구경하기:</strong> 불러온 카드를 눌러 프로필, 첫 메시지(그리팅), 디스크립션이 어떻게 보이는지 확인합니다.</li>
+          <li><strong>필요한 기능만 추가 설정:</strong> 번역을 쓰고 싶으면 <strong>설정 → 번역</strong>에서 엔진을 고르고, 실리태번이나 폰 연동이 필요할 때만 <strong>설정 → 연결/데이터</strong>를 만지면 됩니다.</li>
+        </ol>
+      </section>
+
+      <section id="terms" class="chapter" data-title="기초 용어 한눈에 보기">
+        <h2>기초 용어 한눈에 보기</h2>
+        <dl class="terms">
+          <dt>캐릭터 카드</dt>
+          <dd>AI 캐릭터의 성격, 설정, 첫 인사말 등이 들어있는 PNG 이미지 또는 JSON 파일입니다.</dd>
+          <dt>로어북</dt>
+          <dd>대화 중 특정 키워드가 나오면 자동으로 불러오는 세계관·배경 설정집입니다.</dd>
+          <dt>페르소나</dt>
+          <dd>채팅할 때 '나(사용자)'의 프로필과 설정입니다. 캐릭터마다 다른 페르소나를 연결해 둘 수 있습니다.</dd>
+          <dt>그리팅</dt>
+          <dd>채팅을 처음 시작할 때 캐릭터가 건네는 첫 메시지입니다.</dd>
+          <dt>내 보관함 / 실리태번</dt>
+          <dd><strong>내 보관함</strong>은 카드캡쳐 실리가 따로 관리하는 서재이고, <strong>실리태번</strong>은 연결된 실리태번 폴더의 데이터를 말합니다. 둘이 분리되어 있어 실수로 원본을 망가뜨릴 걱정이 적습니다.</dd>
+          <dt>채팅백업</dt>
+          <dd>실리태번 확장을 통해 캐릭터 카드와 실제 채팅 내역을 묶어서 보관해 둔 전용 보관함입니다.</dd>
+        </dl>
+      </section>
+    </div>
+
+    <!-- ==================== WINDOWS (PC) ==================== -->
+    <div class="panel" data-panel="windows">
+      <div class="section-label">Windows (PC)</div>
+
+      <section id="p01" class="chapter" data-title="설치 및 업데이트">
+        <h2>설치 및 업데이트</h2>
+        <p><a class="btn" href="https://github.com/vatip13-spec/CardcaptorSilly/releases/tag/pc-v0.3.141" target="_blank" rel="noopener">Windows 다운로드 페이지 열기 ↗</a></p>
+
+        <h3>처음 설치하는 분 (신규 설치)</h3>
+        <ol>
+          <li>다운로드 페이지의 Assets 목록에서 <strong><code>CardcaptorSilly.zip</code></strong>(전체 설치본)을 내려받습니다.</li>
+          <li>원하는 폴더(예: <code>C:\CardcaptorSilly</code> 또는 바탕화면)에 압축을 모두 풉니다.</li>
+          <li>압축을 푼 폴더 안에 있는 실행 파일(<code>Cardcaptor Silly.exe</code>)을 실행하면 바로 사용할 수 있습니다.</li>
+        </ol>
+
+        <h3>이미 설치해서 쓰던 분 (업데이트)</h3>
+        <ol>
+          <li>실행 중인 카드캡쳐 실리 프로그램을 <strong>완전히 종료</strong>합니다. (우측 상단 X 버튼으로 닫기)</li>
+          <li>Assets 목록에서 <strong><code>CardcaptorSilly-v0.3.141-auto-patch.zip</code></strong>을 내려받아 압축을 풉니다.</li>
+          <li>압축 푼 폴더 안의 <strong><code>Apply-Update.cmd</code></strong>를 더블클릭으로 실행합니다.</li>
+          <li>기존에 카드캡쳐 실리가 설치된 폴더를 선택해 업데이트를 마친 뒤, 프로그램을 다시 켜서 왼쪽 아래 버전(<code>v0.3.141</code>)을 확인합니다.</li>
+        </ol>
+        <div class="note">
+          <strong>주의:</strong> <code>auto-patch.zip</code>은 기존 설치 폴더를 덮어쓰는 업데이트 파일이므로, 처음 설치할 때는 반드시 전체 설치본(<code>CardcaptorSilly.zip</code>)을 받아야 합니다. 업데이트할 때 기존 카드 데이터가 들어있는 폴더를 지우지 마세요.
+        </div>
+      </section>
+
+      <section id="p02" class="chapter" data-title="화면 구성과 카드 도감">
+        <h2>화면 구성과 카드 도감</h2>
+        <p>프로그램을 켜면 가장 먼저 보이는 화면입니다. 아래 번호를 따라 각 구역의 역할을 확인하세요.</p>
+        <ul>
+          <li><span class="num-badge">1</span> <strong>왼쪽 메뉴:</strong> 카드 도감, 로어북 보관함, 페르소나 보관함, 즐겨찾기, 채팅백업으로 이동합니다. 그 아래에서는 폴더와 태그(AND 조건), 제작자로 카드를 좁혀 볼 수 있고, 맨 아래에서 보관 해제·설정·데이터 폴더 열기를 실행합니다.</li>
+          <li><span class="num-badge">2</span> <strong>상단 작업 버튼:</strong> <strong>전체 전송</strong>(여러 카드 보내기), <strong>카드캡쳐</strong>(재니터AI 가져오기), <strong>카드 가져오기</strong>(내 PC 파일 불러오기), <strong>+ 새 카드</strong>(직접 만들기) 버튼이 모여 있습니다.</li>
+          <li><span class="num-badge">3</span> <strong>검색과 저장소 전환:</strong> 검색 범위·폴더·정렬·번역 상태로 원하는 카드를 찾습니다. 아래쪽의 <strong>선택 관리</strong>로 여러 카드를 한꺼번에 선택할 수 있고, <strong>내 보관함</strong>과 <strong>실리태번</strong> 탭을 눌러 어느 쪽 카드를 볼지 전환합니다. 오른쪽 아이콘으로 카드 크기/목록 보기 방식을 바꿉니다.</li>
+        </ul>
+        <div class="gallery">
+          <figure class="desktop">
+            <a class="zoom" href="images/p18.webp" aria-label="PC 카드 도감 메인 화면 확대">
+              <img src="images/p18.webp" width="1200" height="788" alt="PC 카드 도감 메인 화면 — ① 왼쪽 메뉴, ② 상단 작업 버튼, ③ 검색·저장소 탭" loading="lazy" decoding="async">
+            </a>
+            <figcaption>카드 도감 메인 화면 — ① 메뉴 이동 · ② 카드 추가/가져오기 · ③ 검색 및 저장소 전환</figcaption>
+          </figure>
+        </div>
+        <p>각 카드 위쪽의 별(★) 아이콘을 누르면 즐겨찾기에 등록됩니다. 왼쪽 메뉴의 <strong>즐겨찾기</strong>를 누르면 아래처럼 별표 친 카드만 따로 모아 볼 수 있습니다.</p>
+        <div class="gallery">
+          <figure class="desktop">
+            <a class="zoom" href="images/p11.webp" aria-label="즐겨찾기 화면 확대">
+              <img src="images/p11.webp" width="1200" height="788" alt="즐겨찾기 보관함 화면" loading="lazy" decoding="async">
+            </a>
+            <figcaption>즐겨찾기 메뉴 — 별표(★)를 누른 카드만 모아 보는 화면</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="p03" class="chapter" data-title="카드 가져오기·만들기·내보내기">
+        <h2>카드 가져오기·만들기·내보내기</h2>
+        <ol>
+          <li><strong>내 PC에서 가져오기:</strong> 위 카드 도감 화면(<span class="num-badge">2</span>번 구역)의 <strong>카드 가져오기</strong>를 누르면 PNG 이미지나 JSON 카드 파일을 불러올 수 있습니다. 옆의 작은 화살표(<code>∨</code>)를 누르면 <strong>폴더째로 한꺼번에 가져오기</strong>도 가능합니다.</li>
+          <li><strong>직접 새 카드 만들기:</strong> 오른쪽 끝의 <strong>+ 새 카드</strong> 버튼을 누르면 이름, 설명, 첫 메시지를 직접 입력해 새 카드를 만들 수 있습니다.</li>
+          <li><strong>다른 형식으로 내보내기:</strong> 카드를 열어 왼쪽 관리 메뉴에서 <strong>카드 내보내기</strong>를 누르면 PNG 또는 JSON으로 저장됩니다. 사용할 프로그램에 맞춰 V2 또는 V3 형식을 고른 뒤 저장 폴더를 확인하세요.</li>
+        </ol>
+      </section>
+
+      <section id="p04" class="chapter" data-title="캐릭터 카드 상세 보기·편집">
+        <h2>캐릭터 카드 상세 보기·편집</h2>
+        <p>카드 목록에서 캐릭터를 클릭하면 왼쪽은 프로필·관리 버튼, 오른쪽은 본문·번역 영역이 열립니다.</p>
+
+        <h3>1. 왼쪽 프로필 및 관리 메뉴</h3>
+        <ul>
+          <li><span class="num-badge">1</span> <strong>기본 정보:</strong> 카드 형식(V2/V3), 토큰 수, 이름, 제작자, 버전, 분류 폴더를 확인하고 연필 아이콘으로 수정합니다.</li>
+          <li><span class="num-badge">2</span> <strong>태그 관리:</strong> 내가 정리용으로 붙이는 <strong>관리용 태그</strong>와 카드 파일 자체에 들어있는 <strong>카드 태그</strong>가 구분되어 표시됩니다.</li>
+          <li><span class="num-badge">3</span> <strong>주요 작업 버튼:</strong> 즐겨찾기, 사진 관리, 카드 내보내기, 카드 복제하기를 실행합니다.</li>
+          <li><span class="num-badge red">4</span> <strong>삭제 및 페르소나:</strong> <strong>캐릭터 완전 삭제</strong>는 복구할 수 없으니 주의하세요. 맨 아래 <strong>페르소나 관리</strong>에서 이 캐릭터와 짝지을 페르소나를 설정합니다.</li>
+        </ul>
+        <div class="gallery">
+          <figure class="narrow">
+            <a class="zoom" href="images/p22.webp" aria-label="카드 상세 왼쪽 프로필 영역 확대">
+              <img src="images/p22.webp" width="231" height="1290" alt="카드 상세 왼쪽 프로필 — ① 기본 정보, ② 태그, ③ 관리 버튼, ④ 삭제" loading="lazy" decoding="async">
+            </a>
+            <figcaption>카드 상세 왼쪽 — ① 기본 정보 · ② 태그 · ③ 관리 버튼 · ④ 완전 삭제</figcaption>
+          </figure>
+        </div>
+
+        <h3>2. 오른쪽 본문 및 번역 영역</h3>
+        <p>오른쪽 화면 상단에서는 <strong>한국어 보기 / 원문 보기 / 함께 보기</strong>를 전환하고, 번역기 실행과 <strong>디스크립션</strong>(캐릭터 핵심 설정)을 확인·수정합니다.</p>
+        <div class="gallery">
+          <figure class="desktop">
+            <a class="zoom" href="images/p21-a.webp" aria-label="카드 상세 오른쪽 상단 확대">
+              <img src="images/p21-a.webp" width="1137" height="933" alt="카드 상세 오른쪽 상단 — 번역 보기 전환 및 디스크립션" loading="lazy" decoding="async">
+            </a>
+            <figcaption>카드 상세 오른쪽 상단 — 보기 전환·번역 실행·디스크립션</figcaption>
+          </figure>
+        </div>
+        <p>아래로 스크롤하면 <strong>첫 메시지(그리팅)</strong>와 대체 인사말, 시스템 프롬프트 등 추가 설정 항목이 이어집니다. 각 항목 오른쪽 위의 연필 아이콘을 누르면 바로 수정·저장할 수 있습니다.</p>
+        <div class="gallery">
+          <figure class="desktop">
+            <a class="zoom" href="images/p21-b.webp" aria-label="카드 상세 오른쪽 하단 확대">
+              <img src="images/p21-b.webp" width="1137" height="877" alt="카드 상세 오른쪽 하단 — 첫 메시지 및 추가 필드" loading="lazy" decoding="async">
+            </a>
+            <figcaption>카드 상세 오른쪽 하단 — 첫 메시지(그리팅) 및 추가 설정</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="p05" class="chapter" data-title="사진·디스크립션·첫 메시지 보관함">
+        <h2>사진·디스크립션·첫 메시지 보관함</h2>
+        <p>한 캐릭터에 여러 장의 이미지나 여러 버전의 설정·첫 메시지를 저장해 두고 필요할 때 갈아끼울 수 있습니다.</p>
+
+        <h3>사진 관리</h3>
+        <ol>
+          <li><span class="num-badge">1</span> 오른쪽 위 <strong>사진 관리 → 사진 추가</strong>를 눌러 캐릭터의 다른 표정·일러스트 이미지를 여러 장 등록합니다.</li>
+          <li><span class="num-badge">2</span> 등록된 사진 중 하나를 클릭하면 도감 목록에 뜰 <strong>대표 사진</strong>으로 지정됩니다. 각 사진 오른쪽 위 휴지통 아이콘으로 삭제할 수 있습니다.</li>
+        </ol>
+        <div class="gallery">
+          <figure class="desktop">
+            <a class="zoom" href="images/p20.webp" aria-label="사진 관리 창 확대">
+              <img src="images/p20.webp" width="753" height="447" alt="사진 관리 창 — ① 사진 추가, ② 대표 사진 선택" loading="lazy" decoding="async">
+            </a>
+            <figcaption>사진 관리 — ① 사진 추가 · ② 대표 사진 선택</figcaption>
+          </figure>
+        </div>
+
+        <h3>디스크립션 보관함</h3>
+        <ol>
+          <li><span class="num-badge">1</span> 위쪽 번호 탭(<code>1, 2, 3...</code>)과 <strong>＋</strong> 버튼으로 여러 버전의 디스크립션 시트를 만들고 오갑니다.</li>
+          <li><span class="num-badge">2</span> <strong>원문 / 한국어 / 같이보기</strong>를 전환하며 내용을 수정합니다.</li>
+          <li><span class="num-badge">3</span> 수정이 끝나면 <strong>보관함 저장</strong>을 누르고, 실제 카드에 반영하려면 <strong>선택한 시트 적용</strong>을 누르세요.</li>
+        </ol>
+        <div class="gallery">
+          <figure class="desktop">
+            <a class="zoom" href="images/p19.webp" aria-label="디스크립션 보관함 확대">
+              <img src="images/p19.webp" width="1200" height="788" alt="디스크립션 보관함 — ① 시트 탭, ② 보기 전환, ③ 저장 및 적용" loading="lazy" decoding="async">
+            </a>
+            <figcaption>디스크립션 보관함 — ① 시트 선택 · ② 보기 전환 · ③ 저장/적용</figcaption>
+          </figure>
+        </div>
+
+        <h3>첫 메시지 임시보관함</h3>
+        <ol>
+          <li><span class="num-badge">1</span> 상단 번호 탭과 <strong>＋</strong>로 여러 버전의 첫 메시지를 보관합니다.</li>
+          <li><span class="num-badge">2</span> <strong>이 메시지 번역</strong> 버튼으로 현재 보고 있는 시트만 바로 번역할 수 있습니다.</li>
+          <li><span class="num-badge">3</span> 아래쪽 <strong>기본 첫 메시지로 이동 / 대체 메시지로 이동</strong> 버튼으로 시트 내용을 카드의 첫 메시지나 대체 인사말로 보냅니다.</li>
+          <li><span class="num-badge">4</span> 작업이 끝나면 오른쪽 아래 <strong>저장</strong>을 눌러 닫습니다.</li>
+        </ol>
+        <div class="gallery">
+          <figure class="desktop">
+            <a class="zoom" href="images/p23.webp" aria-label="첫 메시지 임시보관함 확대">
+              <img src="images/p23.webp" width="1089" height="917" alt="첫 메시지 임시보관함 — ① 시트 탭, ② 이 메시지 번역, ③ 이동 버튼, ④ 저장" loading="lazy" decoding="async">
+            </a>
+            <figcaption>첫 메시지 임시보관함 — ① 시트 탭 · ② 번역 · ③ 이동 · ④ 저장</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="p06" class="chapter" data-title="캐릭터에 페르소나 연결하기">
+        <h2>캐릭터에 페르소나 연결하기</h2>
+        <p>카드 상세 왼쪽에서 <strong>페르소나 관리</strong>를 누르면 이 캐릭터와 짝지을 페르소나를 관리하는 화면이 열립니다.</p>
+        <ol>
+          <li><span class="num-badge">1</span> 위쪽 탭에서 연결된 페르소나를 고르거나, <strong>＋</strong>로 새 페르소나를 연결하고 <strong>⚙(톱니)</strong>로 탭 순서·이름을 바꿉니다. (여기서 이름을 바꾸면 페르소나 보관함 이름도 함께 바뀝니다.)</li>
+          <li><span class="num-badge red">2</span> 오른쪽 위 <strong>연결 해제</strong>는 이 캐릭터와의 연결만 끊을 뿐, 페르소나 보관함에서 원본을 삭제하지 않습니다.</li>
+          <li><span class="num-badge">3</span> 아래쪽 번호 탭(<code>1</code>, <code>＋</code>, <code>⚙</code>)에서 해당 페르소나의 여러 내용 시트를 전환·편집할 수 있습니다.</li>
+        </ol>
+        <div class="gallery">
+          <figure class="desktop">
+            <a class="zoom" href="images/p24.webp" aria-label="캐릭터 페르소나 관리 화면 확대">
+              <img src="images/p24.webp" width="1200" height="788" alt="캐릭터 페르소나 관리 — ① 연결 탭/추가/톱니, ② 연결 해제, ③ 내용 시트" loading="lazy" decoding="async">
+            </a>
+            <figcaption>캐릭터 페르소나 관리 — ① 페르소나 탭 · ② 연결 해제 · ③ 내용 시트</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="p07" class="chapter" data-title="로어북 보관함">
+        <h2>로어북 보관함</h2>
+
+        <h3>1. 로어북 목록 화면</h3>
+        <ol>
+          <li><span class="num-badge">1</span> 오른쪽 위 <strong>JSON 가져오기</strong>로 기존 로어북 파일을 불러오거나 <strong>+ 새 로어북</strong>을 만듭니다.</li>
+          <li><span class="num-badge">2</span> <strong>내 보관함 / 채팅백업 / 실리태번</strong> 탭을 눌러 어느 저장소의 로어북을 볼지 전환합니다.</li>
+          <li><span class="num-badge">3</span> 로어북 카드 안에서 현재 연결된 캐릭터 아이콘들을 바로 확인하고, <code>＋</code>나 <code>×</code>로 연결을 관리합니다.</li>
+        </ol>
+        <div class="gallery">
+          <figure class="desktop">
+            <a class="zoom" href="images/p01.webp" aria-label="로어북 보관함 메인 확대">
+              <img src="images/p01.webp" width="1200" height="788" alt="로어북 보관함 메인 — ① 가져오기/새 로어북, ② 저장소 탭, ③ 로어북 카드" loading="lazy" decoding="async">
+            </a>
+            <figcaption>로어북 보관함 — ① 가져오기/생성 · ② 저장소 전환 · ③ 연결 캐릭터 확인</figcaption>
+          </figure>
+        </div>
+
+        <h3>2. 로어북 상세 화면 (전체 구조)</h3>
+        <ol>
+          <li><span class="num-badge">1</span> 왼쪽 위 <strong>+ 새 항목</strong> 버튼으로 로어북 엔트리를 추가합니다.</li>
+          <li><span class="num-badge">2</span> 왼쪽 항목 목록에서 편집할 엔트리를 클릭해 선택합니다.</li>
+          <li><span class="num-badge">3</span> 상단 번역기에서 <strong>미번역 번역</strong>을 누르면 아직 번역되지 않은 항목들을 한꺼번에 번역할 수 있습니다.</li>
+          <li><span class="num-badge">4</span> 수정이 끝나면 반드시 오른쪽 위 <strong>변경 저장</strong>을 누르세요.</li>
+        </ol>
+        <div class="gallery">
+          <figure class="desktop">
+            <a class="zoom" href="images/p02.webp" aria-label="로어북 상세 화면 확대">
+              <img src="images/p02.webp" width="1200" height="788" alt="로어북 상세 — ① 새 항목, ② 항목 목록, ③ 번역기, ④ 변경 저장" loading="lazy" decoding="async">
+            </a>
+            <figcaption>로어북 상세 — ① 새 항목 · ② 항목 선택 · ③ 일괄 번역 · ④ 변경 저장</figcaption>
+          </figure>
+        </div>
+
+        <h3>3. 오른쪽 항목 편집 영역</h3>
+        <ol>
+          <li><span class="num-badge">1</span> <strong>항목 이름 / 메모</strong>와 <strong>활성화 전략</strong>(키워드 발동 / 상시 활성화 등), <strong>활성화</strong> 체크 여부를 설정합니다.</li>
+          <li><span class="num-badge">2</span> <strong>주요 키워드</strong>와 선택 필터 키워드를 입력합니다.</li>
+          <li><span class="num-badge">3</span> <strong>영어 원문</strong>과 <strong>한국어 번역</strong>을 나란히 보며 수정하거나 다시 번역합니다.</li>
+          <li><span class="num-badge">4</span> 아래쪽 <strong>항목 설정</strong>에서 삽입 위치·순서·깊이·확률(%)을 세부 조정합니다.</li>
+        </ol>
+        <div class="gallery">
+          <figure class="desktop">
+            <a class="zoom" href="images/p03.webp" aria-label="로어북 오른쪽 편집 영역 확대">
+              <img src="images/p03.webp" width="971" height="1089" alt="로어북 오른쪽 편집 — ① 이름/전략, ② 키워드, ③ 원문/번역, ④ 항목 설정" loading="lazy" decoding="async">
+            </a>
+            <figcaption>항목 편집 영역 — ① 전략/활성화 · ② 키워드 · ③ 원문/번역 · ④ 세부 설정</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="p08" class="chapter" data-title="페르소나 보관함">
+        <h2>페르소나 보관함</h2>
+        <h3>1. 페르소나 목록</h3>
+        <ol>
+          <li><span class="num-badge">1</span> 오른쪽 위 <strong>+ 새 페르소나</strong> 버튼으로 새 사용자 프로필을 만듭니다.</li>
+          <li><span class="num-badge">2</span> <strong>내 보관함 / 채팅백업 / 실리태번</strong> 탭을 눌러 보관함별로 페르소나를 봅니다.</li>
+          <li><span class="num-badge">3</span> 페르소나 카드를 누르면 상세 편집 화면으로 들어가며, 카드 안에서 연결된 캐릭터 목록도 바로 확인합니다.</li>
+        </ol>
+        <div class="gallery">
+          <figure class="desktop">
+            <a class="zoom" href="images/p34.webp" aria-label="페르소나 보관함 목록 확대">
+              <img src="images/p34.webp" width="1200" height="788" alt="페르소나 보관함 — ① 새 페르소나, ② 저장소 탭, ③ 페르소나 카드" loading="lazy" decoding="async">
+            </a>
+            <figcaption>페르소나 보관함 — ① 새 페르소나 · ② 저장소 전환 · ③ 연결 캐릭터 확인</figcaption>
+          </figure>
+        </div>
+
+        <h3>2. 페르소나 상세 화면</h3>
+        <ol>
+          <li><span class="num-badge">1</span> 현재 이 페르소나가 어떤 캐릭터들과 연결되어 있는지 칩(버튼)으로 확인하고 바로 이동할 수 있습니다.</li>
+          <li><span class="num-badge">2</span> 왼쪽의 <strong>사진 관리</strong>로 페르소나 프로필 사진을 바꾸거나 추가합니다.</li>
+          <li><span class="num-badge">3</span> 번호 시트(<code>1</code>, <code>＋</code>, <code>⚙</code>)를 이용해 한 페르소나에 여러 버전의 설정을 저장해 두고, 아래에서 원문·한국어 번역을 함께 편집합니다.</li>
+        </ol>
+        <div class="gallery">
+          <figure class="desktop">
+            <a class="zoom" href="images/p35.webp" aria-label="페르소나 상세 화면 확대">
+              <img src="images/p35.webp" width="1200" height="833" alt="페르소나 상세 — ① 연결 캐릭터, ② 사진 관리, ③ 내용 시트" loading="lazy" decoding="async">
+            </a>
+            <figcaption>페르소나 상세 — ① 연결 캐릭터 · ② 사진 관리 · ③ 내용 시트</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="p09" class="chapter" data-title="재니터AI 카드캡쳐">
+        <h2>재니터AI 카드캡쳐</h2>
+        <p>재니터AI(JanitorAI) 웹사이트에 공개된 캐릭터 설정을 카드캡쳐 실리로 바로 가져오는 기능입니다. 브라우저에 <strong>Tampermonkey</strong> 확장 프로그램이 설치되어 있어야 합니다.</p>
+        <ol>
+          <li>PC 카드캡쳐 실리를 켜 둔 상태에서, 카드 도감 오른쪽 위의 <strong>카드캡쳐</strong> 버튼을 누릅니다.</li>
+          <li>창 아래의 <span class="num-badge">1</span> <strong>전체복사</strong> 버튼을 누릅니다.</li>
+        </ol>
+        <div class="gallery">
+          <figure class="desktop">
+            <a class="zoom" href="images/p36.webp" aria-label="PC 카드캡쳐 스크립트 복사 창 확대">
+              <img src="images/p36.webp" width="668" height="404" alt="PC 재니터AI 카드캡쳐 창 — ① 전체복사" loading="lazy" decoding="async">
+            </a>
+            <figcaption>PC 카드캡쳐 창 — ① 전체복사 클릭</figcaption>
+          </figure>
+        </div>
+        <ol start="3">
+          <li>브라우저의 Tampermonkey 아이콘을 눌러 <strong>새 스크립트 만들기</strong>를 열고, 기존 내용을 모두 지운 뒤 방금 복사한 코드를 붙여넣고 저장(<code>Ctrl+S</code>)합니다.</li>
+          <li>재니터AI에서 가져오고 싶은 <strong>공개 캐릭터 상세 페이지</strong>를 엽니다.</li>
+          <li>Tampermonkey 메뉴에서 <strong>카드캡쳐 실리로 보내기</strong>를 누릅니다.</li>
+          <li>앱으로 돌아와 카드 도감에 등록되었는지 확인합니다. 이미 같은 카드가 있으면 중복 안내창이 뜨므로 덮어쓸지 새로 저장할지 고르면 됩니다.</li>
+        </ol>
+        <div class="note">
+          캐릭터 설정이 비공개로 잠겨 있으면 가져오지 못할 수 있습니다. 또한 PC용 스크립트와 모바일용 스크립트는 작동 방식이 다르므로 서로 섞어 쓰지 마세요.
+        </div>
+      </section>
+
+      <section id="p10" class="chapter" data-title="일반 설정 및 데이터 백업">
+        <h2>일반 설정 및 데이터 백업</h2>
+        <p>왼쪽 아래의 <strong>설정</strong>을 열면 일반, 데이터, 연결, 번역 4개 탭이 나옵니다.</p>
+
+        <h3>1. 일반 탭</h3>
+        <ol>
+          <li><span class="num-badge">1</span> <strong>테마 선택:</strong> 마법소녀 5종 / 클래식 4종 중 원하는 화면 색상을 고릅니다. (전체 색상은 왼쪽 목차 맨 아래 <a href="#p14">테마 미리보기 (9종)</a>에서 한눈에 비교할 수 있습니다.)</li>
+          <li><span class="num-badge">2</span> <strong>큰 카드에 페르소나 이미지 표시:</strong> 카드 도감 목록의 카드 우측 하단에 연결된 페르소나 작은 아이콘을 띄울지 결정합니다.</li>
+          <li><span class="num-badge">3</span> <strong>모든 폴더 표시:</strong> 카드 도감에 모든 폴더의 카드를 표시할지 선택합니다.</li>
+          <li><span class="num-badge">4</span> 변경 후 반드시 <strong>설정 저장</strong>을 누르세요.</li>
+        </ol>
+        <div class="gallery">
+          <figure class="desktop">
+            <a class="zoom" href="images/p08.webp" aria-label="PC 일반 설정 창 확대">
+              <img src="images/p08.webp" width="871" height="721" alt="PC 일반 설정 — ① 테마 선택, ② 페르소나 표시, ③ 폴더 표시, ④ 설정 저장" loading="lazy" decoding="async">
+            </a>
+            <figcaption>설정 → 일반 탭 — ① 테마 선택 · ② 페르소나 표시 · ③ 폴더 표시 · ④ 설정 저장</figcaption>
+          </figure>
+        </div>
+
+        <h3>2. 데이터 탭 (보관함 위치 및 전체 백업)</h3>
+        <ol>
+          <li><span class="num-badge">1</span> <strong>내 카드 보관함:</strong> 현재 카드가 저장되는 PC 폴더 경로입니다. <strong>다른 폴더 열기</strong>로 보관함 위치를 바꾸거나, <strong>폴더 열기</strong>로 실제 파일들을 탐색기에서 바로 열어볼 수 있습니다.</li>
+          <li><span class="num-badge">2</span> <strong>데이터 백업과 복원:</strong> 업데이트 전이나 PC를 옮길 때 캐릭터 카드·로어북·실리태번 백업·페르소나를 체크해 <strong>데이터 백업</strong>을 눌러 파일 하나로 묶어 보관하세요. 나중에 <strong>데이터 복원</strong>으로 되살릴 수 있습니다.</li>
+          <li><span class="num-badge">3</span> 변경한 내용이 있다면 마지막에 <strong>설정 저장</strong>을 눌러 반영합니다.</li>
+        </ol>
+        <div class="gallery">
+          <figure class="desktop">
+            <a class="zoom" href="images/p04.webp" aria-label="PC 데이터 설정 창 확대">
+              <img src="images/p04.webp" width="871" height="720" alt="PC 설정 — 데이터 탭 (① 보관함 경로, ② 백업과 복원, ③ 설정 저장)" loading="lazy" decoding="async">
+            </a>
+            <figcaption>설정 → 데이터 탭 — ① 보관함 관리 · ② 백업/복원 · ③ 설정 저장</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="p11" class="chapter" data-title="실리태번 및 모바일 연결 (상세)">
+        <h2>실리태번 및 모바일 연결 (상세)</h2>
+        <p><strong>설정 → 연결</strong> 탭은 내 PC의 실리태번 폴더를 연결하거나, 휴대폰 앱과 데이터를 주고받기 위해 설정하는 곳입니다. 필요한 항목만 골라 순서대로 따라 하세요.</p>
+
+        <div class="gallery">
+          <figure class="desktop">
+            <a class="zoom" href="images/p07.webp" aria-label="PC 연결 설정 화면 확대">
+              <img src="images/p07.webp" width="858" height="1015" alt="PC 설정 — 연결 탭 (① 실리태번 폴더, ② 확장 인박스, ③ 모바일 연동, ④ 설정 저장)" loading="lazy" decoding="async">
+            </a>
+            <figcaption>설정 → 연결 탭 — ① 실리태번 폴더 · ② 확장 폴더 · ③ 모바일 연동 · ④ 설정 저장</figcaption>
+          </figure>
+        </div>
+
+        <h3><span class="num-badge">1</span> 실리태번 로컬 폴더 연결 (PC에 실리태번이 있는 분)</h3>
+        <ol>
+          <li>먼저 <strong>자동 찾기</strong>를 눌러 보세요. 보통 <code>C:\SillyTavern\data\default-user</code>처럼 설치 경로를 알아서 찾아 아래에 <em>'자동 감지됨'</em>으로 띄워 줍니다.</li>
+          <li>자동 찾기로 안 잡히면 <strong>찾아보기</strong>를 눌러 실리태번이 설치된 폴더(또는 그 안의 <code>data\default-user</code> 폴더)를 직접 골라 주세요.</li>
+          <li>연결이 끝나면 카드 도감 상단의 <strong>실리태번</strong> 탭에서 실리태번 안에 들어있는 카드들을 바로 볼 수 있습니다. (단순 보관함만 쓸 분은 비워두셔도 됩니다.)</li>
+        </ol>
+
+        <h3><span class="num-badge">2</span> 실리태번 확장 · 채팅백업 연결 (채팅 백업 기능을 쓰는 분)</h3>
+        <p>이 기능은 <a href="#d01">실리태번 확장·백업</a>을 먼저 설치한 분만 설정하면 됩니다.</p>
+        <ol>
+          <li><strong>채팅백업 및 실리태번 전송 메뉴 사용</strong>에 체크합니다.</li>
+          <li>실리태번 웹 화면의 확장 설정(<strong>카드캡쳐실리 백업·복원</strong>)에 표시되어 있는 <strong>'앱에 연결할 원격 받는 폴더'</strong> 경로(예: <code>C:\SillyTavern\data\default-user\cardcaptor-silly-inbox</code>)를 그대로 복사해서 <strong>원격 받는 폴더</strong> 칸에 붙여넣거나 <strong>찾아보기</strong>로 지정합니다.</li>
+        </ol>
+
+        <h3><span class="num-badge">3</span> 모바일 앱 연동 (PC ↔ 안드로이드 폰 연결)</h3>
+        <p>PC의 카드 보관함을 휴대폰 앱과 동기화해서 쓰고 싶을 때 사용합니다. (포트 번호는 <code>47316</code>을 사용합니다.)</p>
+        <ol>
+          <li><strong>휴대폰에서 접속할 PC 주소 선택:</strong>
+            <ul>
+              <li><strong>집 안 같은 와이파이에서만 연결할 때:</strong> 드롭다운에서 내 PC의 내부 IP(예: <code>192.168.x.x</code>)를 고릅니다.</li>
+              <li><strong>밖에서 모바일 데이터로도 연결할 때:</strong> PC와 폰 양쪽에 <strong>Tailscale</strong>을 켜 둔 상태에서 드롭다운의 <code>Tailscale</code> 주소(<code>100.x.x.x</code>)를 고릅니다.</li>
+            </ul>
+          </li>
+          <li><strong>연동 켜기</strong> 버튼을 누릅니다. 버튼 위쪽에 <em>'연결 대기 중 · 주소:47316'</em> 문구가 뜨면 PC 쪽 준비는 끝입니다.</li>
+          <li><strong>주소 복사</strong>와 <strong>토큰 복사</strong> 버튼을 각각 눌러, 휴대폰 앱의 <a href="#m08">설정 → 데이터(Windows PC 연결)</a> 칸에 그대로 붙여넣어 주세요.</li>
+          <li>필요하다면 아래쪽 <strong>모바일 연결 방법</strong>과 <strong>오프라인 수정·삭제 정책</strong>(연결이 끊긴 동안 수정/삭제한 내용을 어떻게 처리할지)을 펼쳐 확인하세요.</li>
+        </ol>
+
+        <h3><span class="num-badge">4</span> 설정 저장 누르기</h3>
+        <p>모든 설정을 마친 뒤에는 반드시 맨 오른쪽 아래의 <strong>설정 저장</strong>을 눌러야 적용됩니다. (모바일 연결을 켜둔 상태에서 PC 프로그램을 끄면 모바일 연동도 함께 멈추므로, 동기화할 때는 PC 앱이 켜져 있어야 합니다.)</p>
+      </section>
+
+      <section id="p12" class="chapter" data-title="번역 설정과 실행">
+        <h2>번역 설정과 실행</h2>
+        <p><strong>설정 → 번역</strong>에서 기본으로 쓸 번역기를 고르고, 사용할 엔진 탭을 눌러 키나 모델을 입력합니다.</p>
+        <div class="tablewrap">
+          <table>
+            <thead><tr><th>번역 엔진</th><th>준비할 것</th></tr></thead>
+            <tbody>
+              <tr><th>구글 번역</th><td>별도 API 키 없이 선택만 하면 바로 사용 가능합니다.</td></tr>
+              <tr><th>나노GPT (NanoGPT)</th><td>발급받은 NanoGPT API 키와 모델명 (목록 불러오기 버튼 활용)</td></tr>
+              <tr><th>Vertex AI</th><td>Vertex AI Express Mode API 키와 모델 ID</td></tr>
+              <tr><th>Custom API</th><td>OpenAI 호환 API 주소(Base URL), API 키, 모델 ID</td></tr>
+              <tr><th>Codex CLI</th><td>PC에 Codex CLI 설치 및 로그인 완료 후 모델 선택</td></tr>
+              <tr><th>Antigravity CLI (AGY)</th><td>PC에 AGY CLI 설치 및 로그인 완료 후 모델 선택</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <ol>
+          <li><span class="num-badge">1</span> <strong>기본 번역기</strong> 드롭다운에서 카드 번역 시 기본으로 실행할 엔진을 고릅니다.</li>
+          <li><span class="num-badge">2</span> 아래 6개 탭 중 설정할 엔진 탭을 클릭합니다.</li>
+          <li><span class="num-badge">3</span> API 키와 번역 모델(필요 시 <strong>모델 목록 불러오기</strong> 클릭)을 입력합니다.</li>
+          <li><span class="num-badge">4</span> 입력이 끝나면 <strong>설정 저장</strong>을 누릅니다.</li>
+        </ol>
+        <div class="gallery">
+          <figure class="desktop">
+            <a class="zoom" href="images/p06.webp" aria-label="PC 번역 설정 화면 확대">
+              <img src="images/p06.webp" width="1200" height="788" alt="PC 번역 설정 — ① 기본 번역기, ② 엔진 탭, ③ 키/모델 입력, ④ 설정 저장" loading="lazy" decoding="async">
+            </a>
+            <figcaption>설정 → 번역 탭 — ① 기본 번역기 · ② 엔진 선택 · ③ 키/모델 · ④ 설정 저장</figcaption>
+          </figure>
+        </div>
+
+        <p>번역 창 아래로 스크롤하면 <strong>공통 번역 옵션</strong>이 나옵니다. 먼저 번역할 항목(이름, 디스크립션, 첫 메시지 등)을 체크해 정해 둘 수 있습니다.</p>
+        <div class="gallery">
+          <figure class="desktop">
+            <a class="zoom" href="images/p05-a.webp" aria-label="공통 번역 항목 선택 확대">
+              <img src="images/p05-a.webp" width="814" height="470" alt="공통 번역 옵션 — 번역할 항목 체크" loading="lazy" decoding="async">
+            </a>
+            <figcaption>공통 번역 옵션(위) — 일괄 번역 시 포함할 항목 선택</figcaption>
+          </figure>
+        </div>
+        <p>그 아래에서는 AI 번역기에게 지시할 <strong>공통 번역 프롬프트</strong>를 수정하거나 기본값으로 되돌릴 수 있습니다.</p>
+        <div class="gallery">
+          <figure class="desktop">
+            <a class="zoom" href="images/p05-b.webp" aria-label="공통 번역 프롬프트 확대">
+              <img src="images/p05-b.webp" width="814" height="605" alt="공통 번역 옵션 — 번역 프롬프트 설정" loading="lazy" decoding="async">
+            </a>
+            <figcaption>공통 번역 옵션(아래) — 번역 프롬프트 편집</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="p13" class="chapter" data-title="실리태번 보내기 및 채팅백업">
+        <h2>실리태번 보내기 및 채팅백업</h2>
+        <p>실리태번 확장에서 캐릭터와 채팅 기록을 백업해 보내면, 왼쪽 메뉴의 <strong>채팅백업</strong> 보관함에 들어옵니다.</p>
+
+        <h3>1. 채팅백업 목록 화면</h3>
+        <ol>
+          <li><span class="num-badge">1</span> 상단 버튼으로 여러 백업을 한꺼번에 보내거나, 연결 코드를 복사하고, 목록을 새로고침하거나 백업 파일을 직접 가져옵니다.</li>
+          <li><span class="num-badge">2</span> 목록에서 캐릭터를 클릭하면 해당 백업의 상세 화면으로 들어갑니다.</li>
+        </ol>
+        <div class="gallery">
+          <figure class="desktop">
+            <a class="zoom" href="images/p12.webp" aria-label="채팅백업 목록 화면 확대">
+              <img src="images/p12.webp" width="1200" height="788" alt="채팅백업 목록 — ① 상단 작업 버튼, ② 백업된 카드 목록" loading="lazy" decoding="async">
+            </a>
+            <figcaption>채팅백업 목록 — ① 상단 버튼 · ② 백업된 캐릭터 선택</figcaption>
+          </figure>
+        </div>
+
+        <h3>2. 채팅백업 상세 화면과 좌/우 영역</h3>
+        <p>백업 카드를 열면 일반 카드 상세와 비슷하지만, 채팅 파일과 메타데이터를 보고 실리태번으로 복원하는 전용 버튼이 함께 표시됩니다.</p>
+        <div class="gallery">
+          <figure class="desktop">
+            <a class="zoom" href="images/p17.webp" aria-label="채팅백업 상세 화면 확대">
+              <img src="images/p17.webp" width="1200" height="788" alt="채팅백업 상세 전체 화면" loading="lazy" decoding="async">
+            </a>
+            <figcaption>채팅백업 상세 전체 화면 구조</figcaption>
+          </figure>
+        </div>
+
+        <p><strong>왼쪽 관리 메뉴</strong>에서는 아래 3가지 핵심 작업을 실행합니다:</p>
+        <ul>
+          <li><span class="num-badge">1</span> <strong>실리태번으로 보내기:</strong> 백업해 둔 캐릭터와 채팅을 실리태번으로 다시 복원합니다.</li>
+          <li><span class="num-badge">2</span> <strong>복원용 파일 내보내기:</strong> 나중에 확장의 복원 탭에서 불러올 수 있는 전용 백업 파일로 저장합니다.</li>
+          <li><span class="num-badge red">3</span> <strong>백업 삭제:</strong> 보관함에서 이 백업 기록을 지웁니다.</li>
+        </ul>
+        <div class="gallery">
+          <figure class="narrow">
+            <a class="zoom" href="images/p15.webp" aria-label="채팅백업 좌측 메뉴 확대">
+              <img src="images/p15.webp" width="232" height="1005" alt="채팅백업 왼쪽 — ① 실리태번으로 보내기, ② 복원용 내보내기, ③ 백업 삭제" loading="lazy" decoding="async">
+            </a>
+            <figcaption>왼쪽 관리 버튼 — ① 실리태번 전송 · ② 파일 내보내기 · ③ 백업 삭제</figcaption>
+          </figure>
+        </div>
+
+        <p><strong>오른쪽 본문</strong>의 상단에서는 백업된 카드의 원문/번역 디스크립션을 확인하고, 하단에서는 첫 메시지와 추가 필드를 확인합니다.</p>
+        <div class="gallery">
+          <figure class="desktop">
+            <a class="zoom" href="images/p14-a.webp" aria-label="채팅백업 오른쪽 상단 확대">
+              <img src="images/p14-a.webp" width="1144" height="880" alt="채팅백업 상세 오른쪽 상단" loading="lazy" decoding="async">
+            </a>
+            <figcaption>오른쪽 상단 — 백업된 카드 원문 및 번역 보기</figcaption>
+          </figure>
+          <figure class="desktop">
+            <a class="zoom" href="images/p14-b.webp" aria-label="채팅백업 오른쪽 하단 확대">
+              <img src="images/p14-b.webp" width="1144" height="852" alt="채팅백업 상세 오른쪽 하단" loading="lazy" decoding="async">
+            </a>
+            <figcaption>오른쪽 하단 — 첫 메시지 및 추가 설정 확인</figcaption>
+          </figure>
+        </div>
+
+        <h3>3. 메타데이터와 실제 채팅 내용 미리보기</h3>
+        <p>상세 화면에서 채팅 보기 버튼을 누르면 백업 날짜·메시지 수 같은 <strong>메타데이터</strong>와 <strong>실제 대화 내역(채팅 파일)</strong>을 실리태번을 켜지 않고도 바로 읽어볼 수 있습니다.</p>
+        <div class="gallery">
+          <figure class="desktop">
+            <a class="zoom" href="images/p13.webp" aria-label="채팅 메타데이터 창 확대">
+              <img src="images/p13.webp" width="1086" height="572" alt="채팅 메타데이터 보기 창" loading="lazy" decoding="async">
+            </a>
+            <figcaption>채팅 메타데이터 보기 — 백업된 채팅방 목록 및 요약 정보</figcaption>
+          </figure>
+        </div>
+        <div class="gallery">
+          <figure class="desktop">
+            <a class="zoom" href="images/p16.webp" aria-label="채팅 파일 내용 보기 창 확대">
+              <img src="images/p16.webp" width="1102" height="763" alt="채팅 파일 선택 및 대화 내용" loading="lazy" decoding="async">
+            </a>
+            <figcaption>채팅 파일 보기 — 저장된 대화 내용을 바로 열어 확인</figcaption>
+          </figure>
+        </div>
+
+        <h3>4. 실리태번으로 다시 보내기(복원)</h3>
+        <ol>
+          <li><span class="num-badge">1</span> <strong>실리태번으로 보내기</strong>를 누르면 캐릭터와 함께 보낼 로어북을 체크합니다.</li>
+          <li><span class="num-badge">2</span> 연결된 페르소나도 함께 보낼지 체크합니다.</li>
+          <li><span class="num-badge">3</span> 오른쪽 아래 <strong>계속</strong>을 눌러 전송합니다.</li>
+        </ol>
+        <div class="gallery">
+          <figure class="desktop">
+            <a class="zoom" href="images/p10.webp" aria-label="실리태번 보내기 첨부 선택 확대">
+              <img src="images/p10.webp" width="657" height="555" alt="함께 내보낼 항목 — ① 로어북 선택, ② 페르소나 선택, ③ 계속" loading="lazy" decoding="async">
+            </a>
+            <figcaption>함께 내보낼 항목 선택 — ① 로어북 · ② 페르소나 · ③ 계속</figcaption>
+          </figure>
+        </div>
+        <p>전송이 끝나면 백업 삭제 여부를 묻는 창이 뜹니다. 백업본을 보관함에 계속 남겨두려면 <span class="num-badge">1</span> <strong>복원만</strong>을 누르고, 복원 후 보관함에서 치우려면 <span class="num-badge red">2</span> <strong>복원 후 백업 삭제</strong>를 누르세요.</p>
+        <div class="gallery">
+          <figure class="desktop">
+            <a class="zoom" href="images/p09.webp" aria-label="복원 후 백업 삭제 확인창 확대">
+              <img src="images/p09.webp" width="458" height="224" alt="복원 후 확인창 — ① 복원만, ② 복원 후 백업 삭제" loading="lazy" decoding="async">
+            </a>
+            <figcaption>복원 후 확인창 — ① 백업 유지(복원만) · ② 복원 후 백업 삭제</figcaption>
+          </figure>
+        </div>
+        <div class="note danger">
+          <strong>중요 안내 (실리태번 전송 시 주의):</strong> 앱이나 PC 프로그램에서 실리태번으로 보낼 때, 특히 <strong>페르소나까지 함께 전송되는 경우 완료까지 꽤 긴 시간이 소요</strong>됩니다. 전송을 누른 직후 실리태번 창을 바로 닫지 마시고, 모든 데이터가 완전히 들어올 때까지 <strong>충분한 시간을 들인 뒤에 창을 닫아 주세요.</strong>
+        </div>
+      </section>
+
+      <section id="p14" class="chapter" data-title="테마 미리보기 (9종)">
+        <h2>PC (Windows) 테마 미리보기 (9종)</h2>
+        <p><strong>설정 → 일반 → 화면 테마</strong>에서 마법소녀 5종과 클래식 4종 중 원하는 테마를 골라 적용할 수 있습니다. 각 이미지를 클릭하면 크게 볼 수 있습니다.</p>
+        <div class="gallery themes">
+          <figure class="desktop"><a class="zoom" href="images/p29.webp" aria-label="PC 테마: 마법소녀 핑크 확대"><img src="images/p29.webp" width="1200" height="788" alt="PC 테마: 마법소녀 핑크" loading="lazy" decoding="async"></a><figcaption>마법소녀 · 핑크</figcaption></figure>
+          <figure class="desktop"><a class="zoom" href="images/p27.webp" aria-label="PC 테마: 마법소녀 민트 확대"><img src="images/p27.webp" width="1200" height="788" alt="PC 테마: 마법소녀 민트" loading="lazy" decoding="async"></a><figcaption>마법소녀 · 민트</figcaption></figure>
+          <figure class="desktop"><a class="zoom" href="images/p25.webp" aria-label="PC 테마: 마법소녀 네이비 확대"><img src="images/p25.webp" width="1200" height="788" alt="PC 테마: 마법소녀 네이비" loading="lazy" decoding="async"></a><figcaption>마법소녀 · 네이비</figcaption></figure>
+          <figure class="desktop"><a class="zoom" href="images/p28.webp" aria-label="PC 테마: 마법소녀 피치 확대"><img src="images/p28.webp" width="1200" height="788" alt="PC 테마: 마법소녀 피치" loading="lazy" decoding="async"></a><figcaption>마법소녀 · 피치</figcaption></figure>
+          <figure class="desktop"><a class="zoom" href="images/p26.webp" aria-label="PC 테마: 마법소녀 라벤더 확대"><img src="images/p26.webp" width="1200" height="788" alt="PC 테마: 마법소녀 라벤더" loading="lazy" decoding="async"></a><figcaption>마법소녀 · 라벤더</figcaption></figure>
+          <figure class="desktop"><a class="zoom" href="images/p30.webp" aria-label="PC 테마: 클래식 세이지 확대"><img src="images/p30.webp" width="1200" height="788" alt="PC 테마: 클래식 세이지" loading="lazy" decoding="async"></a><figcaption>클래식 · 세이지</figcaption></figure>
+          <figure class="desktop"><a class="zoom" href="images/p33.webp" aria-label="PC 테마: 클래식 화이트 확대"><img src="images/p33.webp" width="1200" height="788" alt="PC 테마: 클래식 화이트" loading="lazy" decoding="async"></a><figcaption>클래식 · 화이트</figcaption></figure>
+          <figure class="desktop"><a class="zoom" href="images/p31.webp" aria-label="PC 테마: 클래식 오트밀 확대"><img src="images/p31.webp" width="1200" height="788" alt="PC 테마: 클래식 오트밀" loading="lazy" decoding="async"></a><figcaption>클래식 · 오트밀</figcaption></figure>
+          <figure class="desktop"><a class="zoom" href="images/p32.webp" aria-label="PC 테마: 클래식 차콜 확대"><img src="images/p32.webp" width="1200" height="788" alt="PC 테마: 클래식 차콜" loading="lazy" decoding="async"></a><figcaption>클래식 · 차콜</figcaption></figure>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==================== ANDROID (모바일) ==================== -->
+    <div class="panel" data-panel="android">
+      <div class="section-label">Android (모바일)</div>
+
+      <section id="m01" class="chapter" data-title="설치 및 업데이트">
+        <h2>설치 및 업데이트</h2>
+        <p><a class="btn" href="https://github.com/vatip13-spec/CardcaptorSilly/releases#release-mobile-v0.1.88" target="_blank" rel="noopener">Android APK 다운로드 열기 ↗</a></p>
+        <ol>
+          <li>링크에서 <strong><code>CardcaptorSillyMobile-v0.1.88.apk</code></strong> 파일을 다운로드합니다.</li>
+          <li>다운로드 알림이나 스마트폰의 '내 파일' 앱에서 APK 파일을 눌러 설치합니다. 처음 설치할 때 <em>'출처를 알 수 없는 앱 설치'</em> 허용을 묻는다면 허용으로 켜 주세요.</li>
+          <li><strong>업데이트할 때:</strong> 기존 앱을 지우지 말고 새 APK를 그대로 덮어써서 설치하면 안에 있던 카드 데이터가 유지됩니다.</li>
+        </ol>
+        <div class="note">
+          만약 설치 충돌로 기존 앱을 지우고 새로 깔아야 한다면, 삭제하기 전에 반드시 <a href="#m09">설정 → 데이터 → 전체 데이터 백업·복원</a>으로 데이터를 먼저 백업해 두세요.
+        </div>
+      </section>
+
+      <section id="m02" class="chapter" data-title="메인 화면·검색·선택 관리">
+        <h2>메인 화면·검색·선택 관리</h2>
+
+        <h3>1. 왼쪽 서랍 메뉴 (≡)</h3>
+        <p>화면 왼쪽 위의 삼선(≡) 아이콘을 누르면 전체 메뉴 서랍이 열립니다.</p>
+        <ol>
+          <li><span class="num-badge">1</span> <strong>보관함 이동:</strong> 카드 도감, 로어북 보관함, 페르소나 보관함, 즐겨찾기 화면으로 이동합니다.</li>
+          <li><span class="num-badge">2</span> <strong>폴더 관리:</strong> <code>+</code>로 새 폴더를 만들거나 <code>⚙</code>로 폴더 순서를 바꾸고, 폴더 이름을 눌러 해당 폴더의 카드만 모아 봅니다.</li>
+          <li><span class="num-badge">3</span> <strong>기타 메뉴:</strong> 맨 아래에서 <strong>보관 해제</strong> 목록(잠시 숨겨둔 카드), <strong>설정</strong>, <strong>폴더 열기</strong>에 접근합니다.</li>
+        </ol>
+        <div class="gallery">
+          <figure class="phone">
+            <a class="zoom" href="images/m04.webp" aria-label="모바일 서랍 메뉴 확대">
+              <img src="images/m04.webp" width="1080" height="2109" alt="모바일 왼쪽 서랍 메뉴 — ① 보관함 이동, ② 폴더, ③ 설정/보관해제" loading="lazy" decoding="async">
+            </a>
+            <figcaption>왼쪽 서랍 메뉴 — ① 보관함 이동 · ② 폴더 · ③ 설정/보관 해제</figcaption>
+          </figure>
+        </div>
+
+        <h3>2. 카드 도감 메인 화면</h3>
+        <ol>
+          <li><span class="num-badge">1</span> <strong>상단 작업 버튼:</strong> <strong>전체 전송</strong>(연결된 곳으로 보내기), <strong>카드캡쳐</strong>(재니터AI 가져오기), <strong>가져오기</strong>(폰 파일 불러오기), <strong>+ 새 카드</strong>(직접 만들기)가 모여 있습니다.</li>
+          <li><span class="num-badge">2</span> <strong>검색과 필터:</strong> 검색창에 단어를 입력하거나, 오른쪽 <strong>필터 아이콘</strong>을 눌러 세부 조건을 엽니다.</li>
+          <li><span class="num-badge">3</span> <strong>저장소 탭:</strong> <strong>내 보관함</strong>과 <strong>실리태번</strong>(연결된 경우)을 탭으로 전환합니다.</li>
+        </ol>
+        <div class="gallery">
+          <figure class="phone">
+            <a class="zoom" href="images/m22.webp" aria-label="모바일 카드 도감 메인 확대">
+              <img src="images/m22.webp" width="1080" height="2109" alt="모바일 카드 도감 메인 — ① 상단 작업, ② 검색/필터, ③ 저장소 탭" loading="lazy" decoding="async">
+            </a>
+            <figcaption>카드 도감 메인 — ① 작업 버튼 · ② 검색/필터 · ③ 저장소 탭</figcaption>
+          </figure>
+        </div>
+
+        <h3>3. 검색 필터 펼치기와 다중 선택</h3>
+        <ol>
+          <li><span class="num-badge">1</span> 필터 아이콘을 누르면 검색 범위, 정렬 기준, 번역 상태, 캐릭터/관리 태그(AND 조건), 제작자 필터가 펼쳐집니다.</li>
+          <li><span class="num-badge">2</span> <strong>선택 관리</strong>를 누르면 체크 모드로 바뀝니다.</li>
+          <li><span class="num-badge">3</span> 여러 카드를 체크한 뒤 한꺼번에 <strong>폴더 이동, 삭제, 기기 삭제</strong>를 실행할 수 있습니다.</li>
+        </ol>
+        <div class="gallery">
+          <figure class="phone">
+            <a class="zoom" href="images/m01.webp" aria-label="모바일 검색 필터 펼침 확대">
+              <img src="images/m01.webp" width="1080" height="2109" alt="모바일 검색 필터 펼침 — ① 세부 필터, ② 선택 관리, ③ 일괄 작업" loading="lazy" decoding="async">
+            </a>
+            <figcaption>필터 펼침 및 다중 선택 — ① 세부 필터 · ② 선택 모드 · ③ 일괄 작업</figcaption>
+          </figure>
+        </div>
+
+        <h3>4. 즐겨찾기 화면</h3>
+        <p>카드 위쪽 별표(★)를 눌러 둔 캐릭터만 따로 모아 보는 화면입니다. 하단 탭의 <strong>즐겨찾기</strong>를 눌러 바로 열 수 있습니다.</p>
+        <div class="gallery">
+          <figure class="phone">
+            <a class="zoom" href="images/m17.webp" aria-label="모바일 즐겨찾기 확대">
+              <img src="images/m17.webp" width="1080" height="2109" alt="모바일 즐겨찾기 화면" loading="lazy" decoding="async">
+            </a>
+            <figcaption>즐겨찾기 모아보기</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="m03" class="chapter" data-title="카드 가져오기와 상세 편집">
+        <h2>카드 가져오기와 상세 편집</h2>
+        <p>카드 도감의 <strong>가져오기</strong>를 누르면 스마트폰에 저장된 PNG 이미지나 JSON 파일을 불러올 수 있고, 옆의 작은 화살표(<code>∨</code>)를 누르면 폴더째로 한꺼번에 가져옵니다. 직접 만들려면 <strong>+ 새 카드</strong>를 누르세요.</p>
+
+        <h3>1. 카드 상세 상단 (프로필 및 관리 버튼)</h3>
+        <p>카드를 탭해 열면 맨 위에는 대표 사진, 이름, 토큰 수, 분류 폴더, 관리용/카드 태그가 보입니다. 그 아래 버튼으로 <strong>즐겨찾기, 사진 관리, 카드 내보내기(PNG/JSON V2·V3), 복제하기, 완전 삭제, 페르소나 관리</strong>를 실행합니다.</p>
+        <div class="gallery">
+          <figure class="phone"><a class="zoom" href="images/m27-a.webp" aria-label="모바일 카드 상세 상단 확대"><img src="images/m27-a.webp" width="1080" height="2180" alt="모바일 카드 상세 상단 — 프로필과 관리 버튼" loading="lazy" decoding="async"></a><figcaption>카드 상세(위) — 프로필·태그·관리 버튼</figcaption></figure>
+        </div>
+
+        <h3>2. 카드 상세 중단 (번역 및 디스크립션)</h3>
+        <p>중간으로 스크롤하면 <strong>한국어 보기 / 원문 보기 / 함께 보기</strong> 전환 탭과 번역 실행 버튼이 나옵니다. <strong>디스크립션</strong> 옆의 연필 아이콘을 누르면 그 자리에서 바로 내용을 수정하고 저장할 수 있으며, 보관함 버튼을 누르면 여러 버전을 저장해 두고 바꿔 끼울 수 있습니다.</p>
+        <div class="gallery">
+          <figure class="phone"><a class="zoom" href="images/m27-b.webp" aria-label="모바일 카드 상세 중단 확대"><img src="images/m27-b.webp" width="1080" height="2220" alt="모바일 카드 상세 중단 — 번역과 본문" loading="lazy" decoding="async"></a><figcaption>카드 상세(중간) — 보기 전환·번역·디스크립션</figcaption></figure>
+        </div>
+
+        <h3>3. 카드 상세 하단 (첫 메시지 및 추가 설정)</h3>
+        <p>맨 아래로 내리면 <strong>첫 메시지(그리팅)</strong>와 대체 인사말, 시스템 프롬프트, 제작자 노트 등 추가 설정 항목이 있습니다. 첫 메시지 영역의 임시보관함 버튼으로 여러 인사말을 저장·교체할 수 있습니다.</p>
+        <div class="gallery">
+          <figure class="phone"><a class="zoom" href="images/m27-c.webp" aria-label="모바일 카드 상세 하단 확대"><img src="images/m27-c.webp" width="1080" height="2142" alt="모바일 카드 상세 하단 — 첫 메시지 및 추가 필드" loading="lazy" decoding="async"></a><figcaption>카드 상세(아래) — 첫 메시지·대체 인사말·추가 설정</figcaption></figure>
+        </div>
+      </section>
+
+      <section id="m04" class="chapter" data-title="사진·디스크립션·첫 메시지·페르소나">
+        <h2>사진·디스크립션·첫 메시지·페르소나</h2>
+
+        <h3>1. 사진 관리</h3>
+        <ol>
+          <li><span class="num-badge">1</span> <strong>사진 추가</strong>를 눌러 스마트폰 갤러리에서 이미지를 추가합니다.</li>
+          <li><span class="num-badge">2</span> 목록에서 원하는 사진을 탭하면 카드 도감에 표시될 대표 사진으로 바뀝니다. 각 사진 오른쪽 위 휴지통 아이콘으로 삭제합니다.</li>
+        </ol>
+        <div class="gallery">
+          <figure class="phone"><a class="zoom" href="images/m24.webp" aria-label="모바일 사진 관리 확대"><img src="images/m24.webp" width="1080" height="2109" alt="모바일 사진 관리 — ① 사진 추가, ② 대표 사진 선택" loading="lazy" decoding="async"></a><figcaption>사진 관리 — ① 사진 추가 · ② 대표 사진 선택</figcaption></figure>
+        </div>
+
+        <h3>2. 디스크립션 보관함</h3>
+        <ol>
+          <li><span class="num-badge">1</span> 번호 시트 탭과 <strong>＋</strong>, <strong>⚙</strong>로 여러 버전의 설정을 관리합니다.</li>
+          <li><span class="num-badge">2</span> <strong>한국어 보기 / 원문 보기 / 함께 보기</strong>를 전환하며 수정합니다.</li>
+          <li><span class="num-badge">3</span> 아래에서 <strong>보관함 저장</strong>(임시 저장) 또는 <strong>선택한 시트 적용</strong>(실제 카드에 반영)을 누릅니다.</li>
+        </ol>
+        <div class="gallery">
+          <figure class="phone"><a class="zoom" href="images/m23.webp" aria-label="모바일 디스크립션 보관함 확대"><img src="images/m23.webp" width="1080" height="2109" alt="모바일 디스크립션 보관함 — ① 시트 탭, ② 보기 전환, ③ 저장/적용" loading="lazy" decoding="async"></a><figcaption>디스크립션 보관함 — ① 시트 탭 · ② 보기 전환 · ③ 저장/적용</figcaption></figure>
+        </div>
+
+        <h3>3. 첫 메시지 임시보관함</h3>
+        <ol>
+          <li><span class="num-badge">1</span> 번호 탭과 <strong>＋</strong>로 여러 첫 메시지를 보관합니다.</li>
+          <li><span class="num-badge">2</span> 원문/번역 보기 방식을 고르고 내용을 편집합니다.</li>
+          <li><span class="num-badge">3</span> 아래 <strong>보관함 저장</strong> 또는 <strong>선택한 메시지 적용</strong>을 누릅니다.</li>
+        </ol>
+        <div class="gallery">
+          <figure class="phone"><a class="zoom" href="images/m25.webp" aria-label="모바일 첫 메시지 임시보관함 확대"><img src="images/m25.webp" width="1080" height="2109" alt="모바일 첫 메시지 임시보관함 — ① 시트 탭, ② 보기 전환, ③ 저장/적용" loading="lazy" decoding="async"></a><figcaption>첫 메시지 임시보관함 — ① 시트 탭 · ② 보기 전환 · ③ 저장/적용</figcaption></figure>
+        </div>
+
+        <h3>4. 페르소나 관리</h3>
+        <ol>
+          <li><span class="num-badge">1</span> 연결된 페르소나 탭, <strong>＋</strong>(새로 연결/생성), <strong>⚙</strong>(순서·이름 관리)을 사용합니다.</li>
+          <li><span class="num-badge red">2</span> <strong>연결 해제</strong>는 이 캐릭터와의 연결만 끊을 뿐, 페르소나 보관함 원본은 삭제하지 않습니다.</li>
+          <li><span class="num-badge">3</span> 아래쪽 번호 탭으로 페르소나 내용 시트를 오가며 편집·번역합니다.</li>
+        </ol>
+        <div class="gallery">
+          <figure class="phone"><a class="zoom" href="images/m26.webp" aria-label="모바일 캐릭터 페르소나 관리 확대"><img src="images/m26.webp" width="1080" height="2109" alt="모바일 페르소나 관리 — ① 페르소나 탭, ② 연결 해제, ③ 내용 시트" loading="lazy" decoding="async"></a><figcaption>페르소나 관리 — ① 페르소나 탭 · ② 연결 해제 · ③ 내용 시트</figcaption></figure>
+        </div>
+      </section>
+
+      <section id="m05" class="chapter" data-title="로어북·페르소나 보관함">
+        <h2>로어북·페르소나 보관함</h2>
+
+        <h3>1. 로어북 보관함 목록</h3>
+        <ol>
+          <li><span class="num-badge">1</span> 오른쪽 위 <strong>JSON 가져오기</strong>로 기존 로어북 파일을 불러오거나 <strong>+ 새 로어북</strong>을 누릅니다.</li>
+          <li><span class="num-badge">2</span> <strong>내 보관함 / 채팅백업 / 실리태번</strong> 탭을 전환합니다.</li>
+          <li><span class="num-badge">3</span> 로어북 카드를 눌러 상세 화면으로 들어가고, 카드 안의 캐릭터 아이콘으로 연결 상태를 봅니다. (<code>+</code>/<code>×</code>로 연결 추가·해제 가능)</li>
+        </ol>
+        <div class="gallery">
+          <figure class="phone"><a class="zoom" href="images/m02.webp" aria-label="모바일 로어북 목록 확대"><img src="images/m02.webp" width="1080" height="2109" alt="모바일 로어북 목록 — ① 가져오기/생성, ② 저장소 탭, ③ 로어북 카드" loading="lazy" decoding="async"></a><figcaption>로어북 보관함 — ① 가져오기/생성 · ② 저장소 탭 · ③ 연결 확인</figcaption></figure>
+        </div>
+
+        <h3>2. 로어북 상세 편집 (위 → 중간 → 아래)</h3>
+        <p><strong>상단</strong>에서는 로어북 이름, 연결된 캐릭터 칩, 번역기 설정, <strong>변경 저장</strong> 버튼을 확인합니다.</p>
+        <div class="gallery">
+          <figure class="phone"><a class="zoom" href="images/m03-a.webp" aria-label="모바일 로어북 상세 상단 확대"><img src="images/m03-a.webp" width="1080" height="1850" alt="모바일 로어북 상세 상단" loading="lazy" decoding="async"></a><figcaption>로어북 상세(위) — 이름·연결 캐릭터·일괄 번역</figcaption></figure>
+        </div>
+        <p><strong>중간</strong>에서는 <strong>+ 새 항목</strong>을 만들거나, 항목 목록에서 편집할 엔트리를 탭해 고릅니다.</p>
+        <div class="gallery">
+          <figure class="phone"><a class="zoom" href="images/m03-b.webp" aria-label="모바일 로어북 상세 중단 확대"><img src="images/m03-b.webp" width="1080" height="1850" alt="모바일 로어북 상세 중단" loading="lazy" decoding="async"></a><figcaption>로어북 상세(중간) — 새 항목 추가 및 엔트리 선택</figcaption></figure>
+        </div>
+        <p><strong>하단</strong>에서는 선택한 항목의 발동 전략(키워드/상시), 키워드, 영어 원문과 한국어 번역, 삽입 깊이/확률 등을 수정하고 저장합니다.</p>
+        <div class="gallery">
+          <figure class="phone"><a class="zoom" href="images/m03-c.webp" aria-label="모바일 로어북 상세 하단 확대"><img src="images/m03-c.webp" width="1080" height="1888" alt="모바일 로어북 상세 하단" loading="lazy" decoding="async"></a><figcaption>로어북 상세(아래) — 키워드·원문/번역 편집 및 저장</figcaption></figure>
+        </div>
+
+        <h3>3. 페르소나 보관함 목록 및 상세</h3>
+        <ol>
+          <li><span class="num-badge">1</span> <strong>+ 새 페르소나</strong> 버튼으로 새 프로필을 추가합니다.</li>
+          <li><span class="num-badge">2</span> 저장소 탭(내 보관함/채팅백업/실리태번)을 전환합니다.</li>
+          <li><span class="num-badge">3</span> 페르소나 카드를 눌러 상세 편집 화면으로 들어갑니다.</li>
+        </ol>
+        <div class="gallery">
+          <figure class="phone"><a class="zoom" href="images/m37.webp" aria-label="모바일 페르소나 목록 확대"><img src="images/m37.webp" width="1080" height="2109" alt="모바일 페르소나 목록 — ① 새 페르소나, ② 저장소 탭, ③ 페르소나 카드" loading="lazy" decoding="async"></a><figcaption>페르소나 보관함 — ① 새 페르소나 · ② 저장소 탭 · ③ 페르소나 카드</figcaption></figure>
+        </div>
+        <p>상세 화면 <strong>위쪽</strong>에서는 사진·이름·메모·관리 태그와 연결된 캐릭터를 확인하고, <strong>아래쪽</strong>에서는 번호 시트별로 원문·한국어 번역을 편집하고 저장합니다.</p>
+        <div class="gallery">
+          <figure class="phone"><a class="zoom" href="images/m38-a.webp" aria-label="모바일 페르소나 상세 상단 확대"><img src="images/m38-a.webp" width="1079" height="2130" alt="모바일 페르소나 상세 상단" loading="lazy" decoding="async"></a><figcaption>페르소나 상세(위) — 사진·이름·연결 캐릭터</figcaption></figure>
+          <figure class="phone"><a class="zoom" href="images/m38-b.webp" aria-label="모바일 페르소나 상세 하단 확대"><img src="images/m38-b.webp" width="1079" height="2243" alt="모바일 페르소나 상세 하단" loading="lazy" decoding="async"></a><figcaption>페르소나 상세(아래) — 내용 시트·번역·저장</figcaption></figure>
+        </div>
+      </section>
+
+      <section id="m06" class="chapter" data-title="재니터AI 카드캡쳐">
+        <h2>재니터AI 카드캡쳐</h2>
+        <p>모바일에서는 브라우저의 카드를 앱이 받을 수 있도록 먼저 <strong>캡처 수신기</strong>를 켜두어야 합니다.</p>
+        <ol>
+          <li>Tampermonkey 사용자 스크립트를 지원하는 모바일 브라우저(예: Firefox, Kiwi, Edge 등 확장 지원 브라우저)를 준비합니다.</li>
+          <li>카드 도감에서 <strong>카드캡쳐</strong>를 누른 뒤, <span class="num-badge">1</span> <strong>전체복사</strong>를 눌러 모바일용 스크립트를 Tampermonkey에 새로 붙여넣고 저장합니다.</li>
+          <li>그 아래 <span class="num-badge">2</span> <strong>캡처 수신기 설정</strong>(또는 하단 <strong>설정 → 캡처</strong>)으로 이동합니다.</li>
+        </ol>
+        <div class="gallery">
+          <figure class="phone">
+            <a class="zoom" href="images/m21.webp" aria-label="모바일 카드캡쳐 창 확대">
+              <img src="images/m21.webp" width="1080" height="2109" alt="모바일 카드캡쳐 창 — ① 전체복사, ② 캡처 수신기 설정" loading="lazy" decoding="async">
+            </a>
+            <figcaption>모바일 카드캡쳐 창 — ① 전체복사 · ② 수신기 설정 이동</figcaption>
+          </figure>
+        </div>
+        <ol start="4">
+          <li>캡처 설정 화면에서 <span class="num-badge">1</span> <strong>수신기 시작</strong>을 눌러 <em>'실행 중'</em> 상태로 만듭니다. (기본 주소 <code>127.0.0.1:47315</code>)</li>
+          <li>안 될 때는 <span class="num-badge">2</span> <strong>자체 점검</strong>을 눌러 상태를 확인하거나 <strong>캡처 토큰 복사</strong>로 스크립트에 토큰을 넣어 줍니다. 백그라운드에서 앱이 꺼지지 않게 <span class="num-badge">3</span> <strong>앱 알림·배터리 설정</strong>에서 배터리 제한을 풀어두면 안정적입니다.</li>
+          <li>브라우저에서 공개 재니터AI 캐릭터 페이지를 열고 Tampermonkey 메뉴의 <strong>현재 캐릭터 카드캡쳐</strong>를 누르면 앱으로 들어옵니다. 수신기 연결이 안 될 때는 스크립트 메뉴의 앱 바로 보내기나 파일 저장 후 가져오기를 이용하세요.</li>
+        </ol>
+        <div class="gallery">
+          <figure class="phone">
+            <a class="zoom" href="images/m16.webp" aria-label="모바일 캡처 수신기 설정 확대">
+              <img src="images/m16.webp" width="1080" height="2109" alt="모바일 설정 → 캡처 — ① 수신기 시작/중지, ② 자체 점검/토큰 복사, ③ 알림/배터리 설정" loading="lazy" decoding="async">
+            </a>
+            <figcaption>설정 → 캡처 — ① 수신기 켜기 · ② 점검/토큰 · ③ 배터리 설정</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="m07" class="chapter" data-title="일반 설정">
+        <h2>일반 설정</h2>
+        <ol>
+          <li><span class="num-badge">1</span> <strong>테마 선택:</strong> 9가지 테마 중 원하는 색상을 고릅니다. (전체 색상은 왼쪽 목차 맨 아래 <a href="#m12">테마 미리보기 (9종)</a>에서 한눈에 볼 수 있습니다.)</li>
+          <li><span class="num-badge">2</span> <strong>큰 카드에 페르소나 이미지 표시:</strong> 카드 목록 우측 하단에 연결 페르소나 아이콘을 띄울지 선택합니다.</li>
+          <li><span class="num-badge">3</span> <strong>카드 도감에 표시할 폴더:</strong> 모든 폴더를 보거나 원하는 폴더만 골라 표시합니다.</li>
+          <li><span class="num-badge">4</span> 변경한 뒤에는 맨 아래 <strong>설정 저장</strong>을 누릅니다.</li>
+        </ol>
+        <div class="gallery">
+          <figure class="phone"><a class="zoom" href="images/m15.webp" aria-label="모바일 일반 설정 확대"><img src="images/m15.webp" width="1080" height="2109" alt="모바일 일반 설정 — ① 테마, ② 페르소나 표시, ③ 폴더 표시, ④ 설정 저장" loading="lazy" decoding="async"></a><figcaption>설정 → 일반 탭 — ① 테마 · ② 페르소나 표시 · ③ 폴더 표시 · ④ 설정 저장</figcaption></figure>
+        </div>
+      </section>
+
+      <section id="m08" class="chapter" data-title="데이터 연결 방식 (4가지 모드)">
+        <h2>데이터 연결 방식 (4가지 모드)</h2>
+        <p>하단 <strong>설정 → 데이터</strong> 탭의 <strong>데이터 연결 방식</strong>에서 내 상황에 맞는 모드 하나를 고릅니다.</p>
+
+        <h3>1. 모바일 단독</h3>
+        <p>PC나 실리태번과 연결하지 않고 휴대폰 안에만 카드를 저장해서 쓰는 기본 모드입니다. 아래쪽으로 내리면 <strong>채팅 백업 메뉴 표시</strong> 체크박스, <strong>전체 데이터 백업·복원</strong>, <strong>이 기기에서만 삭제</strong> 메뉴가 있습니다.</p>
+        <div class="gallery">
+          <figure class="phone"><a class="zoom" href="images/m08-a.webp" aria-label="모바일 단독 모드 상단 확대"><img src="images/m08-a.webp" width="1079" height="1650" alt="모바일 단독 모드 설정 상단" loading="lazy" decoding="async"></a><figcaption>모바일 단독(위) — 단독 보관함 선택 및 저장소 관리</figcaption></figure>
+          <figure class="phone"><a class="zoom" href="images/m08-b.webp" aria-label="모바일 단독 모드 하단 확대"><img src="images/m08-b.webp" width="1079" height="1302" alt="채팅백업 메뉴 표시, 전체 데이터 백업, 이 기기에서만 삭제" loading="lazy" decoding="async"></a><figcaption>모바일 단독(아래) — 채팅백업 표시·전체 백업·기기 삭제</figcaption></figure>
+        </div>
+
+        <h3>2. Windows PC 카드캡쳐 실리</h3>
+        <p>집이나 밖에서 내 Windows PC에 있는 카드캡쳐 실리와 동기화할 때 선택합니다.</p>
+        <ol>
+          <li><span class="num-badge">1</span> 데이터 연결 방식에서 <strong>Windows PC 카드캡쳐 실리</strong>를 고릅니다.</li>
+          <li><span class="num-badge">2</span> PC의 <a href="#p11">설정 → 연결</a>에서 복사한 <strong>PC 서버 주소</strong>(포트 <code>47316</code> 포함)와 <strong>PC 모바일 연결 토큰</strong>을 입력합니다.</li>
+          <li>수정·삭제 확인 정책을 고른 뒤 <span class="num-badge">3</span> <strong>연결 방식만 저장</strong>과 <strong>연결 테스트</strong>를 눌러 성공을 확인합니다.</li>
+        </ol>
+        <div class="gallery">
+          <figure class="phone"><a class="zoom" href="images/m07-a.webp" aria-label="모바일 Windows PC 연결 상단 확대"><img src="images/m07-a.webp" width="1079" height="1620" alt="모바일 Windows PC 연결 — ① 방식 선택, ② 주소/토큰 입력, ③ 저장/테스트" loading="lazy" decoding="async"></a><figcaption>Windows PC 연결(위) — ① 방식 · ② 주소/토큰 · ③ 저장/테스트</figcaption></figure>
+          <figure class="phone"><a class="zoom" href="images/m07-b.webp" aria-label="모바일 Windows PC 연결 하단 확대"><img src="images/m07-b.webp" width="1079" height="1050" alt="모바일 Windows PC 연결 하단" loading="lazy" decoding="async"></a><figcaption>Windows PC 연결(아래) — 저장소 관리 및 설정 저장</figcaption></figure>
+        </div>
+
+        <h3>3. 같은 기기 Termux 실리태번</h3>
+        <p>지금 이 휴대폰의 Termux 안에서 실리태번을 직접 실행하고 있을 때 선택합니다.</p>
+        <ol>
+          <li>먼저 Termux 실리태번에 <a href="#d03">서버 플러그인</a>을 설치하고 실리태번을 켜 둡니다.</li>
+          <li>데이터 연결 방식에서 <strong>같은 기기 Termux 실리태번</strong>을 고르고, 서버 주소에 <code>http://127.0.0.1:47316</code>을 적습니다.</li>
+          <li>실리태번 확장 설정에서 발급받은 <strong>모바일 페어링 토큰</strong>을 입력한 뒤, <strong>연결 방식만 저장</strong>과 <strong>연결 테스트</strong>를 누릅니다.</li>
+        </ol>
+        <div class="gallery">
+          <figure class="phone"><a class="zoom" href="images/m05-a.webp" aria-label="같은 기기 Termux 연결 상단 확대"><img src="images/m05-a.webp" width="1079" height="1420" alt="같은 기기 Termux 연결 상단" loading="lazy" decoding="async"></a><figcaption>같은 기기 Termux(위) — 로컬 주소(127.0.0.1:47316) 및 토큰 입력</figcaption></figure>
+          <figure class="phone"><a class="zoom" href="images/m05-b.webp" aria-label="같은 기기 Termux 연결 하단 확대"><img src="images/m05-b.webp" width="1079" height="1042" alt="같은 기기 Termux 연결 테스트" loading="lazy" decoding="async"></a><figcaption>같은 기기 Termux(아래) — 연결 테스트 및 설정 저장</figcaption></figure>
+        </div>
+
+        <h3>4. 다른 기기 Termux 실리태번 (Tailscale)</h3>
+        <p>공기계 등 다른 폰/태블릿의 Termux에서 실리태번을 켜두고 원격으로 접속할 때 선택합니다.</p>
+        <ol>
+          <li>서버 역할을 하는 기기와 지금 쓰는 폰 양쪽 모두에 <strong>Tailscale</strong>을 켜 둡니다.</li>
+          <li>서버 주소 칸에 서버 기기의 Tailscale IP(예: <code>http://100.x.x.x:47316</code>)와 확장 토큰을 입력하고 <strong>연결 테스트</strong> 후 저장합니다.</li>
+        </ol>
+        <div class="gallery">
+          <figure class="phone"><a class="zoom" href="images/m06-a.webp" aria-label="다른 기기 Termux 연결 상단 확대"><img src="images/m06-a.webp" width="1080" height="1300" alt="다른 기기 Termux 연결 상단" loading="lazy" decoding="async"></a><figcaption>다른 기기 Termux(위) — Tailscale 주소 및 토큰 입력</figcaption></figure>
+          <figure class="phone"><a class="zoom" href="images/m06-b.webp" aria-label="다른 기기 Termux 연결 하단 확대"><img src="images/m06-b.webp" width="1080" height="1154" alt="다른 기기 Termux 연결 테스트" loading="lazy" decoding="async"></a><figcaption>다른 기기 Termux(아래) — 연결 테스트 및 설정 저장</figcaption></figure>
+        </div>
+      </section>
+
+      <section id="m09" class="chapter" data-title="수동 동기화·저장소 이동·삭제">
+        <h2>수동 동기화·저장소 이동·삭제</h2>
+        <ol>
+          <li><strong>PC 동기화는 수동입니다:</strong> PC와 연결했다고 해서 자동으로 데이터가 왔다 갔다 하지 않습니다. PC 앱이 켜진 상태에서 모바일의 <strong>PC 동기화</strong> 메뉴를 열어 직접 실행해 주세요.</li>
+          <li><strong>저장소 관리:</strong> 현재 보관함에서 다른 저장소(예: 단독 보관함 ↔ PC 연결 보관함)로 카드를 복사하거나 이동할 수 있습니다.</li>
+          <li><strong>전체 데이터 백업·복원:</strong> 앱 삭제나 기기 변경 전에 카드·로어북·페르소나를 한 번에 백업해 두세요. (API 키 등 민감한 설정값은 따로 적어두는 것이 안전합니다.)</li>
+          <li><strong>이 기기에서만 삭제:</strong> 내 폰 용량을 줄이려고 카드를 지울 때 사용합니다. PC 원본은 지워지지 않으며, 기기에서 지운 항목은 다음 수동 동기화 때 다시 받아오지 않도록 제외 목록에 들어갑니다.</li>
+        </ol>
+        <div class="note danger">
+          저장소 이동이나 삭제 전에는 내가 지금 어느 보관함을 보고 있는지 먼저 확인하고, 중요한 데이터는 반드시 백업부터 진행하세요.
+        </div>
+      </section>
+
+      <section id="m10" class="chapter" data-title="번역 설정">
+        <h2>번역 설정</h2>
+        <p><strong>설정 → 번역</strong>에서 기본 번역기와 엔진별 키를 설정합니다. 모바일에서도 6가지 번역 엔진을 모두 지원합니다.</p>
+        <div class="tablewrap">
+          <table>
+            <thead><tr><th>번역 엔진</th><th>준비할 것</th></tr></thead>
+            <tbody>
+              <tr><th>구글 번역</th><td>별도 키 없이 선택만 하면 바로 사용 가능합니다.</td></tr>
+              <tr><th>나노GPT (NanoGPT)</th><td>API 키 입력 후 모델 선택 및 추론 옵션 설정</td></tr>
+              <tr><th>Vertex AI</th><td>Vertex AI Express Mode API 키와 모델 ID</td></tr>
+              <tr><th>Custom API</th><td>OpenAI 호환 API 주소(Base URL), API 키, 모델 ID</td></tr>
+              <tr><th>Codex CLI</th><td>실행 기기(내 폰 Termux / 연결된 PC / 원격 서버) 선택 및 모델 설정</td></tr>
+              <tr><th>Antigravity CLI (AGY)</th><td>실행 기기 선택 및 모델 설정</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>1. NanoGPT 설정</h3>
+        <p>API 키를 넣고 모델 목록을 불러온 뒤 원하는 모델을 선택하고, 아래쪽 추론 옵션과 연결 테스트를 확인합니다.</p>
+        <div class="gallery">
+          <figure class="phone"><a class="zoom" href="images/m13-a.webp" aria-label="모바일 NanoGPT 설정 1/2 확대"><img src="images/m13-a.webp" width="1079" height="1630" alt="NanoGPT 설정 상단" loading="lazy" decoding="async"></a><figcaption>NanoGPT(위) — API 키 입력 및 모델 선택</figcaption></figure>
+          <figure class="phone"><a class="zoom" href="images/m13-b.webp" aria-label="모바일 NanoGPT 설정 2/2 확대"><img src="images/m13-b.webp" width="1079" height="1877" alt="NanoGPT 설정 하단" loading="lazy" decoding="async"></a><figcaption>NanoGPT(아래) — 추론 옵션 및 연결 테스트</figcaption></figure>
+        </div>
+
+        <h3>2. Vertex AI 및 Custom API 설정</h3>
+        <p>Vertex AI는 Express Mode API 키와 모델을 입력하고 생각(Thinking) 옵션을 고른 뒤 테스트합니다. Custom API는 OpenAI 호환 주소(Base URL)와 키, 모델 ID를 입력합니다.</p>
+        <div class="gallery">
+          <figure class="phone"><a class="zoom" href="images/m14-a.webp" aria-label="모바일 Vertex 설정 1/2 확대"><img src="images/m14-a.webp" width="1080" height="1340" alt="Vertex AI 설정 상단" loading="lazy" decoding="async"></a><figcaption>Vertex AI(위) — API 키 및 모델 입력</figcaption></figure>
+          <figure class="phone"><a class="zoom" href="images/m14-b.webp" aria-label="모바일 Vertex 설정 2/2 확대"><img src="images/m14-b.webp" width="1080" height="1380" alt="Vertex AI 설정 하단" loading="lazy" decoding="async"></a><figcaption>Vertex AI(아래) — 생각(Thinking) 설정 및 테스트</figcaption></figure>
+          <figure class="phone"><a class="zoom" href="images/m11-a.webp" aria-label="모바일 Custom API 설정 1/2 확대"><img src="images/m11-a.webp" width="1079" height="1530" alt="Custom API 설정 상단" loading="lazy" decoding="async"></a><figcaption>Custom API(위) — Base URL 및 인증 키</figcaption></figure>
+          <figure class="phone"><a class="zoom" href="images/m11-b.webp" aria-label="모바일 Custom API 설정 2/2 확대"><img src="images/m11-b.webp" width="1079" height="1608" alt="Custom API 설정 하단" loading="lazy" decoding="async"></a><figcaption>Custom API(아래) — 모델 ID 및 연결 테스트</figcaption></figure>
+        </div>
+
+        <h3>3. Codex CLI 및 Antigravity CLI 설정</h3>
+        <p>CLI 방식은 <strong>어느 기기에서 CLI를 실행할지</strong>(자동 / 내 기기 Termux / 연결된 PC / 원격 실리태번 서버) 먼저 고르고, 해당 기기에 CLI가 설치·로그인되어 있는지 확인한 뒤 테스트합니다.</p>
+        <div class="gallery">
+          <figure class="phone"><a class="zoom" href="images/m10-a.webp" aria-label="모바일 Codex CLI 설정 1/2 확대"><img src="images/m10-a.webp" width="1080" height="1640" alt="Codex CLI 설정 상단" loading="lazy" decoding="async"></a><figcaption>Codex CLI(위) — 실행 기기 및 모델 선택</figcaption></figure>
+          <figure class="phone"><a class="zoom" href="images/m10-b.webp" aria-label="모바일 Codex CLI 설정 2/2 확대"><img src="images/m10-b.webp" width="1080" height="1629" alt="Codex CLI 설정 하단" loading="lazy" decoding="async"></a><figcaption>Codex CLI(아래) — 추론 강도 및 연결 테스트</figcaption></figure>
+          <figure class="phone"><a class="zoom" href="images/m09-a.webp" aria-label="모바일 AGY CLI 설정 1/2 확대"><img src="images/m09-a.webp" width="1079" height="1640" alt="AGY CLI 설정 상단" loading="lazy" decoding="async"></a><figcaption>Antigravity CLI(위) — 실행 기기 및 모델 선택</figcaption></figure>
+          <figure class="phone"><a class="zoom" href="images/m09-b.webp" aria-label="모바일 AGY CLI 설정 2/2 확대"><img src="images/m09-b.webp" width="1079" height="1572" alt="AGY CLI 설정 하단" loading="lazy" decoding="async"></a><figcaption>Antigravity CLI(아래) — 연결 확인 및 테스트</figcaption></figure>
+        </div>
+
+        <h3>4. 공통 번역 옵션</h3>
+        <p>아래로 내려가면 일괄 번역 시 포함할 항목(이름, 디스크립션, 첫 메시지 등)과 AI에게 전달할 공통 번역 프롬프트를 지정할 수 있습니다. 설정을 마친 뒤에는 반드시 <strong>설정 저장</strong>을 누르세요.</p>
+        <div class="gallery">
+          <figure class="phone"><a class="zoom" href="images/m12-a.webp" aria-label="모바일 공통 번역 옵션 1/2 확대"><img src="images/m12-a.webp" width="1078" height="1490" alt="공통 번역 항목 선택" loading="lazy" decoding="async"></a><figcaption>공통 옵션(위) — 번역할 항목 선택</figcaption></figure>
+          <figure class="phone"><a class="zoom" href="images/m12-b.webp" aria-label="모바일 공통 번역 옵션 2/2 확대"><img src="images/m12-b.webp" width="1078" height="1608" alt="공통 번역 프롬프트" loading="lazy" decoding="async"></a><figcaption>공통 옵션(아래) — 공통 번역 프롬프트 설정</figcaption></figure>
+        </div>
+      </section>
+
+      <section id="m11" class="chapter" data-title="채팅백업과 복원">
+        <h2>채팅백업과 복원</h2>
+        <p><strong>설정 → 데이터</strong>에서 <strong>채팅 백업 메뉴 표시</strong>를 켜거나 실리태번과 연결하면 왼쪽 서랍 메뉴에 <strong>채팅백업</strong> 보관함이 나타납니다.</p>
+
+        <h3>1. 채팅백업 상세 화면 (위 → 중간 → 아래)</h3>
+        <p><strong>상단</strong>에서는 캐릭터 기본 정보와 <strong>실리태번으로 보내기(복원), 복원용 파일 내보내기, 백업 삭제</strong> 버튼을 사용합니다.</p>
+        <div class="gallery">
+          <figure class="phone"><a class="zoom" href="images/m20-a.webp" aria-label="모바일 채팅백업 상세 1/3 확대"><img src="images/m20-a.webp" width="1079" height="2040" alt="채팅백업 상세 상단" loading="lazy" decoding="async"></a><figcaption>채팅백업(위) — 캐릭터 정보 및 전송/내보내기 버튼</figcaption></figure>
+        </div>
+        <p><strong>중단</strong>에서는 백업 시점의 카드 원문과 한국어 번역 내용을 확인합니다.</p>
+        <div class="gallery">
+          <figure class="phone"><a class="zoom" href="images/m20-b.webp" aria-label="모바일 채팅백업 상세 2/3 확대"><img src="images/m20-b.webp" width="1079" height="2140" alt="채팅백업 상세 중단" loading="lazy" decoding="async"></a><figcaption>채팅백업(중간) — 백업된 카드 본문·번역 확인</figcaption></figure>
+        </div>
+        <p><strong>하단</strong>에서는 첫 메시지와 추가 설정, 그리고 저장된 채팅 파일을 여는 버튼을 확인합니다.</p>
+        <div class="gallery">
+          <figure class="phone"><a class="zoom" href="images/m20-c.webp" aria-label="모바일 채팅백업 상세 3/3 확대"><img src="images/m20-c.webp" width="1079" height="2021" alt="채팅백업 상세 하단" loading="lazy" decoding="async"></a><figcaption>채팅백업(아래) — 첫 메시지 및 채팅 보기 메뉴</figcaption></figure>
+        </div>
+
+        <h3>2. 메타데이터와 실제 대화 내역 확인하기</h3>
+        <p>모바일에서도 실리태번을 켜지 않고 백업된 <strong>메타데이터</strong>(채팅방 개수, 날짜)와 <strong>채팅 파일 대화 내역</strong>을 바로 열어 읽어볼 수 있습니다.</p>
+        <div class="gallery">
+          <figure class="phone"><a class="zoom" href="images/m18.webp" aria-label="모바일 채팅백업 메타데이터 확대"><img src="images/m18.webp" width="1080" height="2109" alt="모바일 채팅백업 메타데이터 보기" loading="lazy" decoding="async"></a><figcaption>채팅 메타데이터 보기 — 백업된 채팅방 정보</figcaption></figure>
+          <figure class="phone"><a class="zoom" href="images/m19.webp" aria-label="모바일 채팅 파일 보기 확대"><img src="images/m19.webp" width="1080" height="2109" alt="모바일 채팅 파일 내용 보기" loading="lazy" decoding="async"></a><figcaption>채팅 파일 보기 — 실제 대화 내역 확인</figcaption></figure>
+        </div>
+        <div class="note danger">
+          <strong>중요 안내 (실리태번 전송 시 주의):</strong> 모바일 앱이나 PC 프로그램에서 실리태번으로 보낼 때, 특히 <strong>페르소나까지 함께 전송되는 경우 완료까지 꽤 긴 시간이 소요</strong>됩니다. 전송을 누른 직후 실리태번 창을 바로 닫지 마시고, 모든 데이터가 완전히 들어올 때까지 <strong>충분한 시간을 들인 뒤에 창을 닫아 주세요.</strong>
+        </div>
+      </section>
+
+      <section id="m12" class="chapter" data-title="테마 미리보기 (9종)">
+        <h2>모바일 (Android) 테마 미리보기 (9종)</h2>
+        <p><strong>설정 → 일반 → 화면 테마</strong>에서 마법소녀 5종과 클래식 4종 중 원하는 테마를 골라 적용할 수 있습니다. 각 이미지를 누르면 크게 볼 수 있습니다.</p>
+        <div class="gallery themes">
+          <figure class="phone"><a class="zoom" href="images/m32.webp" aria-label="모바일 테마: 마법소녀 핑크 확대"><img src="images/m32.webp" width="1080" height="2109" alt="모바일 테마: 마법소녀 핑크" loading="lazy" decoding="async"></a><figcaption>마법소녀 · 핑크</figcaption></figure>
+          <figure class="phone"><a class="zoom" href="images/m30.webp" aria-label="모바일 테마: 마법소녀 민트 확대"><img src="images/m30.webp" width="1080" height="2109" alt="모바일 테마: 마법소녀 민트" loading="lazy" decoding="async"></a><figcaption>마법소녀 · 민트</figcaption></figure>
+          <figure class="phone"><a class="zoom" href="images/m28.webp" aria-label="모바일 테마: 마법소녀 네이비 확대"><img src="images/m28.webp" width="1080" height="2109" alt="모바일 테마: 마법소녀 네이비" loading="lazy" decoding="async"></a><figcaption>마법소녀 · 네이비</figcaption></figure>
+          <figure class="phone"><a class="zoom" href="images/m31.webp" aria-label="모바일 테마: 마법소녀 피치 확대"><img src="images/m31.webp" width="1080" height="2109" alt="모바일 테마: 마법소녀 피치" loading="lazy" decoding="async"></a><figcaption>마법소녀 · 피치</figcaption></figure>
+          <figure class="phone"><a class="zoom" href="images/m29.webp" aria-label="모바일 테마: 마법소녀 라벤더 확대"><img src="images/m29.webp" width="1080" height="2109" alt="모바일 테마: 마법소녀 라벤더" loading="lazy" decoding="async"></a><figcaption>마법소녀 · 라벤더</figcaption></figure>
+          <figure class="phone"><a class="zoom" href="images/m35.webp" aria-label="모바일 테마: 클래식 세이지 확대"><img src="images/m35.webp" width="1080" height="2109" alt="모바일 테마: 클래식 세이지" loading="lazy" decoding="async"></a><figcaption>클래식 · 세이지</figcaption></figure>
+          <figure class="phone"><a class="zoom" href="images/m34.webp" aria-label="모바일 테마: 클래식 화이트 확대"><img src="images/m34.webp" width="1080" height="2109" alt="모바일 테마: 클래식 화이트" loading="lazy" decoding="async"></a><figcaption>클래식 · 화이트</figcaption></figure>
+          <figure class="phone"><a class="zoom" href="images/m33.webp" aria-label="모바일 테마: 클래식 오트밀 확대"><img src="images/m33.webp" width="1080" height="2109" alt="모바일 테마: 클래식 오트밀" loading="lazy" decoding="async"></a><figcaption>클래식 · 오트밀</figcaption></figure>
+          <figure class="phone"><a class="zoom" href="images/m36.webp" aria-label="모바일 테마: 클래식 차콜 확대"><img src="images/m36.webp" width="1080" height="2109" alt="모바일 테마: 클래식 차콜" loading="lazy" decoding="async"></a><figcaption>클래식 · 차콜</figcaption></figure>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==================== 실리태번 확장·백업 ==================== -->
+    <div class="panel" data-panel="extension">
+      <div class="section-label">실리태번 확장·백업 (선택 기능)</div>
+
+      <section id="d01" class="chapter" data-title="설치 전 확인사항">
+        <h2>설치 전 확인사항</h2>
+        <p>이 확장은 <strong>실리태번에 들어있는 캐릭터와 채팅 기록까지 한꺼번에 백업·복원</strong>하고 싶거나, <strong>모바일 앱을 Termux 실리태번과 연결</strong>할 때만 설치합니다. 단순 카드 정리·번역만 쓰신다면 이 탭은 건너뛰셔도 됩니다.</p>
+        <p>백업·복원 기능은 <strong>① 화면 확장</strong>과 <strong>② 서버 플러그인</strong> 두 가지를 모두 설치해야 정상 작동합니다.</p>
+        <p><a class="btn" href="https://github.com/vatip13-spec/card-chat-backup" target="_blank" rel="noopener">확장 저장소 열기 ↗</a></p>
+      </section>
+
+      <section id="d02" class="chapter" data-title="1단계: 화면 확장 설치 (공통)">
+        <h2>1단계: 화면 확장 설치 (PC·Termux 공통)</h2>
+        <ol>
+          <li>실리태번을 켜고 브라우저에서 엽니다.</li>
+          <li>상단 메뉴에서 <strong>확장(퍼즐 모양 아이콘) → 확장 설치(Install Extension)</strong>를 누릅니다.</li>
+          <li>아래 주소를 복사해 붙여넣고 설치를 누릅니다.</li>
+        </ol>
+        <div class="codeblock">
+          <div class="codehead"><span>확장 저장소 주소</span><button type="button" class="copy">복사</button></div>
+          <pre><code>https://github.com/vatip13-spec/card-chat-backup</code></pre>
+        </div>
+      </section>
+
+      <section id="d03" class="chapter" data-title="2단계: 서버 플러그인 설치">
+        <h2>2단계: 서버 플러그인 설치·업데이트</h2>
+        <div class="note">
+          설치하기 전에 <strong>실리태번 서버를 먼저 종료</strong>해 주세요. 화면 확장과 서버 플러그인은 따로 업데이트되므로, 나중에 업데이트할 때도 아래 업데이트 명령을 실행해 주셔야 합니다.
+        </div>
+
+        <div class="os-tabs">
+          <button type="button" data-os="termux" aria-pressed="true">Android (Termux)</button>
+          <button type="button" data-os="powershell" aria-pressed="false">Windows (PowerShell)</button>
+        </div>
+
+        <div class="os-panel" data-os-panel="termux">
+          <h3>Termux 처음 설치</h3>
+          <p>Termux에서 아래 명령어를 위에서부터 한 줄씩 복사해 실행하세요. (기본 실리태번 경로가 <code>~/SillyTavern</code>일 때 기준입니다.)</p>
+          <div class="codeblock"><div class="codehead"><span>bash</span><button type="button" class="copy">복사</button></div><pre><code>pkg install git -y</code></pre></div>
+          <div class="codeblock"><div class="codehead"><span>bash</span><button type="button" class="copy">복사</button></div><pre><code>git clone https://github.com/vatip13-spec/card-chat-backup.git ~/cardcaptor-backup-installer</code></pre></div>
+          <div class="codeblock"><div class="codehead"><span>bash</span><button type="button" class="copy">복사</button></div><pre><code>bash ~/cardcaptor-backup-installer/install.sh</code></pre></div>
+          <p>만약 실리태번을 다른 폴더에 설치하셨다면 마지막 줄 대신 아래처럼 실제 폴더 경로를 적어 실행하세요.</p>
+          <div class="codeblock"><div class="codehead"><span>bash</span><button type="button" class="copy">복사</button></div><pre><code>bash ~/cardcaptor-backup-installer/install.sh "$HOME/실제경로/SillyTavern"</code></pre></div>
+
+          <h3>Termux 업데이트</h3>
+          <div class="codeblock"><div class="codehead"><span>bash</span><button type="button" class="copy">복사</button></div><pre><code>git -C ~/cardcaptor-backup-installer pull --ff-only
+bash ~/cardcaptor-backup-installer/install.sh</code></pre></div>
+        </div>
+
+        <div class="os-panel" data-os-panel="powershell">
+          <h3>Windows 처음 설치</h3>
+          <p>Windows PowerShell을 열고 아래 첫 번째 명령으로 설치 파일을 내려받습니다.</p>
+          <div class="codeblock"><div class="codehead"><span>powershell</span><button type="button" class="copy">복사</button></div><pre><code>git clone https://github.com/vatip13-spec/card-chat-backup.git "$env:USERPROFILE\cardcaptor-backup-installer"</code></pre></div>
+          <p>그다음 아래 코드 첫 줄의 <code>C:\SillyTavern</code> 부분을 <strong>내 PC의 실제 실리태번 폴더 경로</strong>로 바꾼 뒤 통째로 복사해 실행하세요.</p>
+          <div class="codeblock"><div class="codehead"><span>powershell</span><button type="button" class="copy">복사</button></div><pre><code>$stPath = 'C:\SillyTavern'
+$sourcePath = Join-Path $env:USERPROFILE 'cardcaptor-backup-installer\plugins\cardcaptor-silly-inbox'
+if (-not (Test-Path -LiteralPath (Join-Path $stPath 'config.yaml'))) { throw '실리태번 폴더를 찾지 못했습니다. $stPath를 확인하세요.' }
+if (-not (Test-Path -LiteralPath (Join-Path $sourcePath 'index.mjs'))) { throw '서버 플러그인 파일을 찾지 못했습니다. 저장소 다운로드를 확인하세요.' }
+$pluginPath = Join-Path $stPath 'plugins\cardcaptor-silly-inbox'
 New-Item -ItemType Directory -Force -Path $pluginPath | Out-Null
-Copy-Item -Path (Join-Path $sourcePath &#x27;*.mjs&#x27;) -Destination $pluginPath -Force
-Write-Host &quot;서버 플러그인 설치 완료: $pluginPath&quot;</code></pre></div><h3>Windows 업데이트</h3><div class="codeblock"><div class="codehead"><span>powershell</span><button type="button" class="copy">복사</button></div><pre><code>git -C &quot;$env:USERPROFILE\cardcaptor-backup-installer&quot; pull --ff-only</code></pre></div><p>위 설치 코드 전체($stPath부터)를 다시 실행합니다.</p></div><p>서버 플러그인의 최종 위치는 실리태번 루트의 <code>plugins/cardcaptor-silly-inbox/</code>입니다. 직접 ZIP을 풀어 설치하는 경우에도 이 경로 안에 플러그인 파일이 들어가야 합니다. 설치 스크립트는 config.yaml을 자동 변경하지 않습니다.</p></section><section id="d04" class="chapter" data-title="서버 플러그인 활성화와 연결"><h2>서버 플러그인 활성화와 연결</h2><ol><li>실리태번 폴더의 <code>config.yaml</code>을 열어 아래 값을 설정합니다.</li></ol><div class="codeblock"><div class="codehead"><span>yaml</span><button type="button" class="copy">복사</button></div><pre><code>enableServerPlugins: true</code></pre></div><ol start="2"><li>실리태번을 재시작하고 브라우저를 새로고침합니다.</li><li>확장 설정에서 <b>카드캡쳐실리 백업·복원</b>을 찾아 활성화합니다.</li><li>모바일 연결 시 토큰을 발급해 모바일 앱의 데이터 연결 설정에 입력합니다. 토큰은 공유하지 마세요.</li></ol><div class="gallery "><figure class="desktop"><a class="zoom" href="images/e01.webp" aria-label="확장 활성화/연결 코드·토큰·백업 열기 확대"><img src="images/e01.webp" width="553" height="334" alt="확장 활성화/연결 코드·토큰·백업 열기" loading="lazy" decoding="async"></a><figcaption>확장 활성화/연결 코드·토큰·백업 열기 <span>E01</span></figcaption></figure></div></section><section id="d05" class="chapter" data-title="캐릭터·채팅 백업"><h2>캐릭터·채팅 백업</h2><ol><li>확장에서 <b>백업 복원 열기</b>를 눌러 백업 탭을 엽니다.</li><li>백업할 캐릭터와 포함할 채팅·로어북·페르소나를 선택합니다.</li><li>백업 실행 전에 원본 삭제 옵션을 확인합니다. 원본을 유지하려면 삭제를 선택하지 마세요.</li></ol><div class="gallery "><figure class="desktop"><a class="zoom" href="images/e02.webp" aria-label="캐릭터 선택·포함 범위·전송·원본 삭제 선택 확대"><img src="images/e02.webp" width="860" height="698" alt="캐릭터 선택·포함 범위·전송·원본 삭제 선택" loading="lazy" decoding="async"></a><figcaption>캐릭터 선택·포함 범위·전송·원본 삭제 선택 <span>E02</span></figcaption></figure></div></section><section id="d06" class="chapter" data-title="앱에 보내기 또는 파일로 저장"><h2>앱에 보내기 또는 파일로 저장</h2><p>백업 화면에서 연결된 카드캡쳐 실리 보관함으로 보내거나 복원용 파일로 저장합니다. PC·모바일 앱에서는 채팅백업 메뉴에서 수신한 데이터를 확인합니다. 파일로 저장한 백업은 안전한 위치에 보관해 주세요.</p></section><section id="d07" class="chapter" data-title="복원"><h2>복원</h2><ol><li>백업·복원 창에서 <b>복원</b> 탭을 엽니다.</li><li>복원 파일을 선택하거나 모바일에서 보낸 복원 요청을 가져옵니다.</li><li>선택한 카드 및 채팅과 첨부 항목을 확인한 후 복원을 진행합니다.</li></ol><div class="gallery "><figure class="desktop"><a class="zoom" href="images/e03.webp" aria-label="복원 탭·파일 선택 확대"><img src="images/e03.webp" width="864" height="271" alt="복원 탭·파일 선택" loading="lazy" decoding="async"></a><figcaption>복원 탭·파일 선택 <span>E03</span></figcaption></figure></div></section><section id="d08" class="chapter" data-title="복원 결과 확인"><h2>복원 결과 확인</h2><p>실리태번의 카드 목록과 채팅방에서 복원된 항목을 확인하세요. 기존 카드와 충돌하는 경우 표시되는 선택지를 확인합니다. 복원 성공을 확인하기 전 원래 백업 파일은 보관하세요.</p></section></div><div class="panel" data-panel="faq"><div class="section-label">FAQ</div><section id="faq" class="chapter" data-title="자주 묻는 질문"><h2>자주 묻는 질문</h2><details open><summary>PC 자동 패치가 실행되지 않아요.</summary><p>ZIP을 모두 압축 해제하고 프로그램을 완전히 종료했는지 확인합니다. 기존 설치 폴더를 올바르게 선택하고 <a href="#p01">업데이트 안내</a>를 따라 진행하세요.</p></details><details><summary>APK 업데이트가 설치되지 않아요.</summary><p>같은 앱 ID·서명으로 배포된 APK인지 확인하세요. 기존 앱 삭제는 데이터 손실이 발생할 수 있으므로 <a href="#m09">전체 백업</a>부터 진행합니다.</p></details><details><summary>재니터AI 카드캡쳐가 안 돼요.</summary><p>현재 플랫폼용 스크립트인지, 공개된 캐릭터인지, 로그인과 앱 수신 상태를 확인하세요. Android는 <a href="#m06">수신기 자체 점검</a>을 먼저 진행하고 필요하면 파일 저장 후 가져오기를 사용합니다.</p></details><details><summary>토큰이나 서버 연결 테스트에 실패해요.</summary><p>서버가 켜졌는지, 실제 주소·포트와 토큰이 일치하는지 확인합니다. 서로 다른 기기라면 Tailscale 연결 상태를 점검합니다. 47315는 모바일 캡처 수신기, 47316은 데이터 연결에 사용합니다.</p></details><details><summary>저장소를 바꾸니 카드가 보이지 않아요.</summary><p>현재 활성 보관함을 확인하세요. 단독 저장소와 PC 저장소는 구분됩니다. PC 연결만으로는 자동 동기화되지 않으므로 <a href="#m09">수동 동기화·이동</a> 절차를 확인하세요.</p></details><details><summary>번역에 실패하거나 키 입력을 요구해요.</summary><p>설정에서 사용 엔진과 키를 확인하고 연결 테스트를 진행하세요. CLI 방식은 해당 실행 기기에서 설치·로그인을 확인합니다. 모델 또는 API 주소를 잘못 입력하지 않았는지 확인합니다.</p></details><details><summary>백업 또는 복원이 안 돼요.</summary><p>화면 확장과 서버 플러그인이 모두 설치되었는지 확인합니다. <code>enableServerPlugins: true</code> 설정과 재시작, 연결을 점검하고 백업 파일을 보관한 채 재시도하세요.</p></details></section><section id="update" class="chapter" data-title="업데이트와 문제 제보"><h2>업데이트와 문제 제보</h2><p>PC와 모바일의 릴리즈는 별도로 제공됩니다. 사용 중인 플랫폼의 파일을 선택해 업데이트하세요.</p><ul><li><a href="https://github.com/vatip13-spec/CardcaptorSilly/releases">전체 릴리즈 보기</a></li><li><a href="#p01">Windows 업데이트</a></li><li><a href="#m01">Android APK 업데이트</a></li><li><a href="#d03">확장 및 서버 플러그인 업데이트</a></li></ul><p>문제가 지속되면 <a href="https://github.com/vatip13-spec/CardcaptorSilly/issues">GitHub Issues</a>에 사용 버전, 플랫폼, 재현 절차와 오류 메시지를 남겨 주세요. API 키, 토큰, 개인 주소와 채팅 내용은 지운 뒤 첨부해 주세요.</p></section></div><footer><a href="#welcome">처음으로 ↑</a><span>Cardcaptor Silly · PC v0.3.141 / Android v0.1.88</span></footer></main></div><dialog id="lightbox"><div class="dialog-head"><span id="image-caption"></span><button type="button" class="close" aria-label="닫기">×</button></div><div class="image-scroll"><img id="large-img" alt=""></div><a id="original" target="_blank" rel="noopener">원본 크기로 열기 ↗</a></dialog><dialog id="search"><div class="dialog-head"><strong>설명서 검색</strong><button type="button" class="close" aria-label="닫기">×</button></div><input id="query" type="search" placeholder="예: 터먹스, 번역, 동기화" autocomplete="off"><div id="results" aria-live="polite"></div></dialog></body></html>
+Copy-Item -Path (Join-Path $sourcePath '*.mjs') -Destination $pluginPath -Force
+Write-Host "서버 플러그인 설치 완료: $pluginPath"</code></pre></div>
+
+          <h3>Windows 업데이트</h3>
+          <div class="codeblock"><div class="codehead"><span>powershell</span><button type="button" class="copy">복사</button></div><pre><code>git -C "$env:USERPROFILE\cardcaptor-backup-installer" pull --ff-only</code></pre></div>
+          <p>업데이트를 받은 뒤 위 설치 코드 전체(<code>$stPath = ...</code>부터)를 한 번 더 실행해 덮어써 주세요.</p>
+        </div>
+      </section>
+
+      <section id="d04" class="chapter" data-title="3단계: 플러그인 켜기 및 토큰 연결">
+        <h2>3단계: 서버 플러그인 켜기 및 연결</h2>
+        <ol>
+          <li>실리태번 폴더 안의 <strong><code>config.yaml</code></strong> 파일을 메모장이나 편집기로 열어 <code>enableServerPlugins</code> 값을 <code>true</code>로 바꾸고 저장합니다.
+            <div class="codeblock"><div class="codehead"><span>yaml</span><button type="button" class="copy">복사</button></div><pre><code>enableServerPlugins: true</code></pre></div>
+          </li>
+          <li>실리태번 서버를 다시 켜고 브라우저를 새로고침합니다.</li>
+          <li>실리태번의 확장 메뉴에서 <strong>카드캡쳐실리 백업·복원</strong>을 펼친 뒤, <span class="num-badge">1</span> <strong>기능 활성화</strong>에 체크합니다.</li>
+          <li><strong>PC 앱과 연결할 때:</strong> <span class="num-badge">2</span> <strong>앱에 연결할 원격 받는 폴더</strong> 경로를 복사해 PC 앱의 <a href="#p11">설정 → 연결(원격 받는 폴더)</a>에 붙여넣으세요.</li>
+          <li><strong>모바일 앱과 연결할 때:</strong> <span class="num-badge">3</span> <strong>토큰 보기 / 발급</strong>을 눌러 모바일 페어링 토큰을 만든 뒤 복사해 모바일 앱의 <a href="#m08">설정 → 데이터</a>에 입력하세요.</li>
+          <li>준비가 끝나면 <span class="num-badge">4</span> <strong>백업·복원 열기</strong>를 눌러 사용합니다.</li>
+        </ol>
+        <div class="gallery">
+          <figure class="desktop">
+            <a class="zoom" href="images/e01.webp" aria-label="실리태번 확장 메인 화면 확대">
+              <img src="images/e01.webp" width="553" height="334" alt="실리태번 확장 메인 — ① 기능 활성화, ② 원격 받는 폴더, ③ 토큰 발급, ④ 백업·복원 열기" loading="lazy" decoding="async">
+            </a>
+            <figcaption>확장 설정 화면 — ① 활성화 · ② 인박스 경로 · ③ 토큰 발급 · ④ 창 열기</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="d05" class="chapter" data-title="캐릭터·채팅 백업하기">
+        <h2>캐릭터·채팅 백업하기</h2>
+        <ol>
+          <li><span class="num-badge">1</span> 백업할 캐릭터를 왼쪽 목록에서 체크합니다. (검색이나 '현재 캐릭터', '전체 선택' 버튼 활용)</li>
+          <li><span class="num-badge">2</span> 오른쪽 <strong>백업 범위</strong>에서 캐릭터만 백업할지, 채팅·로어북·페르소나까지 모두 포함할지 고릅니다.</li>
+          <li><span class="num-badge red">3</span> <strong>저장 위치</strong>(앱으로 보내기 또는 파일 저장)를 고릅니다. 이때 <strong>백업 후 실리태번 원본 삭제</strong>는 실리태번에서 아예 치우고 싶을 때만 체크하세요! (단순 백업용이라면 체크 해제 유지)</li>
+          <li><span class="num-badge">4</span> 오른쪽 아래 <strong>백업</strong> 버튼을 누르면 실행됩니다.</li>
+        </ol>
+        <div class="gallery">
+          <figure class="desktop">
+            <a class="zoom" href="images/e02.webp" aria-label="캐릭터 백업 창 확대">
+              <img src="images/e02.webp" width="860" height="698" alt="캐릭터 백업 창 — ① 캐릭터 선택, ② 백업 범위, ③ 원본 삭제 주의, ④ 실행" loading="lazy" decoding="async">
+            </a>
+            <figcaption>백업 탭 — ① 캐릭터 선택 · ② 범위 · ③ 원본 삭제 주의 · ④ 실행</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="d06" class="chapter" data-title="앱으로 보내기 vs 파일로 저장">
+        <h2>앱으로 보내기 vs 파일로 저장</h2>
+        <ul>
+          <li><strong>PC / 모바일 앱으로 보내기:</strong> 연결된 카드캡쳐 실리 앱의 <strong>채팅백업</strong> 보관함으로 바로 들어옵니다. 나중에 앱에서 내용·채팅을 구경하거나 원클릭으로 다시 실리태번에 보낼 수 있어 가장 편합니다.</li>
+          <li><strong>파일로 저장:</strong> 내 PC나 폰에 백업 파일로 직접 내려받습니다. 장기 보관용으로 안전하게 따로 담아두고 싶을 때 선택하세요.</li>
+        </ul>
+      </section>
+
+      <section id="d07" class="chapter" data-title="실리태번으로 복원하기">
+        <h2>실리태번으로 복원하기</h2>
+        <ol>
+          <li>창 위쪽의 <strong>복원</strong> 탭으로 전환합니다.</li>
+          <li><span class="num-badge">1</span> <strong>백업 파일 선택</strong>을 눌러 저장해 둔 백업 파일을 고르거나, 앱에서 보낸 복원 요청을 불러옵니다.</li>
+          <li>포함된 캐릭터와 채팅·첨부 항목을 확인한 뒤 복원을 진행합니다.</li>
+        </ol>
+        <div class="gallery">
+          <figure class="desktop">
+            <a class="zoom" href="images/e03.webp" aria-label="캐릭터 복원 창 확대">
+              <img src="images/e03.webp" width="864" height="271" alt="캐릭터 복원 탭 — ① 백업 파일 선택" loading="lazy" decoding="async">
+            </a>
+            <figcaption>복원 탭 — ① 백업 파일 선택</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="d08" class="chapter" data-title="복원 후 확인사항">
+        <h2>복원 후 확인사항</h2>
+        <p>복원이 끝나면 실리태번의 캐릭터 목록과 채팅방 목록을 열어 카드와 대화 내역이 제대로 들어왔는지 확인하세요. 이미 같은 이름의 캐릭터가 있을 경우 덮어쓰기 또는 새 이름으로 저장을 고를 수 있으며, 복원이 잘 된 걸 확인하기 전까지는 원본 백업 파일을 지우지 않는 것이 안전합니다.</p>
+      </section>
+    </div>
+
+    <!-- ==================== 자주 묻는 질문 ==================== -->
+    <div class="panel" data-panel="faq">
+      <div class="section-label">자주 묻는 질문</div>
+
+      <section id="faq" class="chapter" data-title="문제 해결 FAQ">
+        <h2>자주 묻는 질문</h2>
+        <details open>
+          <summary>PC 자동 패치(Apply-Update.cmd)가 실행되지 않아요.</summary>
+          <p>ZIP 파일 안에서 바로 더블클릭하지 말고, 먼저 <strong>압축을 완전히 푼 뒤</strong> 실행하세요. 또한 카드캡쳐 실리 프로그램이 트레이나 백그라운드에 켜져 있지 않은지 완전히 종료한 상태에서 기존 설치 폴더를 지정해 주세요.</p>
+        </details>
+        <details>
+          <summary>모바일 APK 업데이트가 "앱이 설치되지 않았습니다"라며 실패해요.</summary>
+          <p>같은 서명으로 배포된 공식 APK인지 확인해 주세요. 만약 예전 버전과 충돌이 나 기존 앱을 지우고 새로 설치해야 한다면, 지우기 전에 반드시 <strong>설정 → 데이터 → 전체 데이터 백업·복원</strong>으로 카드 데이터를 먼저 백업해 두세요.</p>
+        </details>
+        <details>
+          <summary>재니터AI 카드캡쳐가 안 돼요.</summary>
+          <p>① PC용 스크립트와 모바일용 스크립트를 바꿔 쓰지 않았는지, ② 해당 캐릭터가 비공개 상태가 아닌지, ③ 모바일이라면 <strong>설정 → 캡처</strong>에서 수신기가 '실행 중'인지 확인해 주세요. Android에서는 수신기 화면의 <strong>자체 점검</strong> 버튼을 눌러보면 원인을 바로 알 수 있습니다.</p>
+        </details>
+        <details>
+          <summary>PC와 모바일 연결 테스트에 실패해요.</summary>
+          <p>PC의 카드캡쳐 실리가 켜져 있고 <strong>연동 켜기</strong>가 활성화되어 있는지 확인하세요. 주소 뒤의 포트 번호(<code>47316</code>)가 빠지지 않았는지, 토큰을 복사할 때 앞뒤 공백이 들어가지 않았는지 점검해 주세요. 밖에서 연결할 때는 양쪽 기기 모두 Tailscale이 켜져 있어야 합니다. (참고: <code>47315</code>는 모바일 카드캡쳐 수신기, <code>47316</code>은 데이터 연동용 포트입니다.)</p>
+        </details>
+        <details>
+          <summary>저장소를 바꿨더니 카드가 하나도 안 보여요.</summary>
+          <p>모바일에서 PC 연결 모드로 바꾼 직후에는 아직 동기화를 하지 않아 비어 보일 수 있습니다. <strong>내 보관함</strong>과 <strong>실리태번</strong> 탭 중 어디를 보고 있는지 확인하시고, PC 연결 모드에서는 <strong>PC 동기화</strong> 메뉴를 열어 수동 동기화를 한 번 실행해 주세요.</p>
+        </details>
+        <details>
+          <summary>번역이 실패하거나 키를 입력하라고 나와요.</summary>
+          <p><strong>설정 → 번역</strong>에서 내가 고른 기본 번역기 탭에 API 키와 모델명이 정확히 들어가 있는지 확인하고, 하단의 연결 테스트를 눌러 보세요. CLI 방식은 해당 기기에 CLI가 설치·로그인되어 있어야 작동합니다.</p>
+        </details>
+        <details>
+          <summary>실리태번 백업·복원이 작동하지 않아요.</summary>
+          <p>화면 확장뿐만 아니라 <strong>서버 플러그인</strong>까지 설치했는지, 그리고 실리태번 폴더의 <code>config.yaml</code>에 <code>enableServerPlugins: true</code>가 저장된 뒤 실리태번을 재시작했는지 확인해 주세요.</p>
+        </details>
+      </section>
+
+      <section id="update" class="chapter" data-title="버전별 업데이트 방법 모음">
+        <h2>버전별 업데이트 방법 모음</h2>
+        <ul>
+          <li><a href="https://github.com/vatip13-spec/CardcaptorSilly/releases" target="_blank" rel="noopener">전체 다운로드(Releases) 페이지 ↗</a></li>
+          <li><a href="#p01">Windows PC 업데이트 (auto-patch)</a></li>
+          <li><a href="#m01">Android 모바일 APK 업데이트</a></li>
+          <li><a href="#d03">실리태번 확장 및 서버 플러그인 업데이트</a></li>
+        </ul>
+        <div class="note danger" style="margin-top:22px;font-size:15px;">
+          <strong>이 컨텐츠는 📱💬캐릭터 ai 채팅 드림달글(2d/2.5d전용)의 달글 전용 컨텐츠입니다.</strong>
+        </div>
+      </section>
+    </div>
+
+    <footer>
+      <a href="#welcome">맨 위로 ↑</a>
+      <span>카드캡쳐 실리 사용설명서 · PC v0.3.141 / Android v0.1.88</span>
+    </footer>
+  </main>
+</div>
+
+<dialog id="lightbox">
+  <div class="dialog-head">
+    <span id="image-caption"></span>
+    <button type="button" class="close" aria-label="닫기">×</button>
+  </div>
+  <div class="image-scroll"><img id="large-img" alt=""></div>
+  <a id="original" target="_blank" rel="noopener">원본 크기로 열기 ↗</a>
+</dialog>
+
+<dialog id="search">
+  <div class="dialog-head">
+    <strong>설명서 검색</strong>
+    <button type="button" class="close" aria-label="닫기">×</button>
+  </div>
+  <input id="query" type="search" placeholder="예: 터먹스, 번역, 동기화, 설치, 백업, 테마" autocomplete="off">
+  <div id="results" aria-live="polite"></div>
+</dialog>
+</body>
+</html>

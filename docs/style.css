@@ -12,3 +12,14 @@ dialog{border:1px solid var(--line);border-radius:14px;padding:14px;max-width:94
 @media(max-width:1000px){.layout{grid-template-columns:200px minmax(0,1fr);gap:24px;padding:24px}.top,.tabs{padding-left:24px;padding-right:24px}.chapter{padding:24px}.download-grid{grid-template-columns:1fr}.download{min-height:auto}} 
 @media(max-width:760px){:root{--header:112px}.top{padding:10px 15px}.brand{font-size:18px;gap:7px}.brand img{width:42px;height:28px}.github{display:none}.tabs{padding:0 10px;gap:2px}.tabs a{padding:10px 13px;font-size:13px}.layout{display:block;padding:14px 12px 30px}aside{z-index:15;top:var(--header);max-height:60vh;background:var(--bg);border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow);margin-bottom:13px;overflow:auto}#toc-toggle{display:flex;justify-content:space-between;width:100%;text-align:left;background:var(--paper);border:0;padding:10px 14px;color:var(--accent-dark);font-weight:750}#toc{display:none;padding:9px}aside.open #toc{display:block}.chapter{padding:21px 18px;border-radius:12px;margin-bottom:14px;scroll-margin-top:58px}.chapter h2{font-size:23px}.chapter h3{font-size:18px}.section-label{margin-left:6px}.choice-grid{gap:8px}.choice-grid a{padding:12px}.terms{grid-template-columns:1fr;gap:3px}.terms dd{margin-bottom:14px}.gallery{gap:12px}.gallery.themes{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.gallery.themes figcaption{font-size:12px;padding:7px}.gallery.themes figcaption span{display:none}.gallery figure.phone{flex:1 1 300px;max-width:390px}footer{flex-direction:column}.codeblock pre{font-size:12px}.top-actions button{padding:5px 9px}.download-grid{gap:8px}th,td{padding:9px}.dialog-head{font-size:14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* 추가: 초보자용 선택 가이드 카드 & 강조 뱃지 */
+.guide-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0 22px}
+.guide-card{border:1px solid var(--line);border-radius:14px;padding:18px 20px;background:var(--bg);display:flex;flex-direction:column;gap:8px}
+.guide-card .tag{display:inline-block;align-self:flex-start;font-size:12px;font-weight:800;padding:3px 10px;border-radius:999px;background:var(--soft);color:var(--accent-dark)}
+.guide-card strong{font-size:16px;color:var(--ink);line-height:1.4}
+.guide-card p{margin:0;font-size:14px;color:var(--muted);line-height:1.6}
+.guide-card a{margin-top:auto;font-size:14px;font-weight:700;text-decoration:none}
+.num-badge{display:inline-flex;align-items:center;justify-content:center;width:21px;height:21px;border-radius:50%;background:var(--teal);color:#fff;font-size:12px;font-weight:800;vertical-align:middle;margin:0 2px}
+.num-badge.red{background:#b42318}
+@media(max-width:760px){.guide-grid{grid-template-columns:1fr}}
